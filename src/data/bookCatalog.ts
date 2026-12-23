@@ -45,6 +45,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "after-buddhism-rethinking-dharma-for-a-secular-age": "./books/afterBuddhismRethinkingDharmaForASecularAgeExpanded.ts",
   "after-virtue": "./books/afterVirtueExpanded.ts",
   "agile-and-business-analysis-practical-guidance-for-it-professionals": "./books/agileAndBusinessAnalysisPracticalGuidanceForItProfessionalsExpanded.ts",
+  "agile-estimating-and-planning": "./books/agileEstimatingAndPlanningExpanded.ts",
   "agile-extension-to-the-babok-guide": "./books/agileExtensionToTheBabokGuideExpanded.ts",
   "alchemy-the-dark-art-and-curious-science-of-creating-magic-i": "./books/alchemyTheDarkArtAndCuriousScienceOfCreatingMagicIExpanded.ts",
   "algorithms-to-live-by": "./books/algorithmsToLiveByExpanded.ts",
@@ -153,6 +154,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "clarity-of-insight-selected-forest-dhamma": "./books/clarityOfInsightSelectedForestDhammaExpanded.ts",
   "class-a-guide-through-the-american-status-system": "./books/classAGuideThroughTheAmericanStatusSystemExpanded.ts",
   "clear-thinking": "./books/clearThinkingExpanded.ts",
+  "coaching-agile-teams": "./books/coachingAgileTeamsExpanded.ts",
   "cognitive-psychology-mind-and-brain": "./books/cognitivePsychologyMindAndBrainExpanded.ts",
   "combo-prospecting-the-powerful-one-two-punch-that-fills-your": "./books/comboProspectingThePowerfulOneTwoPunchThatFillsYourExpanded.ts",
   "common-stocks-and-uncommon-profits": "./books/commonStocksAndUncommonProfitsExpanded.ts",
@@ -180,6 +182,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "cracking-the-walnut-secret-teachings-on-awakening": "./books/crackingTheWalnutSecretTeachingsOnAwakeningExpanded.ts",
   "creating-true-peace-ending-violence-in-yourself-and-the-world": "./books/creatingTruePeaceEndingViolenceInYourselfAndTheWorldExpanded.ts",
   "creative-confidence-unleashing-the-creative-potential-within": "./books/creativeConfidenceUnleashingTheCreativePotentialWithinExpanded.ts",
+  "critical-chain": "./books/criticalChainExpanded.ts",
   "crucial-conversations-tools-for-talking-when-stakes-are-high": "./books/crucialConversationsToolsForTalkingWhenStakesAreHighExpanded.ts",
   "cues-master-the-secret-language-of-charismatic-communication": "./books/cuesMasterTheSecretLanguageOfCharismaticCommunicationExpanded.ts",
   "curation-the-power-of-selection-in-a-world-of-excess": "./books/curationThePowerOfSelectionInAWorldOfExcessExpanded.ts",
@@ -263,7 +266,9 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "emotional-agility": "./books/emotionalAgilityExpanded.ts",
   "emotions-revealed-recognizing-faces-and-feelings-to-improve-": "./books/emotionsRevealedRecognizingFacesAndFeelingsToImproveExpanded.ts",
   "endure-mind-body-and-the-curiously-elastic-limits-of-human-p": "./books/endureMindBodyAndTheCuriouslyElasticLimitsOfHumanPExpanded.ts",
+  "engaging-stakeholders-on-projects-how-to-harness-people-power": "./books/engagingStakeholdersOnProjectsHowToHarnessPeoplePowerExpanded.ts",
   "escaping-the-build-trap-how-effective-product-management-cre": "./books/escapingTheBuildTrapHowEffectiveProductManagementCreExpanded.ts",
+  "escaping-the-build-trap-how-effective-product-management-creates-real-va": "./books/escapingTheBuildTrapHowEffectiveProductManagementCreatesRealVaExpanded.ts",
   "essential-scrum-a-practical-guide-to-the-most-popular-agile-process": "./books/essentialScrumAPracticalGuideToTheMostPopularAgileProcessExpanded.ts",
   "essentialism-the-disciplined-pursuit-of-less": "./books/essentialismTheDisciplinedPursuitOfLessExpanded.ts",
   "ethics-for-the-new-millennium": "./books/ethicsForTheNewMillenniumExpanded.ts",
@@ -397,6 +402,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "in-this-very-life-the-liberation-teachings-of-the-buddha": "./books/inThisVeryLifeTheLiberationTeachingsOfTheBuddhaExpanded.ts",
   "indistractable-how-to-control-your-attention-and-choose-your": "./books/indistractableHowToControlYourAttentionAndChooseYourExpanded.ts",
   "influence-the-psychology-of-persuasion": "./books/influenceThePsychologyOfPersuasionExpanded.ts",
+  "influence-without-authority": "./books/influenceWithoutAuthorityExpanded.ts",
   "inner-strength-sixteen-aspects-of-the-dhamma": "./books/innerStrengthSixteenAspectsOfTheDhammaExpanded.ts",
   "inner-work-using-dreams-and-active-imagination-for-personal-": "./books/innerWorkUsingDreamsAndActiveImaginationForPersonalExpanded.ts",
   "insight-meditation-the-path-to-peace": "./books/insightMeditationThePathToPeaceExpanded.ts",
@@ -685,6 +691,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "scaling-up-how-a-few-companies-make-it-and-why-the-rest-don-": "./books/scalingUpHowAFewCompaniesMakeItAndWhyTheRestDonExpanded.ts",
   "scarcity-brain": "./books/scarcityBrainExpanded.ts",
   "scarcity-why-having-too-little-means-so-much": "./books/scarcityWhyHavingTooLittleMeansSoMuchExpanded.ts",
+  "scrum-mastery-from-good-to-great-servant-leadership": "./books/scrumMasteryFromGoodToGreatServantLeadershipExpanded.ts",
   "scrum-the-art-of-doing-twice-the-work-in-half-the-time": "./books/scrumTheArtOfDoingTwiceTheWorkInHalfTheTimeExpanded.ts",
   "search-inside-yourself": "./books/searchInsideYourselfExpanded.ts",
   "searching-for-the-self": "./books/searchingForTheSelfExpanded.ts",
@@ -1069,6 +1076,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-path-to-deliverance-handbook-of-meditation": "./books/thePathToDeliveranceHandbookOfMeditationExpanded.ts",
   "the-patimokkha-monastic-discipline-rules": "./books/thePatimokkhaMonasticDisciplineRulesExpanded.ts",
   "the-philosophy-of-the-abhidhamma": "./books/thePhilosophyOfTheAbhidhammaExpanded.ts",
+  "the-phoenix-project-a-novel-about-it-devops-and-helping-your-business-wi": "./books/thePhoenixProjectANovelAboutItDevopsAndHelpingYourBusinessWiExpanded.ts",
   "the-plague": "./books/thePlagueExpanded.ts",
   "the-polyvagal-theory-in-therapy": "./books/thePolyvagalTheoryInTherapyExpanded.ts",
   "the-power-of-a-positive-no-how-to-say-no-and-still-get-to-ye": "./books/thePowerOfAPositiveNoHowToSayNoAndStillGetToYeExpanded.ts",
@@ -1085,6 +1093,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-practicing-mind-developing-focus-and-discipline-in-your-": "./books/thePracticingMindDevelopingFocusAndDisciplineInYourExpanded.ts",
   "the-practicing-stoic-a-philosophical-user-s-manual": "./books/thePracticingStoicAPhilosophicalUserSManualExpanded.ts",
   "the-prince": "./books/thePrinceExpanded.ts",
+  "the-principles-of-product-development-flow": "./books/thePrinciplesOfProductDevelopmentFlowExpanded.ts",
   "the-progress-of-insight": "./books/theProgressOfInsightExpanded.ts",
   "the-progress-of-insight-through-mental-noting": "./books/theProgressOfInsightThroughMentalNotingExpanded.ts",
   "the-promise-of-sleep": "./books/thePromiseOfSleepExpanded.ts",
@@ -1155,6 +1164,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-transparency-of-things-contemplating-the-nature-of-exper": "./books/theTransparencyOfThingsContemplatingTheNatureOfExperExpanded.ts",
   "the-transparency-sale-how-unexpected-honesty-and-understandi": "./books/theTransparencySaleHowUnexpectedHonestyAndUnderstandiExpanded.ts",
   "the-tree-of-enlightenment": "./books/theTreeOfEnlightenmentExpanded.ts",
+  "the-trusted-advisor": "./books/theTrustedAdvisorExpanded.ts",
   "the-truth-about-children-and-divorce": "./books/theTruthAboutChildrenAndDivorceExpanded.ts",
   "the-truth-detector-an-ex-fbi-agent-s-guide-for-getting-peopl": "./books/theTruthDetectorAnExFbiAgentSGuideForGettingPeoplExpanded.ts",
   "the-udana-inspired-utterances-of-the-buddha": "./books/theUdanaInspiredUtterancesOfTheBuddhaExpanded.ts",
@@ -3020,6 +3030,44 @@ export const BOOK_CATALOG: Book[] = [
     "mindMap": {
       "id": "root",
       "label": "Agile and Business Analysis: Practical Guidance for IT Professionals"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "agile-estimating-and-planning",
+    "title": "Agile Estimating and Planning",
+    "author": "Mike Cohn",
+    "category": "Project Management & Agile",
+    "subcategory": "Risk, Scope & Estimation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 110,
+    "publishedYear": 2005,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "9d4b61f7",
+    "onePageSummary": {
+      "elevatorPitch": "Most schedules fail not because teams are lazy, but because humans are terrible at predicting exact hours in a chaotic world. This book reveals the hidden mechanics of uncertainty\\u2014and shows how simple, relative measurements turn fragile guesses into reliable plans.",
+      "coreThesis": "Accurate plans do not come from predicting the future with impossible precision; they come from separating relative size from calendar time and continuously adjusting based on real-world feedback.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Agile Estimating and Planning"
     },
     "reflectionExercises": [],
     "actionItems": [],
@@ -7132,6 +7180,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "coaching-agile-teams",
+    "title": "Coaching Agile Teams",
+    "author": "Lyssa Adkins",
+    "category": "Project Management & Agile",
+    "subcategory": "Agile & Scrum Mastery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2010,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "b007958c",
+    "onePageSummary": {
+      "elevatorPitch": "What if the secret to a brilliant team isn't pushing them harder, but changing the invisible climate around them? This book peels back the hidden psychology of how groups actually work together\\u2014and shows you how to step out of the driver's seat so your team can learn to steer.",
+      "coreThesis": "High-performing teams are not built by controlling people's work, but by shaping an environment of trust, clarity, and healthy feedback where people solve problems together. To guide that shift, a coach must continually evolve from giving answers to building the team's own capacity to think, decide, and collaborate.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Coaching Agile Teams"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "cognitive-psychology-mind-and-brain",
     "title": "Cognitive Psychology: Mind and Brain",
     "author": "Edward E. Smith & Stephen M. Kosslyn",
@@ -8152,6 +8238,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "critical-chain",
+    "title": "Critical Chain",
+    "author": "Eliyahu M. Goldratt",
+    "category": "Project Management & Agile",
+    "subcategory": "Risk, Scope & Estimation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 130,
+    "publishedYear": 1997,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "7e069b4d",
+    "onePageSummary": {
+      "elevatorPitch": "Every project has hidden safety time stuffed inside its tasks\\u2014yet almost every project still finishes late. Critical Chain reveals the startling human and systemic quirks that swallow that time, and shows how to finish dramatically faster without working harder.",
+      "coreThesis": "Projects finish late not because people underestimate the work, but because hidden safety time is wasted by human habits and poor system design. Pool that safety into visible buffers, stop bad multitasking, and protect the single longest chain of dependent tasks and scarce resources.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Critical Chain"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -11309,6 +11433,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "engaging-stakeholders-on-projects-how-to-harness-people-power",
+    "title": "Engaging Stakeholders on Projects: How to Harness People Power",
+    "author": "Elizabeth Harrin",
+    "category": "Project Management & Agile",
+    "subcategory": "Stakeholder Management & Alignment",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2020,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "9bd49446",
+    "onePageSummary": {
+      "elevatorPitch": "Projects rarely die from broken spreadsheets\\u2014they die from unaligned people with conflicting incentives. Elizabeth Harrin strips away feel-good corporate fluff and hands you a sharp, field-tested playbook to map the real chessboard, neutralize resistance, and turn passive observers into committed allies.",
+      "coreThesis": "You cannot control stakeholders, you can only engage their incentives\\u2014and doing so early, deliberately, and politically is the primary way projects survive contact with reality.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Engaging Stakeholders on Projects: How to Harness People Power"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "escaping-the-build-trap-how-effective-product-management-cre",
     "title": "Escaping the Build Trap: How Effective Product Management Creates Real Value",
     "author": "Melissa Perri",
@@ -11342,6 +11504,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Business & Strategy",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "escaping-the-build-trap-how-effective-product-management-creates-real-va",
+    "title": "Escaping the Build Trap: How Effective Product Management Creates Real Value",
+    "author": "Melissa Perri",
+    "category": "Project Management & Agile",
+    "subcategory": "Governance, Quality & Value Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 110,
+    "publishedYear": 2018,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "e0749860",
+    "onePageSummary": {
+      "elevatorPitch": "Most companies measure success by how many features they ship, like judging a chef solely by the weight of the groceries they chop. Escaping the Build Trap exposes this hidden feedback failure and reveals how product teams turn busy motion into measurable human value.",
+      "coreThesis": "Companies get stuck in the build trap when they measure progress by the volume of features shipped instead of the real value created for customers and the business. Sustainable success comes from treating strategy, discovery, and culture as one connected learning loop focused on outcomes.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Escaping the Build Trap: How Effective Product Management Creates Real Value"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -16391,6 +16591,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Philosophy",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "influence-without-authority",
+    "title": "Influence Without Authority",
+    "author": "Allan R. Cohen & David L. Bradford",
+    "category": "Project Management & Agile",
+    "subcategory": "Stakeholder Management & Alignment",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 65,
+    "publishedYear": 1990,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "19bb48cf",
+    "onePageSummary": {
+      "elevatorPitch": "Formal rank rarely gets things done anymore\\u2014hidden social economies do. This book reveals the exact mechanics of trading value so people genuinely want to help you, even when you have zero authority over them.",
+      "coreThesis": "Influence is not about forcing compliance through title or charisma; it is a practical system of mutual exchange. When you understand what others truly value and offer currencies you already control, cooperation becomes natural.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Influence Without Authority"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -27326,6 +27564,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "scrum-mastery-from-good-to-great-servant-leadership",
+    "title": "Scrum Mastery: From Good to Great Servant-Leadership",
+    "author": "Geoff Watts",
+    "category": "Project Management & Agile",
+    "subcategory": "Agile & Scrum Mastery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2013,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "fc83d7fc",
+    "onePageSummary": {
+      "elevatorPitch": "Most teams stop at 'good enough' because they treat collaboration like a checklist. Geoff Watts reveals the quiet psychological shifts that turn a rule-following coordinator into a catalyst who unlocks extraordinary teams.",
+      "coreThesis": "Great Agile leadership is not about enforcing processes tighter; it is about cultivating the psychological conditions, feedback loops, and everyday habits that allow a team to become self-correcting and genuinely proud of its work.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Scrum Mastery: From Good to Great Servant-Leadership"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -41907,6 +42183,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-phoenix-project-a-novel-about-it-devops-and-helping-your-business-wi",
+    "title": "The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win",
+    "author": "Gene Kim, Kevin Behr & George Spafford",
+    "category": "Project Management & Agile",
+    "subcategory": "Team Topologies & Engineering Ops",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 175,
+    "publishedYear": 2013,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "5d897676",
+    "onePageSummary": {
+      "elevatorPitch": "When Bill Palmer is thrust into leading a crumbling, exhausted technology department, he discovers that saving a dying company has less to do with clever machines and everything to do with healing broken trust. This heartfelt novel shows how fear quietly poisons a workplace\\u2014and how honesty, empathy, and steady rhythm can bring both a business and its people back to life.",
+      "coreThesis": "Behind every broken system are exhausted human beings yearning to be seen, heard, and trusted. When we replace blame and secrecy with open light, shared responsibility, and gentle rhythm, both the work and the people who carry it begin to flourish.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-plague",
     "title": "The Plague",
     "author": "Albert Camus",
@@ -42510,6 +42824,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Leadership & Career",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-principles-of-product-development-flow",
+    "title": "The Principles of Product Development Flow",
+    "author": "Donald G. Reinertsen",
+    "category": "Project Management & Agile",
+    "subcategory": "Kanban, Lean & Flow",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2009,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "27408c86",
+    "onePageSummary": {
+      "elevatorPitch": "What if 90% of the time your projects take isn't spent actually working\\u2014it's spent silently sitting in line? Donald Reinertsen pulls back the curtain on the hidden physics of everyday work, showing how simple traffic laws turn sluggish teams into fast, adaptive engines.",
+      "coreThesis": "In complex work, the biggest enemy of speed is not slow effort\\u2014it is invisible waiting caused by oversized batches and overloaded systems. When you manage flow with simple economics, small batches, and fast feedback, both speed and quality rise together.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Principles of Product Development Flow"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -45167,6 +45519,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-trusted-advisor",
+    "title": "The Trusted Advisor",
+    "author": "David H. Maister, Charles H. Green & Robert M. Galford",
+    "category": "Project Management & Agile",
+    "subcategory": "Stakeholder Management & Alignment",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 95,
+    "publishedYear": 2000,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "87fee257",
+    "onePageSummary": {
+      "elevatorPitch": "Most people think trust comes from being the smartest person in the room. This book reveals the hidden physics of human influence: trust drops the moment others sense you care more about your own agenda than their problem.",
+      "coreThesis": "People rarely reject good advice because the logic is flawed; they reject it because they do not feel safely understood. Trust grows rapidly when high competence and emotional safety meet low self-orientation.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Trusted Advisor"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
