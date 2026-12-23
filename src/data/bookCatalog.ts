@@ -16,6 +16,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "a-discourse-on-the-sakkapanha-sutta": "./books/aDiscourseOnTheSakkapanhaSuttaExpanded.ts",
   "a-guide-to-the-business-analysis-body-of-knowledge-babok-guide": "./books/aGuideToTheBusinessAnalysisBodyOfKnowledgeBabokGuideExpanded.ts",
   "a-guide-to-the-good-life-the-ancient-art-of-stoic-joy": "./books/aGuideToTheGoodLifeTheAncientArtOfStoicJoyExpanded.ts",
+  "a-guide-to-the-project-management-body-of-knowledge-pmbok-guide": "./books/aGuideToTheProjectManagementBodyOfKnowledgePmbokGuideExpanded.ts",
   "a-handbook-of-rhetorical-devices": "./books/aHandbookOfRhetoricalDevicesExpanded.ts",
   "a-heart-of-wisdom-the-twin-verses-of-the-dhammapada": "./books/aHeartOfWisdomTheTwinVersesOfTheDhammapadaExpanded.ts",
   "a-life-of-blessing-celebrating-virtue-and-stillness": "./books/aLifeOfBlessingCelebratingVirtueAndStillnessExpanded.ts",
@@ -235,6 +236,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "discourse-on-the-wheel-of-dhamma": "./books/discourseOnTheWheelOfDhammaExpanded.ts",
   "discourses-and-selected-writings": "./books/discoursesAndSelectedWritingsExpanded.ts",
   "discourses-on-the-satipatthana-sutta": "./books/discoursesOnTheSatipatthanaSuttaExpanded.ts",
+  "discovering-requirements-how-to-spot-project-risks-and-identify-stakehol": "./books/discoveringRequirementsHowToSpotProjectRisksAndIdentifyStakeholExpanded.ts",
   "distinction-a-social-critique-of-the-judgement-of-taste": "./books/distinctionASocialCritiqueOfTheJudgementOfTasteExpanded.ts",
   "do-the-work": "./books/doTheWorkExpanded.ts",
   "do-the-work-overcome-resistance-and-get-out-of-your-own-way": "./books/doTheWorkOvercomeResistanceAndGetOutOfYourOwnWayExpanded.ts",
@@ -368,6 +370,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "how-to-read-a-book": "./books/howToReadABookExpanded.ts",
   "how-to-see-yourself-as-you-really-are": "./books/howToSeeYourselfAsYouReallyAreExpanded.ts",
   "how-to-spot-a-liar": "./books/howToSpotALiarExpanded.ts",
+  "how-to-start-a-business-analyst-career": "./books/howToStartABusinessAnalystCareerExpanded.ts",
   "how-to-take-smart-notes": "./books/howToTakeSmartNotesExpanded.ts",
   "how-to-talk-so-kids-will-listen-listen-so-kids-will-talk": "./books/howToTalkSoKidsWillListenListenSoKidsWillTalkExpanded.ts",
   "how-to-think-like-a-roman-emperor-the-stoic-philosophy-of-ma": "./books/howToThinkLikeARomanEmperorTheStoicPhilosophyOfMaExpanded.ts",
@@ -467,6 +470,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "make-time-how-to-focus-on-what-matters-every-day": "./books/makeTimeHowToFocusOnWhatMattersEveryDayExpanded.ts",
   "man-and-his-symbols": "./books/manAndHisSymbolsExpanded.ts",
   "man-s-search-for-meaning": "./books/manSSearchForMeaningExpanded.ts",
+  "managing-software-requirements-a-use-case-approach": "./books/managingSoftwareRequirementsAUseCaseApproachExpanded.ts",
   "managing-the-boss": "./books/managingTheBossExpanded.ts",
   "managing-up-how-to-move-up-win-at-work-and-succeed-with-any-": "./books/managingUpHowToMoveUpWinAtWorkAndSucceedWithAnyExpanded.ts",
   "manual-of-abhidhamma-abhidhammattha-sangaha": "./books/manualOfAbhidhammaAbhidhammatthaSangahaExpanded.ts",
@@ -486,6 +490,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "margin-of-safety-risk-averse-value-investing-strategies-for-": "./books/marginOfSafetyRiskAverseValueInvestingStrategiesForExpanded.ts",
   "mastering-the-complex-sale": "./books/masteringTheComplexSaleExpanded.ts",
   "mastering-the-complex-sale-how-to-compete-and-win-when-the-s": "./books/masteringTheComplexSaleHowToCompeteAndWinWhenTheSExpanded.ts",
+  "mastering-the-requirements-process-getting-requirements-right": "./books/masteringTheRequirementsProcessGettingRequirementsRightExpanded.ts",
   "mastery": "./books/masteryExpanded.ts",
   "mastery-the-keys-to-success-and-long-term-fulfillment": "./books/masteryTheKeysToSuccessAndLongTermFulfillmentExpanded.ts",
   "mating-in-captivity-unlocking-erotic-intelligence": "./books/matingInCaptivityUnlockingEroticIntelligenceExpanded.ts",
@@ -648,6 +653,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "relax-and-be-aware-mindfulness-in-daily-life": "./books/relaxAndBeAwareMindfulnessInDailyLifeExpanded.ts",
   "remodelista-the-organized-home": "./books/remodelistaTheOrganizedHomeExpanded.ts",
   "remote-office-not-required": "./books/remoteOfficeNotRequiredExpanded.ts",
+  "requirements-engineering-fundamentals": "./books/requirementsEngineeringFundamentalsExpanded.ts",
   "resilience-hard-won-wisdom-for-living-a-better-life": "./books/resilienceHardWonWisdomForLivingABetterLifeExpanded.ts",
   "resonate-present-visual-stories-that-transform-audiences": "./books/resonatePresentVisualStoriesThatTransformAudiencesExpanded.ts",
   "rest-why-you-get-more-done-when-you-work-less": "./books/restWhyYouGetMoreDoneWhenYouWorkLessExpanded.ts",
@@ -692,6 +698,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "set-your-voice-free": "./books/setYourVoiceFreeExpanded.ts",
   "setting-in-motion-the-wheel-of-truth": "./books/settingInMotionTheWheelOfTruthExpanded.ts",
   "7-powers-the-foundations-of-business-strategy": "./books/sevenPowersExpanded.ts",
+  "seven-steps-to-mastering-business-analysis": "./books/sevenStepsToMasteringBusinessAnalysisExpanded.ts",
   "she-understanding-feminine-psychology": "./books/sheUnderstandingFemininePsychologyExpanded.ts",
   "shop-class-as-soulcraft-an-inquiry-into-the-value-of-work": "./books/shopClassAsSoulcraftAnInquiryIntoTheValueOfWorkExpanded.ts",
   "show-your-work-10-ways-to-share-your-creativity-and-get-disc": "./books/showYourWork10WaysToShareYourCreativityAndGetDiscExpanded.ts",
@@ -853,6 +860,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-buddhist-monastic-code-volume-i": "./books/theBuddhistMonasticCodeVolumeIExpanded.ts",
   "the-buddhist-monastic-code-volume-ii": "./books/theBuddhistMonasticCodeVolumeIiExpanded.ts",
   "the-buddhist-way-of-loving-kindness-metta-bhavana": "./books/theBuddhistWayOfLovingKindnessMettaBhavanaExpanded.ts",
+  "the-business-analyst-s-handbook": "./books/theBusinessAnalystSHandbookExpanded.ts",
   "the-business-of-expertise-how-entrepreneurial-advisors-maste": "./books/theBusinessOfExpertiseHowEntrepreneurialAdvisorsMasteExpanded.ts",
   "the-case-for-rebirth": "./books/theCaseForRebirthExpanded.ts",
   "the-catalyst-how-to-change-anyone-s-mind": "./books/theCatalystHowToChangeAnyoneSMindExpanded.ts",
@@ -1205,6 +1213,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "turning-pro-tap-your-inner-power-and-create-your-life-s-work": "./books/turningProTapYourInnerPowerAndCreateYourLifeSWorkExpanded.ts",
   "turning-the-wheel-of-truth": "./books/turningTheWheelOfTruthExpanded.ts",
   "ultralearning": "./books/ultralearningExpanded.ts",
+  "uml-for-the-it-business-analyst": "./books/umlForTheItBusinessAnalystExpanded.ts",
   "unconditional-love-and-the-abhidhamma": "./books/unconditionalLoveAndTheAbhidhammaExpanded.ts",
   "unexpected-freedom-dhamma-reflections": "./books/unexpectedFreedomDhammaReflectionsExpanded.ts",
   "unlearn-your-pain": "./books/unlearnYourPainExpanded.ts",
@@ -1226,6 +1235,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "vipassana-meditation-lectures-on-insight": "./books/vipassanaMeditationLecturesOnInsightExpanded.ts",
   "vipassana-talks-from-mahasi-sasana-yeiktha": "./books/vipassanaTalksFromMahasiSasanaYeikthaExpanded.ts",
   "visible-here-and-now-the-buddha-s-teachings": "./books/visibleHereAndNowTheBuddhaSTeachingsExpanded.ts",
+  "visual-models-for-software-requirements": "./books/visualModelsForSoftwareRequirementsExpanded.ts",
   "vocal-power": "./books/vocalPowerExpanded.ts",
   "voice-and-the-actor": "./books/voiceAndTheActorExpanded.ts",
   "volition-the-real-mastermind-behind-kamma": "./books/volitionTheRealMastermindBehindKammaExpanded.ts",
@@ -1907,6 +1917,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Philosophy",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "a-guide-to-the-project-management-body-of-knowledge-pmbok-guide",
+    "title": "A Guide to the Project Management Body of Knowledge (PMBOK Guide)",
+    "author": "Project Management Institute",
+    "category": "Project Management & Agile",
+    "subcategory": "Project Management & Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 65,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "90f07117",
+    "onePageSummary": {
+      "elevatorPitch": "Every ambitious effort\\u2014from renovating a kitchen to launching a satellite\\u2014runs on the same hidden physics of time, money, risk, and human trust. The PMBOK Guide cracks open that invisible machinery so you can spot chain reactions before they blow up your plan.",
+      "coreThesis": "Successful delivery is not about forcing reality to obey a perfect plan. It is about designing clear feedback loops so you can see how scope, time, cost, risk, and people tug on each other\\u2014and steer early.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "A Guide to the Project Management Body of Knowledge (PMBOK Guide)"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -10225,6 +10273,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "discovering-requirements-how-to-spot-project-risks-and-identify-stakehol",
+    "title": "Discovering Requirements: How to Spot Project Risks and Identify Stakeholders",
+    "author": "Ian Alexander & Liz Beal",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 75,
+    "publishedYear": 2009,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "e4740cbb",
+    "onePageSummary": {
+      "elevatorPitch": "Most projects fail not because teams build things poorly, but because they build the wrong thing brilliantly. Discovering Requirements hands you a detective's lens to uncover hidden risks, silent stakeholders, and unspoken rules before a single brick is laid.",
+      "coreThesis": "Requirements are not lying around waiting to be dictated; they are hidden inside human habits, system boundaries, and competing goals. Discovering them early exposes invisible risks when they are still cheap and easy to fix.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Discovering Requirements: How to Spot Project Risks and Identify Stakeholders"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "distinction-a-social-critique-of-the-judgement-of-taste",
     "title": "Distinction: A Social Critique of the Judgement of Taste",
     "author": "Pierre Bourdieu",
@@ -15274,6 +15360,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "how-to-start-a-business-analyst-career",
+    "title": "How to Start a Business Analyst Career",
+    "author": "Laura Brandenburg",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "d054c1b5",
+    "onePageSummary": {
+      "elevatorPitch": "Most people think breaking into business analysis requires a secret badge or a pricey degree\\u2014until they see how the field actually works. This book reveals the hidden bridge between the problem-solving you already do every day and a thriving analytical career.",
+      "coreThesis": "You do not break into business analysis by waiting for permission or stacking diplomas; you break in by practicing the craft inside your current work and translating that real evidence into the language hiring managers recognize.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "How to Start a Business Analyst Career"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "how-to-take-smart-notes",
     "title": "How to Take Smart Notes",
     "author": "S\\u00f6nke Ahrens",
@@ -19034,6 +19158,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "managing-software-requirements-a-use-case-approach",
+    "title": "Managing Software Requirements: A Use Case Approach",
+    "author": "Dean Leffingwell",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 150,
+    "publishedYear": 2003,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "1779ad13",
+    "onePageSummary": {
+      "elevatorPitch": "Most software projects do not fail because engineers forget how to code\\u2014they fail because nobody truly understood what problem they were solving. This book reveals the hidden mechanics of human communication and shows how turning vague wishes into clear stories called use cases prevents expensive guesswork.",
+      "coreThesis": "Successful software depends less on writing clever code and more on building a living, shared understanding of the real human problem being solved. Use cases and disciplined scope management turn shifting expectations into a clear, testable system.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Managing Software Requirements: A Use Case Approach"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "managing-the-boss",
     "title": "Managing the Boss",
     "author": "Peter Drucker",
@@ -19751,6 +19913,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "mastering-the-requirements-process-getting-requirements-right",
+    "title": "Mastering the Requirements Process: Getting Requirements Right",
+    "author": "Suzanne Robertson & James C. Robertson",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 85,
+    "publishedYear": 2012,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "b472c86e",
+    "onePageSummary": {
+      "elevatorPitch": "Most expensive project failures happen long before anyone writes a line of code or lifts a hammer\\u2014they begin with a fuzzy picture of what actually needs to be built. This book reveals the hidden mechanics of human communication and shows you how to turn vague wishes into crystal-clear, testable blueprints.",
+      "coreThesis": "The hardest part of building anything worthwhile is discovering what problem you are actually solving, not building the solution. When you separate the core need from your first guess at an answer\\u2014and make every requirement measurable\\u2014you dramatically reduce wasted effort and misalignment.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Mastering the Requirements Process: Getting Requirements Right"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -25907,6 +26107,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "requirements-engineering-fundamentals",
+    "title": "Requirements Engineering Fundamentals",
+    "author": "Klaus Pohl & Chris Rupp",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2011,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "3c027604",
+    "onePageSummary": {
+      "elevatorPitch": "Every failed project starts with a quiet illusion: two smart people nod at the same sentence while picturing completely different outcomes. This book hands you the lens to see those invisible cracks before you spend a dime building the wrong thing.",
+      "coreThesis": "Most project disasters are not failures of skill or effort; they are failures of shared reality. When you uncover hidden needs, sharpen everyday language, and track how pieces connect, you turn guesswork into a reliable system.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Requirements Engineering Fundamentals"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "resilience-hard-won-wisdom-for-living-a-better-life",
     "title": "Resilience: Hard-Won Wisdom for Living a Better Life",
     "author": "Eric Greitens",
@@ -27572,6 +27810,44 @@ export const BOOK_CATALOG: Book[] = [
     "tags": [
       "Strategy",
       "Core Insights"
+    ]
+  },
+  {
+    "id": "seven-steps-to-mastering-business-analysis",
+    "title": "Seven Steps to Mastering Business Analysis",
+    "author": "Jamie Champagne",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2019,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "42acdbdf",
+    "onePageSummary": {
+      "elevatorPitch": "Most projects do not fail because the tools are broken\\u2014they fail because nobody truly understood the problem first. Jamie Champagne shows how to become the sharp, curious translator who uncovers hidden needs before a single brick is laid.",
+      "coreThesis": "Great business analysis is less about writing exhaustive requirement lists and more about discovering hidden needs, aligning human expectations, and guiding smarter change.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Seven Steps to Mastering Business Analysis"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
     ]
   },
   {
@@ -33681,6 +33957,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-business-analyst-s-handbook",
+    "title": "The Business Analyst's Handbook",
+    "author": "Howard Podeswa",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 70,
+    "publishedYear": 2009,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "f0afdbdc",
+    "onePageSummary": {
+      "elevatorPitch": "Most projects fail not because people build things poorly, but because they build the wrong thing brilliantly. Howard Podeswa reveals the hidden mechanics of asking better questions, spotting silent misunderstandings, and turning vague business wishes into systems that actually work.",
+      "coreThesis": "Successful projects depend on uncovering the real problem behind the stated request and translating it into a clear, testable blueprint before building begins. When you treat requirements as living feedback loops rather than static wish lists, teams waste less effort and deliver results people actually use.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Business Analyst's Handbook"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -47048,6 +47362,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "uml-for-the-it-business-analyst",
+    "title": "UML for the IT Business Analyst",
+    "author": "Howard Podeswa",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2005,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "41c881e6",
+    "onePageSummary": {
+      "elevatorPitch": "Software projects rarely fail because of bad code; they fail because two smart people looked at the same sentence and pictured completely different machines. This book hands you the universal visual language to see the hidden mechanics of any business process before a single brick is laid.",
+      "coreThesis": "Visual modeling replaces fuzzy prose with a shared, unmistakable map of how a business actually works. When everyone sees the same interconnected system, guesswork evaporates and alignment happens naturally.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "UML for the IT Business Analyst"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "unconditional-love-and-the-abhidhamma",
     "title": "Unconditional Love and the Abhidhamma",
     "author": "Nina van Gorkom",
@@ -47841,6 +48193,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "visual-models-for-software-requirements",
+    "title": "Visual Models for Software Requirements",
+    "author": "Joy Beatty & Anthony Chen",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 125,
+    "publishedYear": 2012,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "ace80e6a",
+    "onePageSummary": {
+      "elevatorPitch": "Words hide cracks that pictures instantly expose. This book turns messy, sprawling software requirements into crisp visual models that let teams spot missing logic, blind spots, and wasted effort before a single line of code is written.",
+      "coreThesis": "Visual models act as cognitive prosthetics that expose hidden assumptions, missing rules, and broken feedback loops in complex systems. Choosing the right mix of lightweight diagrams aligns teams faster and far more reliably than prose ever can.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Visual Models for Software Requirements"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
