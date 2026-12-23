@@ -1006,14 +1006,30 @@ def main():
             time.sleep(5)
 
         except Exception as e:
-            log(f"❌ Error synthesizing '{current['title']}': {e}")
+            err_str = str(e)
+            log(f"❌ Error synthesizing '{current['title']}': {err_str}")
+            if any(k in err_str for k in ("RESOURCE_EXHAUSTED", "Individual quota reached", "error_code\":429", "code 429")):
+                wait_secs = 900  # default 15 min
+                m_reset = re.search(r"Resets in\s+(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?", err_str)
+                if m_reset and any(m_reset.groups()):
+                    hrs = int(m_reset.group(1) or 0)
+                    mins = int(m_reset.group(2) or 0)
+                    secs = int(m_reset.group(3) or 0)
+                    wait_secs = max(60, hrs * 3600 + mins * 60 + secs + 30)
+                log(f"⏸️ Quota limit hit. Keeping '{current['title']}' pending and sleeping {wait_secs}s ({wait_secs // 60}m {wait_secs % 60}s) before resuming...")
+                save_book_status(book_id, {"status": "pending"})
+                for _ in range(max(1, wait_secs // 10)):
+                    if not RUNNING:
+                        break
+                    time.sleep(10)
+                continue
             retries = current.get("retries", 0) + 1
             if retries >= 3:
                 log(f"⚠️ Book '{current['title']}' failed 3 times. Marking failed and advancing.")
                 save_book_status(book_id, {
                     "status": "failed",
                     "retries": retries,
-                    "error": str(e)
+                    "error": err_str
                 })
             else:
                 log(f"Retrying book (attempt {retries}/3)...")
