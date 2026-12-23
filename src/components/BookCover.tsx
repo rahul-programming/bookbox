@@ -45,6 +45,8 @@ export const BookCover: React.FC<BookCoverProps> = ({
         return { bg: 'from-slate-800 via-stone-900 to-slate-950', accent: 'border-amber-400/30 text-amber-200' };
       case 'Business & Strategy':
         return { bg: 'from-amber-800 via-amber-950 to-stone-950', accent: 'border-amber-300/40 text-amber-200' };
+      case 'Project Management & Agile':
+        return { bg: 'from-cyan-800 via-teal-950 to-slate-950', accent: 'border-cyan-300/40 text-cyan-200' };
       case 'Sales & Persuasion':
         return { bg: 'from-orange-800 via-stone-900 to-stone-950', accent: 'border-orange-400/30 text-orange-200' };
       case 'Money & Investing':

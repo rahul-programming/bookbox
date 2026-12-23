@@ -6,6 +6,7 @@ export const CATEGORIES: Category[] = [
   'Communication',
   'Leadership & Career',
   'Business & Strategy',
+  'Project Management & Agile',
   'Sales & Persuasion',
   'Money & Investing',
   'Health & Longevity',
@@ -76,6 +77,18 @@ export const CATEGORY_SUBCATEGORIES: Record<Category, string[]> = {
     'Risk & Antifragility',
     'Corporate Case Studies',
     'Future Tech & Trends'
+  ],
+  'Project Management & Agile': [
+    'Project Management & Delivery',
+    'Agile & Scrum Mastery',
+    'Kanban, Lean & Flow',
+    'Business Analysis & Requirements',
+    'Stakeholder Management & Alignment',
+    'Risk, Scope & Estimation',
+    'Program & Portfolio Management',
+    'Change Management & Transformation',
+    'Team Topologies & Engineering Ops',
+    'Governance, Quality & Value Delivery'
   ],
   'Sales & Persuasion': [
     'Persuasion & Influence',

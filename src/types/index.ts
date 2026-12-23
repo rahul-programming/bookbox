@@ -4,6 +4,7 @@ export type Category =
   | 'Communication'
   | 'Leadership & Career'
   | 'Business & Strategy'
+  | 'Project Management & Agile'
   | 'Sales & Persuasion'
   | 'Money & Investing'
   | 'Health & Longevity'

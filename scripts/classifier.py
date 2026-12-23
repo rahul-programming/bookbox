@@ -29,6 +29,12 @@ VALID_TAXONOMY = {
         'Innovation & Disruption', 'Scaling & Growth', 'Product Management & Design',
         'Business Models & Pricing', 'Risk & Antifragility', 'Corporate Case Studies', 'Future Tech & Trends'
     ],
+    'Project Management & Agile': [
+        'Project Management & Delivery', 'Agile & Scrum Mastery', 'Kanban, Lean & Flow',
+        'Business Analysis & Requirements', 'Stakeholder Management & Alignment', 'Risk, Scope & Estimation',
+        'Program & Portfolio Management', 'Change Management & Transformation', 'Team Topologies & Engineering Ops',
+        'Governance, Quality & Value Delivery'
+    ],
     'Sales & Persuasion': [
         'Persuasion & Influence', 'Negotiation Tactics', 'Sales Strategy & Closing', 'Storytelling in Sales',
         'Prospecting & Outreach', 'Buyer Psychology', 'Marketing & Brand Strategy', 'Objection Handling',
@@ -374,6 +380,34 @@ def classify_book(book_meta):
             return ('Business & Strategy', 'Economics & Market Dynamics')
         else:
             return ('Business & Strategy', 'Strategy & Competitive Moats')
+
+    # Dim 24: Project Management, Agile, Business Analysis & Delivery
+    elif did == 24:
+        valid_pm_subs = VALID_TAXONOMY['Project Management & Agile']
+        if clean_sub in valid_pm_subs:
+            return ('Project Management & Agile', clean_sub)
+        if sub in valid_pm_subs:
+            return ('Project Management & Agile', sub)
+        if any(k in sub_l or k in title_l for k in ['scrum', 'sprint', 'retrospective', 'product owner', 'agile']):
+            return ('Project Management & Agile', 'Agile & Scrum Mastery')
+        elif any(k in sub_l or k in title_l for k in ['kanban', 'lean', 'flow', 'constraint', 'theory of constraints']):
+            return ('Project Management & Agile', 'Kanban, Lean & Flow')
+        elif any(k in sub_l or k in title_l for k in ['business analy', 'babok', 'requirement', 'use case', 'uml', 'user stor']):
+            return ('Project Management & Agile', 'Business Analysis & Requirements')
+        elif any(k in sub_l or k in title_l for k in ['stakeholder', 'influence without', 'engagement', 'trusted advisor']):
+            return ('Project Management & Agile', 'Stakeholder Management & Alignment')
+        elif any(k in sub_l or k in title_l for k in ['risk', 'estimat', 'schedul', 'megaproject', 'critical chain', 'cost']):
+            return ('Project Management & Agile', 'Risk, Scope & Estimation')
+        elif any(k in sub_l or k in title_l for k in ['portfolio', 'program', 'benefit', 'pmo']):
+            return ('Project Management & Agile', 'Program & Portfolio Management')
+        elif any(k in sub_l or k in title_l for k in ['change', 'transition', 'resistance']):
+            return ('Project Management & Agile', 'Change Management & Transformation')
+        elif any(k in sub_l or k in title_l for k in ['devops', 'continuous delivery', 'team topolog', 'reteaming', 'phoenix', 'unicorn', 'accelerate']):
+            return ('Project Management & Agile', 'Team Topologies & Engineering Ops')
+        elif any(k in sub_l or k in title_l for k in ['governance', 'quality', 'value', 'impact map', 'build trap', 'strategy']):
+            return ('Project Management & Agile', 'Governance, Quality & Value Delivery')
+        else:
+            return ('Project Management & Agile', 'Project Management & Delivery')
 
     return ('Personal Growth', 'Mindset & Growth')
 
