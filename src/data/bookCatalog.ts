@@ -40,6 +40,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "abhidhamma-studies-researches-in-buddhist-psychology": "./books/abhidhammaStudiesResearchesInBuddhistPsychologyExpanded.ts",
   "abundant-exalted-immeasurable-the-brahmaviharas": "./books/abundantExaltedImmeasurableTheBrahmaviharasExpanded.ts",
   "accelerate-the-science-of-lean-software-and-devops": "./books/accelerateTheScienceOfLeanSoftwareAndDevopsExpanded.ts",
+  "actionable-agile-metrics-for-predictability": "./books/actionableAgileMetricsForPredictabilityExpanded.ts",
   "adult-children-of-emotionally-immature-parents-how-to-heal-f": "./books/adultChildrenOfEmotionallyImmatureParentsHowToHealFExpanded.ts",
   "afford-anything": "./books/affordAnythingExpanded.ts",
   "after-buddhism-rethinking-dharma-for-a-secular-age": "./books/afterBuddhismRethinkingDharmaForASecularAgeExpanded.ts",
@@ -47,6 +48,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "agile-and-business-analysis-practical-guidance-for-it-professionals": "./books/agileAndBusinessAnalysisPracticalGuidanceForItProfessionalsExpanded.ts",
   "agile-estimating-and-planning": "./books/agileEstimatingAndPlanningExpanded.ts",
   "agile-extension-to-the-babok-guide": "./books/agileExtensionToTheBabokGuideExpanded.ts",
+  "agile-retrospectives-making-good-teams-great": "./books/agileRetrospectivesMakingGoodTeamsGreatExpanded.ts",
   "alchemy-the-dark-art-and-curious-science-of-creating-magic-i": "./books/alchemyTheDarkArtAndCuriousScienceOfCreatingMagicIExpanded.ts",
   "algorithms-to-live-by": "./books/algorithmsToLiveByExpanded.ts",
   "all-about-asset-allocation": "./books/allAboutAssetAllocationExpanded.ts",
@@ -483,6 +485,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "man-s-search-for-meaning": "./books/manSSearchForMeaningExpanded.ts",
   "managing-software-requirements-a-use-case-approach": "./books/managingSoftwareRequirementsAUseCaseApproachExpanded.ts",
   "managing-the-boss": "./books/managingTheBossExpanded.ts",
+  "managing-transitions-making-the-most-of-change": "./books/managingTransitionsMakingTheMostOfChangeExpanded.ts",
   "managing-up-how-to-move-up-win-at-work-and-succeed-with-any-": "./books/managingUpHowToMoveUpWinAtWorkAndSucceedWithAnyExpanded.ts",
   "manual-of-abhidhamma-abhidhammattha-sangaha": "./books/manualOfAbhidhammaAbhidhammatthaSangahaExpanded.ts",
   "manual-of-buddhist-vipassana-practice": "./books/manualOfBuddhistVipassanaPracticeExpanded.ts",
@@ -632,6 +635,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "presence-bringing-your-boldest-self-to-your-biggest-challeng": "./books/presenceBringingYourBoldestSelfToYourBiggestChallengExpanded.ts",
   "presentation-zen-simple-ideas-on-presentation-design-and-del": "./books/presentationZenSimpleIdeasOnPresentationDesignAndDelExpanded.ts",
   "primal-leadership": "./books/primalLeadershipExpanded.ts",
+  "prince2-managing-successful-projects": "./books/prince2ManagingSuccessfulProjectsExpanded.ts",
   "principles-for-navigating-big-debt-crises": "./books/principlesForNavigatingBigDebtCrisesExpanded.ts",
   "principles-life-and-work": "./books/principlesLifeAndWorkExpanded.ts",
   "process-of-consciousness-according-to-abhidhamma": "./books/processOfConsciousnessAccordingToAbhidhammaExpanded.ts",
@@ -691,6 +695,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "scaling-up-how-a-few-companies-make-it-and-why-the-rest-don-": "./books/scalingUpHowAFewCompaniesMakeItAndWhyTheRestDonExpanded.ts",
   "scarcity-brain": "./books/scarcityBrainExpanded.ts",
   "scarcity-why-having-too-little-means-so-much": "./books/scarcityWhyHavingTooLittleMeansSoMuchExpanded.ts",
+  "scrum-a-pocket-guide": "./books/scrumAPocketGuideExpanded.ts",
   "scrum-mastery-from-good-to-great-servant-leadership": "./books/scrumMasteryFromGoodToGreatServantLeadershipExpanded.ts",
   "scrum-the-art-of-doing-twice-the-work-in-half-the-time": "./books/scrumTheArtOfDoingTwiceTheWorkInHalfTheTimeExpanded.ts",
   "search-inside-yourself": "./books/searchInsideYourselfExpanded.ts",
@@ -790,6 +795,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "supramundane-consciousness-lokuttara-citta": "./books/supramundaneConsciousnessLokuttaraCittaExpanded.ts",
   "survival-and-karma-in-buddhist-perspective": "./books/survivalAndKarmaInBuddhistPerspectiveExpanded.ts",
   "survival-of-the-savvy-high-integrity-political-tactics-for-c": "./books/survivalOfTheSavvyHighIntegrityPoliticalTacticsForCExpanded.ts",
+  "switch-how-to-change-things-when-change-is-hard": "./books/switchHowToChangeThingsWhenChangeIsHardExpanded.ts",
   "sync-how-order-emerges-from-chaos": "./books/syncHowOrderEmergesFromChaosExpanded.ts",
   "taking-the-work-out-of-networking": "./books/takingTheWorkOutOfNetworkingExpanded.ts",
   "talent-is-overrated-what-really-separates-world-class-perfor": "./books/talentIsOverratedWhatReallySeparatesWorldClassPerforExpanded.ts",
@@ -990,6 +996,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-great-discourse-on-causation-mahanidana-sutta": "./books/theGreatDiscourseOnCausationMahanidanaSuttaExpanded.ts",
   "the-great-discourse-on-the-lion-s-roar-maha-sihanada-sutta": "./books/theGreatDiscourseOnTheLionSRoarMahaSihanadaSuttaExpanded.ts",
   "the-great-mental-models-vol-1-2": "./books/theGreatMentalModelsVol12Expanded.ts",
+  "the-great-scrummaster-scrummasterway": "./books/theGreatScrummasterScrummasterwayExpanded.ts",
   "the-greater-discourse-on-voidness-maha-sunnata-sutta": "./books/theGreaterDiscourseOnVoidnessMahaSunnataSuttaExpanded.ts",
   "the-hard-thing-about-hard-things-building-a-business-when-th": "./books/theHardThingAboutHardThingsBuildingABusinessWhenThExpanded.ts",
   "the-heart-of-buddhist-meditation": "./books/theHeartOfBuddhistMeditationExpanded.ts",
@@ -1094,6 +1101,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-practicing-stoic-a-philosophical-user-s-manual": "./books/thePracticingStoicAPhilosophicalUserSManualExpanded.ts",
   "the-prince": "./books/thePrinceExpanded.ts",
   "the-principles-of-product-development-flow": "./books/thePrinciplesOfProductDevelopmentFlowExpanded.ts",
+  "the-professional-product-owner-leveraging-scrum-as-a-competitive-advanta": "./books/theProfessionalProductOwnerLeveragingScrumAsACompetitiveAdvantaExpanded.ts",
   "the-progress-of-insight": "./books/theProgressOfInsightExpanded.ts",
   "the-progress-of-insight-through-mental-noting": "./books/theProgressOfInsightThroughMentalNotingExpanded.ts",
   "the-promise-of-sleep": "./books/thePromiseOfSleepExpanded.ts",
@@ -1139,6 +1147,8 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-sound-of-silence-selected-teachings": "./books/theSoundOfSilenceSelectedTeachingsExpanded.ts",
   "the-spectrum-of-buddhism": "./books/theSpectrumOfBuddhismExpanded.ts",
   "the-spectrum-of-consciousness": "./books/theSpectrumOfConsciousnessExpanded.ts",
+  "the-standard-for-portfolio-management": "./books/theStandardForPortfolioManagementExpanded.ts",
+  "the-standard-for-program-management": "./books/theStandardForProgramManagementExpanded.ts",
   "the-start-up-of-you": "./books/theStartUpOfYouExpanded.ts",
   "the-state-of-affairs-rethinking-infidelity": "./books/theStateOfAffairsRethinkingInfidelityExpanded.ts",
   "the-state-of-mind-called-beautiful": "./books/theStateOfMindCalledBeautifulExpanded.ts",
@@ -2853,6 +2863,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "actionable-agile-metrics-for-predictability",
+    "title": "Actionable Agile Metrics for Predictability",
+    "author": "Daniel S. Vacanti",
+    "category": "Project Management & Agile",
+    "subcategory": "Kanban, Lean & Flow",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 70,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "d15ce40c",
+    "onePageSummary": {
+      "elevatorPitch": "Stop arguing over gut-feel estimates and start reading the hidden physics of your work. This book shows how three simple measurements turn chaotic schedules into surprisingly reliable forecasts.",
+      "coreThesis": "Predictability does not come from forcing people to work faster or guess better; it comes from managing the flow of work so that queues stay small, aging items get attention early, and forecasts reflect reality.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Actionable Agile Metrics for Predictability"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "adult-children-of-emotionally-immature-parents-how-to-heal-f",
     "title": "Adult Children of Emotionally Immature Parents: How to Heal from Distant, Rejecting, or Self-Involved Parents",
     "author": "Lindsay C. Gibson",
@@ -3106,6 +3154,44 @@ export const BOOK_CATALOG: Book[] = [
     "mindMap": {
       "id": "root",
       "label": "Agile Extension to the BABOK Guide"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "agile-retrospectives-making-good-teams-great",
+    "title": "Agile Retrospectives: Making Good Teams Great",
+    "author": "Esther Derby & Diana Larsen",
+    "category": "Project Management & Agile",
+    "subcategory": "Agile & Scrum Mastery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2006,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "fb263f78",
+    "onePageSummary": {
+      "elevatorPitch": "Most teams repeat the same mistakes because they never pause to examine how their own machine works. This book turns the awkward post-project debrief into a sharp, five-stage science lab for continuous team improvement.",
+      "coreThesis": "Good teams become great not by avoiding mistakes, but by building a safe, repeatable habit of inspecting their work and running small experiments to adapt. When you separate facts from judgments and focus on the system, honest reflection turns everyday friction into lasting progress.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Agile Retrospectives: Making Good Teams Great"
     },
     "reflectionExercises": [],
     "actionItems": [],
@@ -19672,6 +19758,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "managing-transitions-making-the-most-of-change",
+    "title": "Managing Transitions: Making the Most of Change",
+    "author": "William Bridges",
+    "category": "Project Management & Agile",
+    "subcategory": "Change Management & Transformation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 1991,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "ddaba4c6",
+    "onePageSummary": {
+      "elevatorPitch": "Most plans don't fail because the strategy is wrong\\u2014they fail because leaders update the map while forgetting the travelers are still mentally standing at the last station. William Bridges reveals the hidden psychological operating system that turns chaotic disruption into lasting momentum.",
+      "coreThesis": "Change is situational and happens to you, while transition is psychological and happens inside you. Unless you actively manage the human process of letting go, navigating uncertainty, and reorienting, even the smartest plans collapse under quiet resistance.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Managing Transitions: Making the Most of Change"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "managing-up-how-to-move-up-win-at-work-and-succeed-with-any-",
     "title": "Managing Up: How to Move up, Win at Work, and Succeed with Any Type of Boss",
     "author": "Mary Abbajay",
@@ -25330,6 +25454,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "prince2-managing-successful-projects",
+    "title": "PRINCE2: Managing Successful Projects",
+    "author": "AXELOS",
+    "category": "Project Management & Agile",
+    "subcategory": "Project Management & Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 95,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "a3d1f8b9",
+    "onePageSummary": {
+      "elevatorPitch": "Most projects do not fail because people lack talent; they fail because invisible feedback loops quietly pull them off course. PRINCE2 reveals the hidden wiring behind successful delivery\\u2014a simple system of checkpoints, clear roles, and honest reality checks that turns chaotic ambitions into calm, predictable results.",
+      "coreThesis": "Successful projects rely on structured feedback loops\\u2014clear ownership, product-first planning, and stage-by-stage reality checks\\u2014that keep effort tied to real value while giving teams freedom within clear boundaries.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "PRINCE2: Managing Successful Projects"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "principles-for-navigating-big-debt-crises",
     "title": "Principles for Navigating Big Debt Crises",
     "author": "Ray Dalio",
@@ -27564,6 +27726,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "scrum-a-pocket-guide",
+    "title": "Scrum: A Pocket Guide",
+    "author": "Gunther Verheyen",
+    "category": "Project Management & Agile",
+    "subcategory": "Agile & Scrum Mastery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2013,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "0ba3a6a3",
+    "onePageSummary": {
+      "elevatorPitch": "Complex work refuses to sit still inside a spreadsheet. Scrum: A Pocket Guide strips away corporate theater to reveal the lean, scientific engine that turns uncertainty into steady, real-world progress.",
+      "coreThesis": "Scrum is a lightweight, empirical framework built to tame complexity through short feedback loops, clear accountabilities, and honest transparency. You cannot predict your way to certainty, so you inspect reality frequently and adapt on the fly.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Scrum: A Pocket Guide"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -31320,6 +31520,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Leadership & Career",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "switch-how-to-change-things-when-change-is-hard",
+    "title": "Switch: How to Change Things When Change Is Hard",
+    "author": "Chip Heath & Dan Heath",
+    "category": "Project Management & Agile",
+    "subcategory": "Change Management & Transformation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2010,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "1d713b12",
+    "onePageSummary": {
+      "elevatorPitch": "Every stubborn change problem is really a tug-of-war between two minds inside your head and the terrain beneath your feet. Switch reveals the hidden wiring behind why smart people get stuck\\u2014and how small, clever tweaks can tip the entire system into motion.",
+      "coreThesis": "Lasting change happens only when you align the rational mind, the emotional drive, and the surrounding environment so they pull in the same direction.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Switch: How to Change Things When Change Is Hard"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -38918,6 +39156,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-great-scrummaster-scrummasterway",
+    "title": "The Great ScrumMaster: #ScrumMasterWay",
+    "author": "Zuzana Sochova",
+    "category": "Project Management & Agile",
+    "subcategory": "Agile & Scrum Mastery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2016,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "64a34faa",
+    "onePageSummary": {
+      "elevatorPitch": "Think of a team less like a machine you tighten with a wrench and more like a living garden whose hidden soil chemistry decides whether anything grows. The Great ScrumMaster reveals the invisible feedback loops behind collaboration\\u2014and shows how stepping back to tend the system turns ordinary teams into self-directed powerhouses.",
+      "coreThesis": "A great ScrumMaster does not manage people or chase tasks; they tune the surrounding system and adjust their own stance so the team naturally becomes capable, autonomous, and resilient.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Great ScrumMaster: #ScrumMasterWay"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-greater-discourse-on-voidness-maha-sunnata-sutta",
     "title": "The Greater Discourse on Voidness: Maha-Sunnata Sutta",
     "author": "Nyanamoli Thera",
@@ -42867,6 +43143,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-professional-product-owner-leveraging-scrum-as-a-competitive-advanta",
+    "title": "The Professional Product Owner: Leveraging Scrum as a Competitive Advantage",
+    "author": "Don McGreal & Ralph Jocham",
+    "category": "Project Management & Agile",
+    "subcategory": "Agile & Scrum Mastery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2018,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "f888be75",
+    "onePageSummary": {
+      "elevatorPitch": "Most teams mistake checking boxes for creating value, building flawless plans for a world that refuses to sit still. This book pulls back the curtain on the hidden feedback loops of Scrum, showing how a great Product Owner acts like a sharp scientist turning uncertainty into an unstoppable competitive edge.",
+      "coreThesis": "True competitive advantage comes from abandoning the illusion of perfect upfront plans and embracing a disciplined, empirical loop that maximizes real value through continuous learning. A Product Owner succeeds not by shipping the most features, but by relentlessly validating what matters most to customers and the business.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Professional Product Owner: Leveraging Scrum as a Competitive Advantage"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-progress-of-insight",
     "title": "The Progress of Insight",
     "author": "Mahasi Sayadaw",
@@ -44570,6 +44884,82 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-standard-for-portfolio-management",
+    "title": "The Standard for Portfolio Management",
+    "author": "Project Management Institute",
+    "category": "Project Management & Agile",
+    "subcategory": "Program & Portfolio Management",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "d79691a9",
+    "onePageSummary": {
+      "elevatorPitch": "Ever wonder why busy organizations work nonstop yet barely move forward? This book reveals the hidden steering system that turns scattered projects into one synchronized engine of real results.",
+      "coreThesis": "Doing projects well only solves half the puzzle. Lasting success comes from choosing the right mix of work, watching how the pieces affect one another, and constantly rebalancing as the world shifts.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Standard for Portfolio Management"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-standard-for-program-management",
+    "title": "The Standard for Program Management",
+    "author": "Project Management Institute",
+    "category": "Project Management & Agile",
+    "subcategory": "Program & Portfolio Management",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "5fd3aa30",
+    "onePageSummary": {
+      "elevatorPitch": "Ever wonder why ten smart teams working at full speed can still leave an organization spinning in place? This book reveals the hidden physics of coordination\\u2014showing how to link separate efforts together so the whole becomes wildly stronger than the sum of its parts.",
+      "coreThesis": "Big, complex goals fail when teams manage isolated tasks instead of the living connections between them. True progress comes from orchestrating related efforts as one adaptive system built to deliver lasting value.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Standard for Program Management"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
