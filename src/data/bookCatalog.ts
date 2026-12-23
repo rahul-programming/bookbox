@@ -14,6 +14,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "a-discourse-on-the-cula-vedalla-sutta": "./books/aDiscourseOnTheCulaVedallaSuttaExpanded.ts",
   "a-discourse-on-the-maha-vedalla-sutta": "./books/aDiscourseOnTheMahaVedallaSuttaExpanded.ts",
   "a-discourse-on-the-sakkapanha-sutta": "./books/aDiscourseOnTheSakkapanhaSuttaExpanded.ts",
+  "a-guide-to-the-business-analysis-body-of-knowledge-babok-guide": "./books/aGuideToTheBusinessAnalysisBodyOfKnowledgeBabokGuideExpanded.ts",
   "a-guide-to-the-good-life-the-ancient-art-of-stoic-joy": "./books/aGuideToTheGoodLifeTheAncientArtOfStoicJoyExpanded.ts",
   "a-handbook-of-rhetorical-devices": "./books/aHandbookOfRhetoricalDevicesExpanded.ts",
   "a-heart-of-wisdom-the-twin-verses-of-the-dhammapada": "./books/aHeartOfWisdomTheTwinVersesOfTheDhammapadaExpanded.ts",
@@ -41,6 +42,8 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "afford-anything": "./books/affordAnythingExpanded.ts",
   "after-buddhism-rethinking-dharma-for-a-secular-age": "./books/afterBuddhismRethinkingDharmaForASecularAgeExpanded.ts",
   "after-virtue": "./books/afterVirtueExpanded.ts",
+  "agile-and-business-analysis-practical-guidance-for-it-professionals": "./books/agileAndBusinessAnalysisPracticalGuidanceForItProfessionalsExpanded.ts",
+  "agile-extension-to-the-babok-guide": "./books/agileExtensionToTheBabokGuideExpanded.ts",
   "alchemy-the-dark-art-and-curious-science-of-creating-magic-i": "./books/alchemyTheDarkArtAndCuriousScienceOfCreatingMagicIExpanded.ts",
   "algorithms-to-live-by": "./books/algorithmsToLiveByExpanded.ts",
   "all-about-asset-allocation": "./books/allAboutAssetAllocationExpanded.ts",
@@ -135,6 +138,9 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "built-to-sell-creating-a-business-that-can-thrive-without-yo": "./books/builtToSellCreatingABusinessThatCanThriveWithoutYoExpanded.ts",
   "bullshit-jobs-on-bullshit": "./books/bullshitJobsOnBullshitExpanded.ts",
   "burnout-the-secret-to-unlocking-the-stress-cycle": "./books/burnoutTheSecretToUnlockingTheStressCycleExpanded.ts",
+  "business-analysis": "./books/businessAnalysisExpanded.ts",
+  "business-analysis-for-practitioners-a-practice-guide": "./books/businessAnalysisForPractitionersAPracticeGuideExpanded.ts",
+  "business-analysis-techniques-99-essential-tools-for-success": "./books/businessAnalysisTechniques99EssentialToolsForSuccessExpanded.ts",
   "can-t-hurt-me-master-your-mind-and-defy-the-odds": "./books/canTHurtMeMasterYourMindAndDefyTheOddsExpanded.ts",
   "captivate-the-science-of-succeeding-with-people": "./books/captivateTheScienceOfSucceedingWithPeopleExpanded.ts",
   "central-conception-of-buddhism-and-meaning-of-dharma": "./books/centralConceptionOfBuddhismAndMeaningOfDharmaExpanded.ts",
@@ -715,6 +721,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "so-good-they-can-t-ignore-you": "./books/soGoodTheyCanTIgnoreYouExpanded.ts",
   "so-good-they-can-t-ignore-you-why-skills-trump-passion-in-th": "./books/soGoodTheyCanTIgnoreYouWhySkillsTrumpPassionInThExpanded.ts",
   "socratic-logic": "./books/socraticLogicExpanded.ts",
+  "software-requirements": "./books/softwareRequirementsExpanded.ts",
   "solution-selling-creating-buyers-in-difficult-markets": "./books/solutionSellingCreatingBuyersInDifficultMarketsExpanded.ts",
   "solving-the-procrastination-puzzle": "./books/solvingTheProcrastinationPuzzleExpanded.ts",
   "somatics-reawakening-the-mind-s-control-of-movement": "./books/somaticsReawakeningTheMindSControlOfMovementExpanded.ts",
@@ -1208,6 +1215,8 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "untangled-guiding-teenage-girls-through-the-seven-transition": "./books/untangledGuidingTeenageGirlsThroughTheSevenTransitionExpanded.ts",
   "unwinding-anxiety": "./books/unwindingAnxietyExpanded.ts",
   "upside-of-stress-why-stress-is-good-for-you-and-how-to-get-g": "./books/upsideOfStressWhyStressIsGoodForYouAndHowToGetGExpanded.ts",
+  "user-stories-applied-for-agile-software-development": "./books/userStoriesAppliedForAgileSoftwareDevelopmentExpanded.ts",
+  "user-story-mapping-discover-the-whole-story-build-the-right-product": "./books/userStoryMappingDiscoverTheWholeStoryBuildTheRightProductExpanded.ts",
   "vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-": "./books/vagabondingAnUncommonGuideToTheArtOfLongTermWorldExpanded.ts",
   "valuation-measuring-and-managing-the-value-of-companies": "./books/valuationMeasuringAndManagingTheValueOfCompaniesExpanded.ts",
   "value-as-a-service-embracing-the-coming-disruption": "./books/valueAsAServiceEmbracingTheComingDisruptionExpanded.ts",
@@ -1271,6 +1280,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "working-with-emotional-intelligence": "./books/workingWithEmotionalIntelligenceExpanded.ts",
   "write-of-passage-digital-writing-treatises": "./books/writeOfPassageDigitalWritingTreatisesExpanded.ts",
   "write-once-read-forever-syntopic-knowledge": "./books/writeOnceReadForeverSyntopicKnowledgeExpanded.ts",
+  "writing-effective-use-cases": "./books/writingEffectiveUseCasesExpanded.ts",
   "yamaka-the-book-of-pairs": "./books/yamakaTheBookOfPairsExpanded.ts",
   "yes-50-scientifically-proven-ways-to-be-persuasive": "./books/yes50ScientificallyProvenWaysToBePersuasiveExpanded.ts",
   "you-are-here-discovering-the-magic-of-the-present-moment": "./books/youAreHereDiscoveringTheMagicOfThePresentMomentExpanded.ts",
@@ -1821,6 +1831,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "a-guide-to-the-business-analysis-body-of-knowledge-babok-guide",
+    "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide)",
+    "author": "IIBA",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "1b407448",
+    "onePageSummary": {
+      "elevatorPitch": "Organizations rarely fail because they cannot build solutions\\u2014they fail because they build the wrong thing with stunning efficiency. The BABOK Guide reveals the hidden wiring behind how real needs turn into working results.",
+      "coreThesis": "Lasting value only emerges when you understand the true need, the human context, and the interconnected system before designing a solution. Clarity about the problem is the highest-leverage tool in any organization.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide)"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -2846,6 +2894,82 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Philosophy",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "agile-and-business-analysis-practical-guidance-for-it-professionals",
+    "title": "Agile and Business Analysis: Practical Guidance for IT Professionals",
+    "author": "Debra Paul & Lynda Girvan",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "9836d5a3",
+    "onePageSummary": {
+      "elevatorPitch": "Agile speed without business analysis is just driving fast without a map. This book reveals the hidden feedback loops that turn fast-moving teams into genuinely smart problem-solvers.",
+      "coreThesis": "Agile does not eliminate business analysis; it transforms it from a heavy upfront document into a continuous, collaborative feedback loop that keeps fast teams aimed at real value.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Agile and Business Analysis: Practical Guidance for IT Professionals"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "agile-extension-to-the-babok-guide",
+    "title": "Agile Extension to the BABOK Guide",
+    "author": "IIBA",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "cd70146d",
+    "onePageSummary": {
+      "elevatorPitch": "Most projects do not fail because people stop working hard; they fail because teams build the wrong thing with stunning efficiency. This guide uncovers the quiet feedback loops that let you spot what actually matters before time and energy disappear.",
+      "coreThesis": "Good analysis in a fast-moving world is not about predicting the future perfectly upfront. It is about building rapid, honest feedback loops across every timescale so you always put your next ounce of effort where real value lives.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Agile Extension to the BABOK Guide"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -6414,6 +6538,120 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Productivity",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "business-analysis",
+    "title": "Business Analysis",
+    "author": "Debra Paul, James Cadle & David Parker",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 75,
+    "publishedYear": 2014,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "0f26d45d",
+    "onePageSummary": {
+      "elevatorPitch": "Every frustrating workplace glitch is usually a hidden system problem wearing a disguise. This book hands you the detective's lens to see the unseen feedback loops, decode what people truly need, and fix the right problem the first time.",
+      "coreThesis": "Successful change comes from understanding the whole system\\u2014people, processes, incentives, and context\\u2014before choosing a solution. When you ask sharper questions early, you avoid building the right answer to the wrong problem.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Business Analysis"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "business-analysis-for-practitioners-a-practice-guide",
+    "title": "Business Analysis for Practitioners: A Practice Guide",
+    "author": "Project Management Institute",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "98f7fecc",
+    "onePageSummary": {
+      "elevatorPitch": "Most expensive project disasters don't happen because teams built things poorly\\u2014they happen because teams brilliantly built the wrong thing. This guide reveals the hidden mechanics of asking sharper questions, mapping invisible human assumptions, and closing the feedback loop between a real-world problem and a working solution.",
+      "coreThesis": "Solutions only work when they are anchored to a verified root problem, not a knee-jerk assumption. Disciplined curiosity, clear traceability, and honest post-launch feedback turn chaotic guesswork into predictable real-world value.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Business Analysis for Practitioners: A Practice Guide"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "business-analysis-techniques-99-essential-tools-for-success",
+    "title": "Business Analysis Techniques: 99 Essential Tools for Success",
+    "author": "Debra Paul, James Cadle & Paul Turner",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2014,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "8396ca29",
+    "onePageSummary": {
+      "elevatorPitch": "Most big projects fail not because people build the wrong thing badly, but because they solve the wrong problem beautifully. This field guide opens up 99 practical lenses that reveal the hidden wiring behind how organizations think, stall, and change.",
+      "coreThesis": "Every organization is a tangle of interconnected habits, incentives, and workflows\\u2014and picking the right thinking tool lets you see the true bottleneck before you spend a dollar trying to fix it.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Business Analysis Techniques: 99 Essential Tools for Success"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -28437,6 +28675,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "software-requirements",
+    "title": "Software Requirements",
+    "author": "Karl Wiegers & Joy Beatty",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 160,
+    "publishedYear": 2013,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "9f0e7cd1",
+    "onePageSummary": {
+      "elevatorPitch": "Most software disasters are not coding bugs; they are tiny misunderstandings that snowball in the dark. This book pulls back the curtain on how human minds talk past each other\\u2014and gives you the practical blueprint to align what people want, what they say, and what actually gets built.",
+      "coreThesis": "Clear, shared requirements are the single highest-leverage habit in building software. Catching a fuzzy assumption in conversation costs pennies; fixing it after launch costs a fortune.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Software Requirements"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "solution-selling-creating-buyers-in-difficult-markets",
     "title": "Solution Selling: Creating Buyers in Difficult Markets",
     "author": "Michael T. Bosworth",
@@ -47152,6 +47428,82 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "user-stories-applied-for-agile-software-development",
+    "title": "User Stories Applied: For Agile Software Development",
+    "author": "Mike Cohn",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 105,
+    "publishedYear": 2004,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "5b481eae",
+    "onePageSummary": {
+      "elevatorPitch": "Most software projects fail not because people cannot build, but because written words quietly distort what humans actually meant. Mike Cohn reveals a surprisingly simple system\\u2014short index cards paired with real conversations\\u2014that turns foggy ideas into working products.",
+      "coreThesis": "Requirements are not fixed objects to be captured on paper; they are living discoveries that emerge through frequent conversation and fast feedback. Short, testable user stories keep teams aligned around real human value instead of bloated documentation.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "User Stories Applied: For Agile Software Development"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "user-story-mapping-discover-the-whole-story-build-the-right-product",
+    "title": "User Story Mapping: Discover the Whole Story, Build the Right Product",
+    "author": "Jeff Patton",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 90,
+    "publishedYear": 2014,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "79907b6f",
+    "onePageSummary": {
+      "elevatorPitch": "Most teams fail not because they work too slowly, but because they build from a flat shopping list while everyone pictures a different meal. User Story Mapping lays the whole journey out on a wall so teams spot the hidden gaps, build less, and deliver what actually matters.",
+      "coreThesis": "The goal of software development is not to finish more features or write perfect documents, but to build shared understanding of the whole human journey so teams can minimize what they build and maximize the real impact it creates.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "User Story Mapping: Discover the Whole Story, Build the Right Product"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-",
     "title": "Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel",
     "author": "Rolf Potts",
@@ -49541,6 +49893,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "writing-effective-use-cases",
+    "title": "Writing Effective Use Cases",
+    "author": "Alistair Cockburn",
+    "category": "Project Management & Agile",
+    "subcategory": "Business Analysis & Requirements",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 110,
+    "publishedYear": 2000,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "639754aa",
+    "onePageSummary": {
+      "elevatorPitch": "Every failed software project hides the same invisible fracture: people agreed on the words, not on the behavior. This book turns messy wish lists into crystal-clear cause-and-effect stories that expose hidden assumptions before a single line of code is written.",
+      "coreThesis": "A use case is not a diagram or a screen description; it is a plain-English contract describing how a system protects every stakeholder's interests when someone tries to reach a goal\\u2014especially when things go wrong.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Writing Effective Use Cases"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
