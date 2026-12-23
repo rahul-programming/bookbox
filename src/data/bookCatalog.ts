@@ -39,6 +39,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "abhidhamma-in-practice": "./books/abhidhammaInPracticeExpanded.ts",
   "abhidhamma-studies-researches-in-buddhist-psychology": "./books/abhidhammaStudiesResearchesInBuddhistPsychologyExpanded.ts",
   "abundant-exalted-immeasurable-the-brahmaviharas": "./books/abundantExaltedImmeasurableTheBrahmaviharasExpanded.ts",
+  "accelerate-the-science-of-lean-software-and-devops": "./books/accelerateTheScienceOfLeanSoftwareAndDevopsExpanded.ts",
   "adult-children-of-emotionally-immature-parents-how-to-heal-f": "./books/adultChildrenOfEmotionallyImmatureParentsHowToHealFExpanded.ts",
   "afford-anything": "./books/affordAnythingExpanded.ts",
   "after-buddhism-rethinking-dharma-for-a-secular-age": "./books/afterBuddhismRethinkingDharmaForASecularAgeExpanded.ts",
@@ -263,6 +264,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "emotions-revealed-recognizing-faces-and-feelings-to-improve-": "./books/emotionsRevealedRecognizingFacesAndFeelingsToImproveExpanded.ts",
   "endure-mind-body-and-the-curiously-elastic-limits-of-human-p": "./books/endureMindBodyAndTheCuriouslyElasticLimitsOfHumanPExpanded.ts",
   "escaping-the-build-trap-how-effective-product-management-cre": "./books/escapingTheBuildTrapHowEffectiveProductManagementCreExpanded.ts",
+  "essential-scrum-a-practical-guide-to-the-most-popular-agile-process": "./books/essentialScrumAPracticalGuideToTheMostPopularAgileProcessExpanded.ts",
   "essentialism-the-disciplined-pursuit-of-less": "./books/essentialismTheDisciplinedPursuitOfLessExpanded.ts",
   "ethics-for-the-new-millennium": "./books/ethicsForTheNewMillenniumExpanded.ts",
   "even-if-it-costs-me-my-life": "./books/evenIfItCostsMeMyLifeExpanded.ts",
@@ -358,6 +360,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "honoring-the-self": "./books/honoringTheSelfExpanded.ts",
   "hooked-how-to-build-habit-forming-products": "./books/hookedHowToBuildHabitFormingProductsExpanded.ts",
   "hope-and-help-for-your-nerves": "./books/hopeAndHelpForYourNervesExpanded.ts",
+  "how-big-things-get-done": "./books/howBigThingsGetDoneExpanded.ts",
   "how-not-to-be-wrong-the-power-of-mathematical-thinking": "./books/howNotToBeWrongThePowerOfMathematicalThinkingExpanded.ts",
   "how-to-be-a-stoic": "./books/howToBeAStoicExpanded.ts",
   "how-to-break-up-with-your-phone": "./books/howToBreakUpWithYourPhoneExpanded.ts",
@@ -417,6 +420,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "just-one-word-mindfulness": "./books/justOneWordMindfulnessExpanded.ts",
   "justice-what-s-the-right-thing-to-do": "./books/justiceWhatSTheRightThingToDoExpanded.ts",
   "kamma-and-its-fruit-explorations-in-buddhist-karma": "./books/kammaAndItsFruitExplorationsInBuddhistKarmaExpanded.ts",
+  "kanban-successful-evolutionary-change-for-your-technology-business": "./books/kanbanSuccessfulEvolutionaryChangeForYourTechnologyBusinessExpanded.ts",
   "karma-and-rebirth": "./books/karmaAndRebirthExpanded.ts",
   "kathavatthu-points-of-controversy": "./books/kathavatthuPointsOfControversyExpanded.ts",
   "keep-house-living-with-depression": "./books/keepHouseLivingWithDepressionExpanded.ts",
@@ -431,6 +435,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "lateral-thinking-creativity-step-by-step": "./books/lateralThinkingCreativityStepByStepExpanded.ts",
   "lead-with-a-story": "./books/leadWithAStoryExpanded.ts",
   "leaders-eat-last-why-some-teams-pull-together-and-others-don": "./books/leadersEatLastWhySomeTeamsPullTogetherAndOthersDonExpanded.ts",
+  "leading-change": "./books/leadingChangeExpanded.ts",
   "leading-sales-compensation-a-guide-to-designing-plans-that-d": "./books/leadingSalesCompensationAGuideToDesigningPlansThatDExpanded.ts",
   "learn-like-a-pro": "./books/learnLikeAProExpanded.ts",
   "learned-optimism": "./books/learnedOptimismExpanded.ts",
@@ -598,6 +603,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "peace-is-every-step-the-path-of-mindfulness-in-everyday-life": "./books/peaceIsEveryStepThePathOfMindfulnessInEverydayLifeExpanded.ts",
   "peak-performance": "./books/peakPerformanceExpanded.ts",
   "peak-secrets-from-the-new-science-of-expertise": "./books/peakSecretsFromTheNewScienceOfExpertiseExpanded.ts",
+  "peopleware-productive-projects-and-teams": "./books/peoplewareProductiveProjectsAndTeamsExpanded.ts",
   "perennial-seller-the-art-of-making-and-marketing-work-that-l": "./books/perennialSellerTheArtOfMakingAndMarketingWorkThatLExpanded.ts",
   "permission-to-feel": "./books/permissionToFeelExpanded.ts",
   "personal-space": "./books/personalSpaceExpanded.ts",
@@ -679,6 +685,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "scaling-up-how-a-few-companies-make-it-and-why-the-rest-don-": "./books/scalingUpHowAFewCompaniesMakeItAndWhyTheRestDonExpanded.ts",
   "scarcity-brain": "./books/scarcityBrainExpanded.ts",
   "scarcity-why-having-too-little-means-so-much": "./books/scarcityWhyHavingTooLittleMeansSoMuchExpanded.ts",
+  "scrum-the-art-of-doing-twice-the-work-in-half-the-time": "./books/scrumTheArtOfDoingTwiceTheWorkInHalfTheTimeExpanded.ts",
   "search-inside-yourself": "./books/searchInsideYourselfExpanded.ts",
   "searching-for-the-self": "./books/searchingForTheSelfExpanded.ts",
   "secrets-of-closing-the-sale": "./books/secretsOfClosingTheSaleExpanded.ts",
@@ -787,6 +794,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "teaching-and-training-at-pa-auk-monastery": "./books/teachingAndTrainingAtPaAukMonasteryExpanded.ts",
   "teachings-of-a-buddhist-monk": "./books/teachingsOfABuddhistMonkExpanded.ts",
   "teachings-on-love": "./books/teachingsOnLoveExpanded.ts",
+  "team-topologies-organizing-business-and-technology-teams-for-fast-flow": "./books/teamTopologiesOrganizingBusinessAndTechnologyTeamsForFastFlowExpanded.ts",
   "tech-powered-sales-achieve-superhuman-sales-skills": "./books/techPoweredSalesAchieveSuperhumanSalesSkillsExpanded.ts",
   "ted-talks-the-official-ted-guide-to-public-speaking": "./books/tedTalksTheOfficialTedGuideToPublicSpeakingExpanded.ts",
   "telling-lies-clues-to-deceit-in-the-marketplace-politics-and": "./books/tellingLiesCluesToDeceitInTheMarketplacePoliticsAndExpanded.ts",
@@ -1033,6 +1041,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-moral-animal": "./books/theMoralAnimalExpanded.ts",
   "the-more-of-less-finding-the-life-you-want-under-everything-": "./books/theMoreOfLessFindingTheLifeYouWantUnderEverythingExpanded.ts",
   "the-myth-of-sisyphus": "./books/theMythOfSisyphusExpanded.ts",
+  "the-mythical-man-month-essays-on-software-engineering": "./books/theMythicalManMonthEssaysOnSoftwareEngineeringExpanded.ts",
   "the-narcissist-you-know": "./books/theNarcissistYouKnowExpanded.ts",
   "the-nature-of-consciousness-essays-on-the-unity-of-mind-and-": "./books/theNatureOfConsciousnessEssaysOnTheUnityOfMindAndExpanded.ts",
   "the-nicomachean-ethics-explained": "./books/theNicomacheanEthicsExplainedExpanded.ts",
@@ -1095,6 +1104,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-sales-acceleration-formula-using-data-technology-and-inb": "./books/theSalesAccelerationFormulaUsingDataTechnologyAndInbExpanded.ts",
   "the-sandler-rules-49-timeless-selling-principles": "./books/theSandlerRules49TimelessSellingPrinciplesExpanded.ts",
   "the-scout-mindset": "./books/theScoutMindsetExpanded.ts",
+  "the-scrum-guide": "./books/theScrumGuideExpanded.ts",
   "the-second-mountain-the-quest-for-a-moral-life": "./books/theSecondMountainTheQuestForAMoralLifeExpanded.ts",
   "the-secret-language-of-money": "./books/theSecretLanguageOfMoneyExpanded.ts",
   "the-selfish-gene": "./books/theSelfishGeneExpanded.ts",
@@ -2790,6 +2800,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "accelerate-the-science-of-lean-software-and-devops",
+    "title": "Accelerate: The Science of Lean Software and DevOps",
+    "author": "Nicole Forsgren, Jez Humble & Gene Kim",
+    "category": "Project Management & Agile",
+    "subcategory": "Team Topologies & Engineering Ops",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 80,
+    "publishedYear": 2018,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "b593d966",
+    "onePageSummary": {
+      "elevatorPitch": "For decades, leaders assumed you had to choose between moving fast and staying safe\\u2014like a driver forced to pick between speed and working brakes. Accelerate pulls back the curtain with four years of hard data to show that the best teams don't trade one for the other: the very habits that make delivery faster are the exact ones that make it calmer, safer, and far more reliable.",
+      "coreThesis": "Speed and stability are not opposites; they are two sides of the same coin. When teams remove friction through smart technical habits, small batches, and a high-trust learning culture, they simultaneously deliver faster, break less, and build stronger, more resilient organizations.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Accelerate: The Science of Lean Software and DevOps"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -11299,6 +11347,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "essential-scrum-a-practical-guide-to-the-most-popular-agile-process",
+    "title": "Essential Scrum: A Practical Guide to the Most Popular Agile Process",
+    "author": "Kenneth S. Rubin",
+    "category": "Project Management & Agile",
+    "subcategory": "Agile & Scrum Mastery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 115,
+    "publishedYear": 2012,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "ae0fc9e4",
+    "onePageSummary": {
+      "elevatorPitch": "Complex work rarely unfolds like a neat assembly line\\u2014it behaves like weather, traffic, and living ecosystems. Essential Scrum reveals the hidden feedback mechanics that let ordinary teams turn constant uncertainty into steady, visible, high-trust progress.",
+      "coreThesis": "In unpredictable environments, rigid upfront predictions fail because reality keeps changing. The only reliable path to great outcomes is a disciplined cycle of small steps, radical transparency, honest inspection, and fast adaptation.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Essential Scrum: A Practical Guide to the Most Popular Agile Process"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "essentialism-the-disciplined-pursuit-of-less",
     "title": "Essentialism: The Disciplined Pursuit of Less",
     "author": "Greg McKeown",
@@ -14906,6 +14992,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "how-big-things-get-done",
+    "title": "How Big Things Get Done",
+    "author": "Bent Flyvbjerg & Dan Gardner",
+    "category": "Project Management & Agile",
+    "subcategory": "Risk, Scope & Estimation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2023,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "a7ea4b23",
+    "onePageSummary": {
+      "elevatorPitch": "Almost every ambitious project fails in the exact same predictable way\\u2014and it has almost nothing to do with bad luck. By studying thousands of real-world efforts from kitchen remodels to skyscrapers, this book reveals the hidden mechanics that let rare projects finish on time, on budget, and better than imagined.",
+      "coreThesis": "Big projects rarely fail because of freak accidents during execution; they fail because leaders rush through planning and under-invest in testing, experience, and modular design. Think slow in the safe zone of preparation, then act fast once the blueprint is proven.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "How Big Things Get Done"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "how-not-to-be-wrong-the-power-of-mathematical-thinking",
     "title": "How Not to Be Wrong: The Power of Mathematical Thinking",
     "author": "Jordan Ellenberg",
@@ -17146,6 +17270,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "kanban-successful-evolutionary-change-for-your-technology-business",
+    "title": "Kanban: Successful Evolutionary Change for Your Technology Business",
+    "author": "David J. Anderson",
+    "category": "Project Management & Agile",
+    "subcategory": "Kanban, Lean & Flow",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 100,
+    "publishedYear": 2010,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "64a350a6",
+    "onePageSummary": {
+      "elevatorPitch": "What if fixing a chaotic workplace didn't require blowing up the org chart or firing up a massive transformation? This book reveals the hidden physics of workflow\\u2014showing how a few simple visual signals and hard limits on multitasking can turn a jammed freeway into a calm, fast-moving lane.",
+      "coreThesis": "Start with what you do now, make the work visible, and limit work in progress. When you stop overloading the system, flow reveals every hidden bottleneck and evolutionary improvement happens naturally.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Kanban: Successful Evolutionary Change for Your Technology Business"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "karma-and-rebirth",
     "title": "Karma and Rebirth",
     "author": "Nyanatiloka Mahathera",
@@ -17673,6 +17835,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Leadership & Career",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "leading-change",
+    "title": "Leading Change",
+    "author": "John P. Kotter",
+    "category": "Project Management & Agile",
+    "subcategory": "Change Management & Transformation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 1996,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "92317eed",
+    "onePageSummary": {
+      "elevatorPitch": "Ever wonder why a brilliant plan stalls the moment it meets real people? John Kotter pulls back the curtain on the hidden physics of change\\u2014and shows the exact sequence that turns stubborn inertia into lasting momentum.",
+      "coreThesis": "Lasting change happens in a strict, sequential chain reaction\\u2014driven by emotional urgency, clear vision, and leadership\\u2014not by top-down memos or shortcut fixes. Skip a single link in the sequence, and the system quietly snaps back to its old shape.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Leading Change"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -24019,6 +24219,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "peopleware-productive-projects-and-teams",
+    "title": "Peopleware: Productive Projects and Teams",
+    "author": "Tom DeMarco & Timothy Lister",
+    "category": "Project Management & Agile",
+    "subcategory": "Team Topologies & Engineering Ops",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 130,
+    "publishedYear": 1987,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "f3291e75",
+    "onePageSummary": {
+      "elevatorPitch": "Most projects do not fail because the math is wrong or the tools are broken\\u2014they fail because the human system is quietly sabotaged. Peopleware reveals the hidden physics of workspaces, flow states, and team chemistry that turn ordinary groups into unstoppable builders.",
+      "coreThesis": "The major problems of our work are not so much technological as sociological in nature. Protecting human focus, dignity, and team chemistry unlocks far greater productivity than any tool, methodology, or overtime push ever will.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Peopleware: Productive Projects and Teams"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "perennial-seller-the-art-of-making-and-marketing-work-that-l",
     "title": "Perennial Seller: The Art of Making and Marketing Work That Lasts",
     "author": "Ryan Holiday",
@@ -27088,6 +27326,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "scrum-the-art-of-doing-twice-the-work-in-half-the-time",
+    "title": "Scrum: The Art of Doing Twice the Work in Half the Time",
+    "author": "Jeff Sutherland",
+    "category": "Project Management & Agile",
+    "subcategory": "Agile & Scrum Mastery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2014,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "8a18b0bc",
+    "onePageSummary": {
+      "elevatorPitch": "What if most of our frustration at work comes not from lazy people, but from a broken operating system designed to fight human nature? Scrum reveals the hidden feedback loops that let ordinary teams produce extraordinary results in half the time.",
+      "coreThesis": "Complex work cannot be controlled through rigid prediction; it thrives through short, transparent feedback loops, autonomous small teams, and ruthless elimination of waste. When systems align with how humans naturally think and collaborate, speed and quality rise together.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Scrum: The Art of Doing Twice the Work in Half the Time"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -31185,6 +31461,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "team-topologies-organizing-business-and-technology-teams-for-fast-flow",
+    "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
+    "author": "Matthew Skelton & Manuel Pais",
+    "category": "Project Management & Agile",
+    "subcategory": "Team Topologies & Engineering Ops",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2019,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "61208d3a",
+    "onePageSummary": {
+      "elevatorPitch": "Ever wonder why adding more smart people to a project somehow makes everything slower? Team Topologies reveals the hidden physics of how organizations actually build software\\u2014and shows how rearranging a few simple human connections unlocks astonishing speed.",
+      "coreThesis": "Fast, reliable software delivery does not come from pushing people harder, but from deliberately shaping small teams and their communication paths to match the architecture you want to build.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Team Topologies: Organizing Business and Technology Teams for Fast Flow"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -40530,6 +40844,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-mythical-man-month-essays-on-software-engineering",
+    "title": "The Mythical Man-Month: Essays on Software Engineering",
+    "author": "Frederick P. Brooks Jr.",
+    "category": "Project Management & Agile",
+    "subcategory": "Project Management & Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 75,
+    "publishedYear": 1975,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "4d2dce5e",
+    "onePageSummary": {
+      "elevatorPitch": "Adding more people to a late project works like pouring more cooks into a tiny kitchen\\u2014you don't get dinner faster, you just get chaos. Frederick Brooks reveals the hidden systems physics behind why complex projects slip and how smart teams stay nimble.",
+      "coreThesis": "Complex projects are bound by communication physics, not simple math: people and months cannot be swapped freely, and adding more hands to a late job makes it later.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Mythical Man-Month: Essays on Software Engineering"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-narcissist-you-know",
     "title": "The Narcissist You Know",
     "author": "Joseph Burgo",
@@ -42881,6 +43233,44 @@ export const BOOK_CATALOG: Book[] = [
     "tags": [
       "Psychology",
       "Core Insights"
+    ]
+  },
+  {
+    "id": "the-scrum-guide",
+    "title": "The Scrum Guide",
+    "author": "Ken Schwaber & Jeff Sutherland",
+    "category": "Project Management & Agile",
+    "subcategory": "Agile & Scrum Mastery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2020,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "49b46527",
+    "onePageSummary": {
+      "elevatorPitch": "Think of a kitchen that cooks tasting menus instead of locking in a rigid banquet months ahead. The Scrum Guide reveals the tiny set of feedback loops that let teams adapt to reality as fast as it changes.",
+      "coreThesis": "Complex work cannot be solved through rigid prediction alone; it yields to small, empowered teams running fast, transparent cycles of inspection and adaptation.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Scrum Guide"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
     ]
   },
   {
