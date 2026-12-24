@@ -27,6 +27,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "a-path-with-heart-a-guide-through-the-perils-and-promises-of": "./books/aPathWithHeartAGuideThroughThePerilsAndPromisesOfExpanded.ts",
   "a-policy-of-kindness-anthology-of-writings": "./books/aPolicyOfKindnessAnthologyOfWritingsExpanded.ts",
   "a-practical-guide-to-vipassana-meditation": "./books/aPracticalGuideToVipassanaMeditationExpanded.ts",
+  "a-project-guide-to-ux-design": "./books/aProjectGuideToUxDesignExpanded.ts",
   "a-random-walk-down-wall-street": "./books/aRandomWalkDownWallStreetExpanded.ts",
   "a-simple-way-the-heart-of-the-practice": "./books/aSimpleWayTheHeartOfThePracticeExpanded.ts",
   "a-small-treatise-on-the-great-virtues": "./books/aSmallTreatiseOnTheGreatVirtuesExpanded.ts",
@@ -41,6 +42,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "abundant-exalted-immeasurable-the-brahmaviharas": "./books/abundantExaltedImmeasurableTheBrahmaviharasExpanded.ts",
   "accelerate-the-science-of-lean-software-and-devops": "./books/accelerateTheScienceOfLeanSoftwareAndDevopsExpanded.ts",
   "actionable-agile-metrics-for-predictability": "./books/actionableAgileMetricsForPredictabilityExpanded.ts",
+  "adkar-a-model-for-change-in-business-government-and-our-community": "./books/adkarAModelForChangeInBusinessGovernmentAndOurCommunityExpanded.ts",
   "adult-children-of-emotionally-immature-parents-how-to-heal-f": "./books/adultChildrenOfEmotionallyImmatureParentsHowToHealFExpanded.ts",
   "afford-anything": "./books/affordAnythingExpanded.ts",
   "after-buddhism-rethinking-dharma-for-a-secular-age": "./books/afterBuddhismRethinkingDharmaForASecularAgeExpanded.ts",
@@ -109,6 +111,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "beyond-distraction-five-ways-to-focus-the-mind": "./books/beyondDistractionFiveWaysToFocusTheMindExpanded.ts",
   "beyond-mindfulness-in-plain-english": "./books/beyondMindfulnessInPlainEnglishExpanded.ts",
   "beyond-religion-ethics-for-a-whole-world": "./books/beyondReligionEthicsForAWholeWorldExpanded.ts",
+  "beyond-the-wall-of-resistance": "./books/beyondTheWallOfResistanceExpanded.ts",
   "bhavana-mind-development-in-everyday-reality": "./books/bhavanaMindDevelopmentInEverydayRealityExpanded.ts",
   "big-magic-creative-living-beyond-fear": "./books/bigMagicCreativeLivingBeyondFearExpanded.ts",
   "bird-by-bird-some-instructions-on-writing-and-life": "./books/birdByBirdSomeInstructionsOnWritingAndLifeExpanded.ts",
@@ -155,6 +158,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "can-t-hurt-me-master-your-mind-and-defy-the-odds": "./books/canTHurtMeMasterYourMindAndDefyTheOddsExpanded.ts",
   "captivate-the-science-of-succeeding-with-people": "./books/captivateTheScienceOfSucceedingWithPeopleExpanded.ts",
   "central-conception-of-buddhism-and-meaning-of-dharma": "./books/centralConceptionOfBuddhismAndMeaningOfDharmaExpanded.ts",
+  "change-anything-the-new-science-of-personal-success": "./books/changeAnythingTheNewScienceOfPersonalSuccessExpanded.ts",
   "choose-fi-your-blueprint-to-financial-independence": "./books/chooseFiYourBlueprintToFinancialIndependenceExpanded.ts",
   "chronicles-of-dhamma-historical-perspectives": "./books/chroniclesOfDhammaHistoricalPerspectivesExpanded.ts",
   "citta-and-cetasika-mind-and-mental-factors": "./books/cittaAndCetasikaMindAndMentalFactorsExpanded.ts",
@@ -335,6 +339,8 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "fundamentals-of-buddhism-four-lectures": "./books/fundamentalsOfBuddhismFourLecturesExpanded.ts",
   "fundamentals-of-vipassana-meditation": "./books/fundamentalsOfVipassanaMeditationExpanded.ts",
   "gaining-inner-peace-through-satipatthana": "./books/gainingInnerPeaceThroughSatipatthanaExpanded.ts",
+  "gao-cost-estimating-and-assessment-guide": "./books/gaoCostEstimatingAndAssessmentGuideExpanded.ts",
+  "gao-schedule-assessment-guide": "./books/gaoScheduleAssessmentGuideExpanded.ts",
   "gap-selling-getting-the-customer-to-yes": "./books/gapSellingGettingTheCustomerToYesExpanded.ts",
   "gaslighting-recognize-manipulative-and-emotionally-abusive-p": "./books/gaslightingRecognizeManipulativeAndEmotionallyAbusivePExpanded.ts",
   "gentle-bridges-conversations-with-the-dalai-lama-on-mind-sciences": "./books/gentleBridgesConversationsWithTheDalaiLamaOnMindSciencesExpanded.ts",
@@ -542,6 +548,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "meditations": "./books/meditationsExpanded.ts",
   "meet-the-frugalwoods-achieving-freedom-through-minimal-spend": "./books/meetTheFrugalwoodsAchievingFreedomThroughMinimalSpendExpanded.ts",
   "meeting-the-shadow-the-hidden-power-of-the-dark-side-of-huma": "./books/meetingTheShadowTheHiddenPowerOfTheDarkSideOfHumaExpanded.ts",
+  "megaprojects-and-risk-an-anatomy-of-ambition": "./books/megaprojectsAndRiskAnAnatomyOfAmbitionExpanded.ts",
   "memories-dreams-reflections": "./books/memoriesDreamsReflectionsExpanded.ts",
   "methods-of-persuasion": "./books/methodsOfPersuasionExpanded.ts",
   "mind-in-comfort-and-ease-the-vision-of-the-great-perfection": "./books/mindInComfortAndEaseTheVisionOfTheGreatPerfectionExpanded.ts",
@@ -652,6 +659,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "power-why-some-people-have-it-and-others-don-t": "./books/powerWhySomePeopleHaveItAndOthersDonTExpanded.ts",
   "practical-people-engagement-leading-change-through-relationships": "./books/practicalPeopleEngagementLeadingChangeThroughRelationshipsExpanded.ts",
   "practical-vipassana-meditative-exercises": "./books/practicalVipassanaMeditativeExercisesExpanded.ts",
+  "practice-standard-for-scheduling": "./books/practiceStandardForSchedulingExpanded.ts",
   "pre-suasion-a-revolutionary-way-to-influence-and-persuade": "./books/preSuasionARevolutionaryWayToInfluenceAndPersuadeExpanded.ts",
   "predictable-revenue-turn-your-business-into-a-sales-machine-": "./books/predictableRevenueTurnYourBusinessIntoASalesMachineExpanded.ts",
   "predictably-irrational-the-hidden-forces-that-shape-our-deci": "./books/predictablyIrrationalTheHiddenForcesThatShapeOurDeciExpanded.ts",
@@ -1037,6 +1045,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-handbook-of-program-management": "./books/theHandbookOfProgramManagementExpanded.ts",
   "the-hard-thing-about-hard-things-building-a-business-when-th": "./books/theHardThingAboutHardThingsBuildingABusinessWhenThExpanded.ts",
   "the-heart-of-buddhist-meditation": "./books/theHeartOfBuddhistMeditationExpanded.ts",
+  "the-heart-of-change": "./books/theHeartOfChangeExpanded.ts",
   "the-heart-of-compassion-a-practical-approach": "./books/theHeartOfCompassionAPracticalApproachExpanded.ts",
   "the-heart-of-practice-ajaan-mun-s-dhamma-sermons": "./books/theHeartOfPracticeAjaanMunSDhammaSermonsExpanded.ts",
   "the-heart-of-the-buddha-s-teaching": "./books/theHeartOfTheBuddhaSTeachingExpanded.ts",
@@ -1108,6 +1117,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-one-thing": "./books/theOneThingExpanded.ts",
   "the-other-shore-a-new-translation-of-the-heart-sutra": "./books/theOtherShoreANewTranslationOfTheHeartSutraExpanded.ts",
   "the-outsiders-eight-unconventional-ceos-and-their-radically-": "./books/theOutsidersEightUnconventionalCeosAndTheirRadicallyExpanded.ts",
+  "the-oxford-handbook-of-project-management": "./books/theOxfordHandbookOfProjectManagementExpanded.ts",
   "the-oxygen-advantage": "./books/theOxygenAdvantageExpanded.ts",
   "the-pali-literature-of-ceylon": "./books/thePaliLiteratureOfCeylonExpanded.ts",
   "the-paper-solution-what-to-shred-what-to-save-and-how-to-sto": "./books/thePaperSolutionWhatToShredWhatToSaveAndHowToStoExpanded.ts",
@@ -2409,6 +2419,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "a-project-guide-to-ux-design",
+    "title": "A Project Guide to UX Design",
+    "author": "Russ Unger & Carolyn Chandler",
+    "category": "Project Management & Agile",
+    "subcategory": "Governance, Quality & Value Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 80,
+    "publishedYear": 2009,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "dd98f9f7",
+    "onePageSummary": {
+      "elevatorPitch": "Every digital product is an invisible ecosystem of human habits, business pressures, and technical constraints. This book hands you the field guide to map those hidden forces, test your ideas cheaply, and guide a project from messy hunch to working reality.",
+      "coreThesis": "Great user experience is never an accident of taste; it is the predictable result of mapping the whole project ecosystem early, keeping every stakeholder aligned around real evidence, and testing small models before building the final structure.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "A Project Guide to UX Design"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "a-random-walk-down-wall-street",
     "title": "A Random Walk Down Wall Street",
     "author": "Burton G. Malkiel",
@@ -2928,6 +2976,44 @@ export const BOOK_CATALOG: Book[] = [
     "mindMap": {
       "id": "root",
       "label": "Actionable Agile Metrics for Predictability"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "adkar-a-model-for-change-in-business-government-and-our-community",
+    "title": "ADKAR: A Model for Change in Business, Government, and Our Community",
+    "author": "Jeffrey M. Hiatt",
+    "category": "Project Management & Agile",
+    "subcategory": "Change Management & Transformation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2006,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "6639cecc",
+    "onePageSummary": {
+      "elevatorPitch": "Organizations rarely change all at once\\u2014they change one nervous system at a time. ADKAR cracks open the five-step sequence that turns human hesitation into lasting momentum.",
+      "coreThesis": "Lasting change only happens when every individual moves sequentially through Awareness, Desire, Knowledge, Ability, and Reinforcement. Skip a step, and the system quietly snaps back to its old equilibrium.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "ADKAR: A Model for Change in Business, Government, and Our Community"
     },
     "reflectionExercises": [],
     "actionItems": [],
@@ -5522,6 +5608,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "beyond-the-wall-of-resistance",
+    "title": "Beyond the Wall of Resistance",
+    "author": "Rick Maurer",
+    "category": "Project Management & Agile",
+    "subcategory": "Change Management & Transformation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 1996,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "a0ea3ddd",
+    "onePageSummary": {
+      "elevatorPitch": "Most change initiatives crash not because the plan is bad, but because leaders try to argue with human biology using PowerPoint slides. Rick Maurer pulls back the curtain on the hidden three-level feedback loop that makes smart people dig in their heels\\u2014and shows how to turn pushback into fuel.",
+      "coreThesis": "Resistance is not the enemy of change; it is a natural, diagnostic feedback loop. When leaders match their response to the real level of resistance\\u2014information, emotion, or trust\\u2014change stops feeling like a battle and starts gaining momentum.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Beyond the Wall of Resistance"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "bhavana-mind-development-in-everyday-reality",
     "title": "Bhavana: Mind Development in Everyday Reality",
     "author": "Chanmyay Sayadaw (U Janakabhivamsa)",
@@ -7264,6 +7388,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "change-anything-the-new-science-of-personal-success",
+    "title": "Change Anything: The New Science of Personal Success",
+    "author": "Kerry Patterson et al.",
+    "category": "Project Management & Agile",
+    "subcategory": "Change Management & Transformation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2011,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "54f34a8e",
+    "onePageSummary": {
+      "elevatorPitch": "What if your failed resolutions were never a character flaw, but a physics problem? Change Anything pulls back the curtain on the six invisible forces that silently control your habits\\u2014and shows you how to flip them in your favor.",
+      "coreThesis": "Lasting personal change rarely comes from stronger willpower. It happens when you map and align the six personal, social, and environmental forces that quietly shape your behavior every single day.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Change Anything: The New Science of Personal Success"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -14097,6 +14259,82 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "gao-cost-estimating-and-assessment-guide",
+    "title": "GAO Cost Estimating and Assessment Guide",
+    "author": "U.S. Government Accountability Office",
+    "category": "Project Management & Agile",
+    "subcategory": "Risk, Scope & Estimation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 80,
+    "publishedYear": 2020,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "f841fcfb",
+    "onePageSummary": {
+      "elevatorPitch": "Ever wonder why a simple kitchen remodel or a massive infrastructure project somehow doubles in price overnight? This guide pulls back the curtain on the hidden psychology and systems mechanics of forecasting\\u2014showing how to replace wishful guessing with honest, resilient numbers.",
+      "coreThesis": "Reliable cost estimates don't come from smarter guesses\\u2014they come from a repeatable, transparent system that exposes hidden assumptions, honors uncertainty, and learns from real data.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "GAO Cost Estimating and Assessment Guide"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "gao-schedule-assessment-guide",
+    "title": "GAO Schedule Assessment Guide",
+    "author": "U.S. Government Accountability Office",
+    "category": "Project Management & Agile",
+    "subcategory": "Risk, Scope & Estimation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "af9067cb",
+    "onePageSummary": {
+      "elevatorPitch": "A schedule is not a wish list pinned to a wall\\u2014it is a dynamic, interconnected machine. This guide reveals the ten hidden structural laws that separate reliable forecasts from expensive illusions.",
+      "coreThesis": "A reliable schedule is a living, logic-driven model of reality\\u2014not a collection of hopeful dates. When every task, dependency, resource, and risk is connected into one honest system, surprises shrink and delivery becomes predictable.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "GAO Schedule Assessment Guide"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -21963,6 +22201,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "megaprojects-and-risk-an-anatomy-of-ambition",
+    "title": "Megaprojects and Risk: An Anatomy of Ambition",
+    "author": "Bent Flyvbjerg, Nils Bruzelius & Werner Rothengatter",
+    "category": "Project Management & Agile",
+    "subcategory": "Risk, Scope & Estimation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2003,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "48c45e9f",
+    "onePageSummary": {
+      "elevatorPitch": "Ever wonder why colossal bridges, tunnels, and rail lines almost always cost way more and deliver way less than promised? This book pulls back the curtain on the hidden incentive loops that make big ambitions bend reality\\u2014and reveals the four simple guardrails that keep them honest.",
+      "coreThesis": "Megaprojects routinely fail on cost and demand not because forecasting is impossible, but because closed-door incentives reward rosy optimism and shield decision-makers from the consequences of being wrong. Cure the accountability loop, and the numbers suddenly turn honest.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Megaprojects and Risk: An Anatomy of Ambition"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "memories-dreams-reflections",
     "title": "Memories, Dreams, Reflections",
     "author": "Carl G. Jung",
@@ -26135,6 +26411,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "practice-standard-for-scheduling",
+    "title": "Practice Standard for Scheduling",
+    "author": "Project Management Institute",
+    "category": "Project Management & Agile",
+    "subcategory": "Risk, Scope & Estimation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2019,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "5a5f13a2",
+    "onePageSummary": {
+      "elevatorPitch": "Most timelines fail because they are wish lists disguised as calendars. This guide reveals the hidden physics of how time, dependencies, and resources actually interact\\u2014so you can build a schedule that bends without breaking when reality pushes back.",
+      "coreThesis": "A schedule is not a static calendar of hopes; it is a dynamic model of cause and effect. When you connect every piece honestly and update it with real feedback, you turn uncertainty into a navigable system.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Practice Standard for Scheduling"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -40754,6 +41068,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-heart-of-change",
+    "title": "The Heart of Change",
+    "author": "John P. Kotter & Dan S. Cohen",
+    "category": "Project Management & Agile",
+    "subcategory": "Change Management & Transformation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2002,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "fb765faf",
+    "onePageSummary": {
+      "elevatorPitch": "Data almost never changes human behavior\\u2014emotion does. This book pulls back the curtain on the hidden See-Feel-Change loop that quietly drives every successful real-world transformation.",
+      "coreThesis": "People rarely change because you give them analysis that shifts their thinking. They change because you show them a vivid truth that shifts their feelings.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Heart of Change"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-heart-of-compassion-a-practical-approach",
     "title": "The Heart of Compassion: A Practical Approach",
     "author": "Dalai Lama",
@@ -43445,6 +43797,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Business & Strategy",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-oxford-handbook-of-project-management",
+    "title": "The Oxford Handbook of Project Management",
+    "author": "Peter W. G. Morris, Jonas Soderlund & Jeffrey K. Pinto",
+    "category": "Project Management & Agile",
+    "subcategory": "Governance, Quality & Value Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 105,
+    "publishedYear": 2011,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "2498446d",
+    "onePageSummary": {
+      "elevatorPitch": "Most people think project management is just making a neat to-do list with deadlines. This landmark handbook pulls back the curtain to reveal the hidden psychology, power dynamics, feedback loops, and real-world ecosystems that actually decide whether bold ideas come to life or collapse under their own weight.",
+      "coreThesis": "Projects are not predictable assembly lines you control with rigid checklists; they are dynamic, human systems shaped by psychology, networks, and uncertainty. Mastering them means understanding both the formal rules and the hidden social and cognitive forces driving behavior underneath.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Oxford Handbook of Project Management"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
