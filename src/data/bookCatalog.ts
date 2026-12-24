@@ -89,6 +89,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "awareness-alone-is-not-enough": "./books/awarenessAloneIsNotEnoughExpanded.ts",
   "awe-the-new-science-of-everyday-wonder-and-how-it-can-transf": "./books/aweTheNewScienceOfEverydayWonderAndHowItCanTransfExpanded.ts",
   "banter-master-small-talk-sexy-banter-and-flirting": "./books/banterMasterSmallTalkSexyBanterAndFlirtingExpanded.ts",
+  "bare-knuckled-project-management": "./books/bareKnuckledProjectManagementExpanded.ts",
   "bargaining-for-advantage-negotiation-strategies-for-reasonab": "./books/bargainingForAdvantageNegotiationStrategiesForReasonabExpanded.ts",
   "be-as-you-are-the-teachings-of-sri-ramana-maharshi": "./books/beAsYouAreTheTeachingsOfSriRamanaMaharshiExpanded.ts",
   "be-here-now": "./books/beHereNowExpanded.ts",
@@ -177,6 +178,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "contemplation-of-feeling-the-second-foundation": "./books/contemplationOfFeelingTheSecondFoundationExpanded.ts",
   "contemplation-of-the-mind-the-third-foundation": "./books/contemplationOfTheMindTheThirdFoundationExpanded.ts",
   "content-inc-how-entrepreneurs-use-content-to-build-massive-a": "./books/contentIncHowEntrepreneursUseContentToBuildMassiveAExpanded.ts",
+  "continuous-delivery": "./books/continuousDeliveryExpanded.ts",
   "continuous-discovery-habits-discover-products-that-create-cu": "./books/continuousDiscoveryHabitsDiscoverProductsThatCreateCuExpanded.ts",
   "continuous-mindfulness-in-dynamic-living": "./books/continuousMindfulnessInDynamicLivingExpanded.ts",
   "conversational-intelligence-how-great-leaders-build-trust-an": "./books/conversationalIntelligenceHowGreatLeadersBuildTrustAnExpanded.ts",
@@ -257,6 +259,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "dorie-clark-stand-out-how-to-find-your-breakthrough-idea-and": "./books/dorieClarkStandOutHowToFindYourBreakthroughIdeaAndExpanded.ts",
   "doubt-is-their-product": "./books/doubtIsTheirProductExpanded.ts",
   "dying-for-a-paycheck": "./books/dyingForAPaycheckExpanded.ts",
+  "dynamic-reteaming-the-art-and-wisdom-of-changing-teams": "./books/dynamicReteamingTheArtAndWisdomOfChangingTeamsExpanded.ts",
   "dzogchen-heart-essence-of-the-great-perfection": "./books/dzogchenHeartEssenceOfTheGreatPerfectionExpanded.ts",
   "early-buddhist-meditation-studies": "./books/earlyBuddhistMeditationStudiesExpanded.ts",
   "early-buddhist-metaphysics": "./books/earlyBuddhistMetaphysicsExpanded.ts",
@@ -652,6 +655,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "principles-for-navigating-big-debt-crises": "./books/principlesForNavigatingBigDebtCrisesExpanded.ts",
   "principles-life-and-work": "./books/principlesLifeAndWorkExpanded.ts",
   "process-of-consciousness-according-to-abhidhamma": "./books/processOfConsciousnessAccordingToAbhidhammaExpanded.ts",
+  "project-management-a-systems-approach-to-planning-scheduling-and-control": "./books/projectManagementASystemsApproachToPlanningSchedulingAndControlExpanded.ts",
   "project-management-absolute-beginner-s-guide": "./books/projectManagementAbsoluteBeginnerSGuideExpanded.ts",
   "projectthink-why-good-managers-make-poor-project-choices": "./books/projectthinkWhyGoodManagersMakePoorProjectChoicesExpanded.ts",
   "protection-through-satipatthana": "./books/protectionThroughSatipatthanaExpanded.ts",
@@ -707,6 +711,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "say-what-you-mean-a-mindful-approach-to-nonviolent-communica": "./books/sayWhatYouMeanAMindfulApproachToNonviolentCommunicaExpanded.ts",
   "saying-no-to-say-yes": "./books/sayingNoToSayYesExpanded.ts",
   "scale": "./books/scaleExpanded.ts",
+  "scaling-lean-agile-development": "./books/scalingLeanAgileDevelopmentExpanded.ts",
   "scaling-up-how-a-few-companies-make-it-and-why-the-rest-don-": "./books/scalingUpHowAFewCompaniesMakeItAndWhyTheRestDonExpanded.ts",
   "scarcity-brain": "./books/scarcityBrainExpanded.ts",
   "scarcity-why-having-too-little-means-so-much": "./books/scarcityWhyHavingTooLittleMeansSoMuchExpanded.ts",
@@ -800,6 +805,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "storyworthy-engage-teach-persuade-and-change-your-life-throu": "./books/storyworthyEngageTeachPersuadeAndChangeYourLifeThrouExpanded.ts",
   "straight-from-the-heart-dhamma-talks": "./books/straightFromTheHeartDhammaTalksExpanded.ts",
   "strangers-to-ourselves-discovering-the-adaptive-unconscious": "./books/strangersToOurselvesDiscoveringTheAdaptiveUnconsciousExpanded.ts",
+  "strategic-project-management-made-simple": "./books/strategicProjectManagementMadeSimpleExpanded.ts",
   "strategic-selling-the-unique-sales-system-proven-successful-": "./books/strategicSellingTheUniqueSalesSystemProvenSuccessfulExpanded.ts",
   "strategize-product-strategy-and-product-roadmap-practices": "./books/strategizeProductStrategyAndProductRoadmapPracticesExpanded.ts",
   "strategize-to-win": "./books/strategizeToWinExpanded.ts",
@@ -870,6 +876,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-art-of-speaking": "./books/theArtOfSpeakingExpanded.ts",
   "the-art-of-thinking-clearly": "./books/theArtOfThinkingClearlyExpanded.ts",
   "the-art-of-war": "./books/theArtOfWarExpanded.ts",
+  "the-art-of-war-for-project-managers": "./books/theArtOfWarForProjectManagersExpanded.ts",
   "the-art-of-work": "./books/theArtOfWorkExpanded.ts",
   "the-artist-s-journey": "./books/theArtistSJourneyExpanded.ts",
   "the-artist-s-way-a-spiritual-path-to-higher-creativity": "./books/theArtistSWayASpiritualPathToHigherCreativityExpanded.ts",
@@ -938,9 +945,11 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-daily-stoic-366-meditations-on-wisdom-perseverance-and-t": "./books/theDailyStoic366MeditationsOnWisdomPerseveranceAndTExpanded.ts",
   "the-dance-of-anger": "./books/theDanceOfAngerExpanded.ts",
   "the-dawn-of-abhidharma": "./books/theDawnOfAbhidharmaExpanded.ts",
+  "the-deadline-a-novel-about-project-management": "./books/theDeadlineANovelAboutProjectManagementExpanded.ts",
   "the-definitive-book-of-body-language": "./books/theDefinitiveBookOfBodyLanguageExpanded.ts",
   "the-demon-haunted-world": "./books/theDemonHauntedWorldExpanded.ts",
   "the-denial-of-death": "./books/theDenialOfDeathExpanded.ts",
+  "the-devops-handbook": "./books/theDevopsHandbookExpanded.ts",
   "the-dhammapada-a-new-translation": "./books/theDhammapadaANewTranslationExpanded.ts",
   "the-dhammapada-a-translation-of-the-buddhist-classic": "./books/theDhammapadaATranslationOfTheBuddhistClassicExpanded.ts",
   "the-dhammapada": "./books/theDhammapadaExpanded.ts",
@@ -1197,6 +1206,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-truth-about-children-and-divorce": "./books/theTruthAboutChildrenAndDivorceExpanded.ts",
   "the-truth-detector-an-ex-fbi-agent-s-guide-for-getting-peopl": "./books/theTruthDetectorAnExFbiAgentSGuideForGettingPeoplExpanded.ts",
   "the-udana-inspired-utterances-of-the-buddha": "./books/theUdanaInspiredUtterancesOfTheBuddhaExpanded.ts",
+  "the-unicorn-project": "./books/theUnicornProjectExpanded.ts",
   "the-universe-in-a-single-atom-convergence-of-science-and-spirituality": "./books/theUniverseInASingleAtomConvergenceOfScienceAndSpiritualityExpanded.ts",
   "the-unspoken-rules-secrets-to-starting-your-career-off-right": "./books/theUnspokenRulesSecretsToStartingYourCareerOffRightExpanded.ts",
   "the-untethered-soul-the-journey-beyond-yourself": "./books/theUntetheredSoulTheJourneyBeyondYourselfExpanded.ts",
@@ -4742,6 +4752,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "bare-knuckled-project-management",
+    "title": "Bare Knuckled Project Management",
+    "author": "Tony Gruebl, Jeff Welch & Michael Dobson",
+    "category": "Project Management & Agile",
+    "subcategory": "Project Management & Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2013,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "bd9e7de3",
+    "onePageSummary": {
+      "elevatorPitch": "Most projects do not collapse from bad spreadsheets; they collapse from polite silence and hidden misalignment. Bare Knuckled Project Management strips away corporate theater to reveal the raw mechanics that actually make complex work succeed.",
+      "coreThesis": "Projects succeed when people stop hiding behind polite process and confront real constraints, incentives, and conflicts directly. Clarity and accountability are the strongest stabilizers in any complex system.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Bare Knuckled Project Management"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "bargaining-for-advantage-negotiation-strategies-for-reasonab",
     "title": "Bargaining for Advantage: Negotiation Strategies for Reasonable People",
     "author": "G. Richard Shell",
@@ -8083,6 +8131,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "continuous-delivery",
+    "title": "Continuous Delivery",
+    "author": "Jez Humble & David Farley",
+    "category": "Project Management & Agile",
+    "subcategory": "Team Topologies & Engineering Ops",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 75,
+    "publishedYear": 2010,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "fd6caa39",
+    "onePageSummary": {
+      "elevatorPitch": "Releasing software does not have to feel like a midnight tightrope walk. This book reveals the hidden mechanics that turn stressful, rare launches into calm, boring, everyday habits.",
+      "coreThesis": "If releasing software is painful, do it more frequently in smaller batches. Reliable speed comes from fast feedback loops and repeatable automation, never from last-minute heroism.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Continuous Delivery"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "continuous-discovery-habits-discover-products-that-create-cu",
     "title": "Continuous Discovery Habits: Discover Products that Create Customer Value and Business Value",
     "author": "Teresa Torres",
@@ -11116,6 +11202,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Productivity",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "dynamic-reteaming-the-art-and-wisdom-of-changing-teams",
+    "title": "Dynamic Reteaming: The Art and Wisdom of Changing Teams",
+    "author": "Heidi Helfand",
+    "category": "Project Management & Agile",
+    "subcategory": "Team Topologies & Engineering Ops",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2020,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "772398bd",
+    "onePageSummary": {
+      "elevatorPitch": "Most organizations treat team stability like a sacred law\\u2014until someone quits, gets promoted, or a new project hits and breaks the illusion. Dynamic Reteaming reveals the hidden physics of how real teams actually evolve, showing you how to stop fearing change and start engineering it.",
+      "coreThesis": "Teams are living systems, not permanent furniture. When you stop fighting team change and instead learn its five natural patterns, you turn disruption into adaptability and shared learning.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Dynamic Reteaming: The Art and Wisdom of Changing Teams"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -26120,6 +26244,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "project-management-a-systems-approach-to-planning-scheduling-and-control",
+    "title": "Project Management: A Systems Approach to Planning, Scheduling, and Controlling",
+    "author": "Harold Kerzner",
+    "category": "Project Management & Agile",
+    "subcategory": "Project Management & Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 105,
+    "publishedYear": 1979,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "da5c1898",
+    "onePageSummary": {
+      "elevatorPitch": "Every ambitious project is a living ecosystem of time, money, and human energy. This classic field guide pulls back the curtain on the hidden feedback loops that make complex plans glide\\u2014or quietly derail.",
+      "coreThesis": "Successful delivery is not a lucky streak of heroic effort; it is the predictable result of aligning structure, schedules, measurements, and human behavior into one connected system.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Project Management: A Systems Approach to Planning, Scheduling, and Controlling"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "project-management-absolute-beginner-s-guide",
     "title": "Project Management Absolute Beginner's Guide",
     "author": "Greg Horine",
@@ -28204,6 +28366,44 @@ export const BOOK_CATALOG: Book[] = [
     "tags": [
       "Psychology",
       "Core Insights"
+    ]
+  },
+  {
+    "id": "scaling-lean-agile-development",
+    "title": "Scaling Lean & Agile Development",
+    "author": "Craig Larman & Bas Vodde",
+    "category": "Project Management & Agile",
+    "subcategory": "Agile & Scrum Mastery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2008,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "435d969d",
+    "onePageSummary": {
+      "elevatorPitch": "When big organizations try to go faster, they usually add more layers, more handoffs, and more rules\\u2014creating a massive traffic jam of their own making. This book exposes the hidden physics of large-scale work and shows how stripping away complexity unlocks real speed and clarity.",
+      "coreThesis": "Scaling agility is not about adding more process; it is about seeing the whole system clearly and removing the bottlenecks, handoffs, and local optimizations that slow people down.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Scaling Lean & Agile Development"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
     ]
   },
   {
@@ -31736,6 +31936,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "strategic-project-management-made-simple",
+    "title": "Strategic Project Management Made Simple",
+    "author": "Terry Schmidt",
+    "category": "Project Management & Agile",
+    "subcategory": "Project Management & Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2009,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "4652d693",
+    "onePageSummary": {
+      "elevatorPitch": "Most projects do not fail because people work too slowly\\u2014they fail because teams sprint furiously in the wrong direction. Terry Schmidt reveals a remarkably simple four-question grid that exposes the hidden chain of cause and effect inside any complex goal.",
+      "coreThesis": "Successful projects treat plans as testable cause-and-effect hypotheses rather than static to-do lists. When you connect every daily action to a clear purpose, measurable proof, and explicit assumptions on one visual page, complexity becomes navigable.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Strategic Project Management Made Simple"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "strategic-selling-the-unique-sales-system-proven-successful-",
     "title": "Strategic Selling: The Unique Sales System Proven Successful by the World's Best Companies",
     "author": "Robert B. Miller & Stephen E. Heiman",
@@ -34394,6 +34632,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-art-of-war-for-project-managers",
+    "title": "The Art of War for Project Managers",
+    "author": "David Wrangler",
+    "category": "Project Management & Agile",
+    "subcategory": "Project Management & Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 65,
+    "publishedYear": 2020,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "852d6efc",
+    "onePageSummary": {
+      "elevatorPitch": "Most projects do not fail because people stop working hard; they fail because teams fight the wrong friction. This book translates Sun Tzu's timeless rules of strategy into clear systems thinking for modern project delivery.",
+      "coreThesis": "Successful project delivery is won through early clarity, positioning, and feedback loops\\u2014not heroic last-minute effort. When you align constraints, incentives, and timing upfront, execution becomes dramatically simpler.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Art of War for Project Managers"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-art-of-work",
     "title": "The Art of Work",
     "author": "Jeff Goins",
@@ -36975,6 +37251,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-deadline-a-novel-about-project-management",
+    "title": "The Deadline: A Novel About Project Management",
+    "author": "Tom DeMarco",
+    "category": "Project Management & Agile",
+    "subcategory": "Project Management & Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 130,
+    "publishedYear": 1997,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "1a4d1298",
+    "onePageSummary": {
+      "elevatorPitch": "Kidnapped to save an impossible project in a fictional Eastern European nation, a bruised, ordinary manager discovers the oldest secret of great work: you never really manage schedules\\u2014you tend the fragile human hearts carrying them.",
+      "coreThesis": "Great work is never squeezed out of people by fear or brute force; it blooms when a leader protects human dignity, creates emotional safety, and lets capable adults tell the truth together.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Deadline: A Novel About Project Management"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-definitive-book-of-body-language",
     "title": "The Definitive Book of Body Language",
     "author": "Allan & Barbara Pease",
@@ -37084,6 +37398,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Philosophy",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-devops-handbook",
+    "title": "The DevOps Handbook",
+    "author": "Gene Kim, Jez Humble, Patrick Debois & John Willis",
+    "category": "Project Management & Agile",
+    "subcategory": "Team Topologies & Engineering Ops",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 115,
+    "publishedYear": 2016,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "bb2bc0fc",
+    "onePageSummary": {
+      "elevatorPitch": "What if software teams could ship changes ten times faster while breaking ten times fewer things? This handbook reveals the hidden physics of work\\u2014showing how flow, instant feedback, and fearless learning turn chaotic tech departments into calm, high-speed engines.",
+      "coreThesis": "Organizations achieve both remarkable speed and rock-solid reliability when they replace siloed handoffs and giant batches with smooth left-to-right flow, rapid feedback loops, and a daily habit of safe experimentation.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The DevOps Handbook"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -46803,6 +47155,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-unicorn-project",
+    "title": "The Unicorn Project",
+    "author": "Gene Kim",
+    "category": "Project Management & Agile",
+    "subcategory": "Team Topologies & Engineering Ops",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 110,
+    "publishedYear": 2019,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "9b7e3c90",
+    "onePageSummary": {
+      "elevatorPitch": "Ever wondered why smart teams get stuck in slow motion? Follow one exiled engineer as she uncovers the hidden feedback loops that turn chaotic workplaces into fast, joyful, learning machines.",
+      "coreThesis": "Organizations do not move slowly because people lack talent or effort. They move slowly because tangled systems, long wait times, and fear trap energy inside hidden feedback loops.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Unicorn Project"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
