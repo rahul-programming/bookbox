@@ -48,6 +48,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "agile-and-business-analysis-practical-guidance-for-it-professionals": "./books/agileAndBusinessAnalysisPracticalGuidanceForItProfessionalsExpanded.ts",
   "agile-estimating-and-planning": "./books/agileEstimatingAndPlanningExpanded.ts",
   "agile-extension-to-the-babok-guide": "./books/agileExtensionToTheBabokGuideExpanded.ts",
+  "agile-project-management-with-kanban": "./books/agileProjectManagementWithKanbanExpanded.ts",
   "agile-retrospectives-making-good-teams-great": "./books/agileRetrospectivesMakingGoodTeamsGreatExpanded.ts",
   "alchemy-the-dark-art-and-curious-science-of-creating-magic-i": "./books/alchemyTheDarkArtAndCuriousScienceOfCreatingMagicIExpanded.ts",
   "algorithms-to-live-by": "./books/algorithmsToLiveByExpanded.ts",
@@ -246,6 +247,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "distinction-a-social-critique-of-the-judgement-of-taste": "./books/distinctionASocialCritiqueOfTheJudgementOfTasteExpanded.ts",
   "do-the-work": "./books/doTheWorkExpanded.ts",
   "do-the-work-overcome-resistance-and-get-out-of-your-own-way": "./books/doTheWorkOvercomeResistanceAndGetOutOfYourOwnWayExpanded.ts",
+  "doing-agile-right-transformation-without-chaos": "./books/doingAgileRightTransformationWithoutChaosExpanded.ts",
   "don-t-hold-back-monastic-reflections-on-practice": "./books/donTHoldBackMonasticReflectionsOnPracticeExpanded.ts",
   "don-t-look-at-the-mind-with-contempt": "./books/donTLookAtTheMindWithContemptExpanded.ts",
   "don-t-take-your-life-personally": "./books/donTTakeYourLifePersonallyExpanded.ts",
@@ -394,6 +396,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "i-thought-it-was-just-me-but-it-isn-t": "./books/iThoughtItWasJustMeButItIsnTExpanded.ts",
   "i-will-teach-you-to-be-rich": "./books/iWillTeachYouToBeRichExpanded.ts",
   "ikigai-the-japanese-secret-to-a-long-and-happy-life": "./books/ikigaiTheJapaneseSecretToALongAndHappyLifeExpanded.ts",
+  "impact-mapping-making-a-big-impact-with-software-products-and-projects": "./books/impactMappingMakingABigImpactWithSoftwareProductsAndProjectsExpanded.ts",
   "improv-wisdom-don-t-prepare-just-show-up": "./books/improvWisdomDonTPrepareJustShowUpExpanded.ts",
   "in-defense-of-food": "./books/inDefenseOfFoodExpanded.ts",
   "in-praise-of-great-compassion": "./books/inPraiseOfGreatCompassionExpanded.ts",
@@ -428,6 +431,8 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "just-one-word-mindfulness": "./books/justOneWordMindfulnessExpanded.ts",
   "justice-what-s-the-right-thing-to-do": "./books/justiceWhatSTheRightThingToDoExpanded.ts",
   "kamma-and-its-fruit-explorations-in-buddhist-karma": "./books/kammaAndItsFruitExplorationsInBuddhistKarmaExpanded.ts",
+  "kanban-and-scrum-making-the-most-of-both": "./books/kanbanAndScrumMakingTheMostOfBothExpanded.ts",
+  "kanban-from-the-inside": "./books/kanbanFromTheInsideExpanded.ts",
   "kanban-successful-evolutionary-change-for-your-technology-business": "./books/kanbanSuccessfulEvolutionaryChangeForYourTechnologyBusinessExpanded.ts",
   "karma-and-rebirth": "./books/karmaAndRebirthExpanded.ts",
   "kathavatthu-points-of-controversy": "./books/kathavatthuPointsOfControversyExpanded.ts",
@@ -445,8 +450,10 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "leaders-eat-last-why-some-teams-pull-together-and-others-don": "./books/leadersEatLastWhySomeTeamsPullTogetherAndOthersDonExpanded.ts",
   "leading-change": "./books/leadingChangeExpanded.ts",
   "leading-sales-compensation-a-guide-to-designing-plans-that-d": "./books/leadingSalesCompensationAGuideToDesigningPlansThatDExpanded.ts",
+  "lean-software-development-an-agile-toolkit": "./books/leanSoftwareDevelopmentAnAgileToolkitExpanded.ts",
   "learn-like-a-pro": "./books/learnLikeAProExpanded.ts",
   "learned-optimism": "./books/learnedOptimismExpanded.ts",
+  "learning-agile-understanding-scrum-xp-lean-and-kanban": "./books/learningAgileUnderstandingScrumXpLeanAndKanbanExpanded.ts",
   "left-neglected": "./books/leftNeglectedExpanded.ts",
   "letters-from-a-stoic-epistulae-morales-ad-lucilium": "./books/lettersFromAStoicEpistulaeMoralesAdLuciliumExpanded.ts",
   "letting-go-the-pathway-of-surrender": "./books/lettingGoThePathwayOfSurrenderExpanded.ts",
@@ -483,6 +490,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "make-time-how-to-focus-on-what-matters-every-day": "./books/makeTimeHowToFocusOnWhatMattersEveryDayExpanded.ts",
   "man-and-his-symbols": "./books/manAndHisSymbolsExpanded.ts",
   "man-s-search-for-meaning": "./books/manSSearchForMeaningExpanded.ts",
+  "management-3-0-leading-agile-developers-developing-agile-leaders": "./books/management30LeadingAgileDevelopersDevelopingAgileLeadersExpanded.ts",
   "managing-software-requirements-a-use-case-approach": "./books/managingSoftwareRequirementsAUseCaseApproachExpanded.ts",
   "managing-the-boss": "./books/managingTheBossExpanded.ts",
   "managing-transitions-making-the-most-of-change": "./books/managingTransitionsMakingTheMostOfChangeExpanded.ts",
@@ -615,6 +623,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "peopleware-productive-projects-and-teams": "./books/peoplewareProductiveProjectsAndTeamsExpanded.ts",
   "perennial-seller-the-art-of-making-and-marketing-work-that-l": "./books/perennialSellerTheArtOfMakingAndMarketingWorkThatLExpanded.ts",
   "permission-to-feel": "./books/permissionToFeelExpanded.ts",
+  "personal-kanban-mapping-work-navigating-life": "./books/personalKanbanMappingWorkNavigatingLifeExpanded.ts",
   "personal-space": "./books/personalSpaceExpanded.ts",
   "perspectives-on-satipatthana": "./books/perspectivesOnSatipatthanaExpanded.ts",
   "philosophy-as-a-way-of-life-spiritual-exercises-from-socrate": "./books/philosophyAsAWayOfLifeSpiritualExercisesFromSocrateExpanded.ts",
@@ -785,6 +794,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "straight-from-the-heart-dhamma-talks": "./books/straightFromTheHeartDhammaTalksExpanded.ts",
   "strangers-to-ourselves-discovering-the-adaptive-unconscious": "./books/strangersToOurselvesDiscoveringTheAdaptiveUnconsciousExpanded.ts",
   "strategic-selling-the-unique-sales-system-proven-successful-": "./books/strategicSellingTheUniqueSalesSystemProvenSuccessfulExpanded.ts",
+  "strategize-product-strategy-and-product-roadmap-practices": "./books/strategizeProductStrategyAndProductRoadmapPracticesExpanded.ts",
   "strategize-to-win": "./books/strategizeToWinExpanded.ts",
   "strong-at-the-broken-places": "./books/strongAtTheBrokenPlacesExpanded.ts",
   "super-thinking-the-big-book-of-mental-models": "./books/superThinkingTheBigBookOfMentalModelsExpanded.ts",
@@ -3154,6 +3164,44 @@ export const BOOK_CATALOG: Book[] = [
     "mindMap": {
       "id": "root",
       "label": "Agile Extension to the BABOK Guide"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "agile-project-management-with-kanban",
+    "title": "Agile Project Management with Kanban",
+    "author": "Eric Brechner",
+    "category": "Project Management & Agile",
+    "subcategory": "Kanban, Lean & Flow",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "58e37f1f",
+    "onePageSummary": {
+      "elevatorPitch": "Most teams do not suffer from a lack of effort; they suffer from invisible traffic jams. Eric Brechner reveals the hidden physics of workflow\\u2014and shows how a simple visual board and strict work limits can turn chaotic delivery into a calm, predictable current.",
+      "coreThesis": "Work flows fastest when you visualize every step, cap how much is in motion at once, and pull new tasks only as finished work leaves the system. Speed comes from removing congestion, not pushing people harder.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Agile Project Management with Kanban"
     },
     "reflectionExercises": [],
     "actionItems": [],
@@ -10683,6 +10731,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "doing-agile-right-transformation-without-chaos",
+    "title": "Doing Agile Right: Transformation Without Chaos",
+    "author": "Darrell K. Rigby, Sarah Elk & Steve Berez",
+    "category": "Project Management & Agile",
+    "subcategory": "Change Management & Transformation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2020,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "cf16ea74",
+    "onePageSummary": {
+      "elevatorPitch": "Agile was supposed to replace sluggish bureaucracy with fast, energized teams\\u2014so why do so many agile transformations turn into loud, exhausting chaos? This book reveals the hidden balance between creative freedom and reliable order that lets organizations adapt quickly without breaking what already works.",
+      "coreThesis": "Agile works when it is treated as a practical balance rather than a blanket rule: use small, fast-learning teams where innovation matters most, and protect disciplined, repeatable routines where reliability wins.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Doing Agile Right: Transformation Without Chaos"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "don-t-hold-back-monastic-reflections-on-practice",
     "title": "Don't Hold Back: Monastic Reflections on Practice",
     "author": "Ajahn Pasanno",
@@ -16302,6 +16388,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "impact-mapping-making-a-big-impact-with-software-products-and-projects",
+    "title": "Impact Mapping: Making a Big Impact with Software Products and Projects",
+    "author": "Gojko Adzic",
+    "category": "Project Management & Agile",
+    "subcategory": "Governance, Quality & Value Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2012,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "ff251288",
+    "onePageSummary": {
+      "elevatorPitch": "Stop treating your to-do list like a promise of success. Impact Mapping exposes the hidden wiring between the features you build, the human habits you shift, and the results you actually want.",
+      "coreThesis": "Features do not create value by existing; value happens only when people change their behavior in a way that moves a measurable business goal. An impact map makes those causal assumptions visible so you can test the shortest path to impact and skip the rest.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Impact Mapping: Making a Big Impact with Software Products and Projects"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "improv-wisdom-don-t-prepare-just-show-up",
     "title": "Improv Wisdom: Don't Prepare, Just Show Up",
     "author": "Patricia Ryan Madson",
@@ -17594,6 +17718,82 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "kanban-and-scrum-making-the-most-of-both",
+    "title": "Kanban and Scrum: Making the Most of Both",
+    "author": "Henrik Kniberg & Mattias Skarin",
+    "category": "Project Management & Agile",
+    "subcategory": "Kanban, Lean & Flow",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2010,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "05013b91",
+    "onePageSummary": {
+      "elevatorPitch": "Most teams fight a false war between Scrum and Kanban\\u2014when both are really just different instruments for revealing hidden bottlenecks. Once you see the physics of flow beneath them, you stop obeying templates and start engineering a system that actually breathes.",
+      "coreThesis": "Scrum and Kanban are not competing religions, but complementary feedback tools; the best teams understand the flow mechanics underneath both and freely combine them to expose bottlenecks and deliver value faster.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Kanban and Scrum: Making the Most of Both"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "kanban-from-the-inside",
+    "title": "Kanban from the Inside",
+    "author": "Mike Burrows",
+    "category": "Project Management & Agile",
+    "subcategory": "Kanban, Lean & Flow",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 115,
+    "publishedYear": 2014,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "9df3508b",
+    "onePageSummary": {
+      "elevatorPitch": "Most teams think Kanban is just colorful sticky notes on a wall\\u2014this book reveals the hidden physics of work underneath. By decoding nine core values and mapping the invisible feedback loops of daily life, Mike Burrows shows how to turn chaotic bottlenecks into calm, predictable flow.",
+      "coreThesis": "Kanban is not a board you copy\\u2014it is a humane, evolutionary feedback system anchored in nine values that helps teams see reality clearly, balance demand with capacity, and improve smoothly without burning people out.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Kanban from the Inside"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "kanban-successful-evolutionary-change-for-your-technology-business",
     "title": "Kanban: Successful Evolutionary Change for Your Technology Business",
     "author": "David J. Anderson",
@@ -18240,6 +18440,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "lean-software-development-an-agile-toolkit",
+    "title": "Lean Software Development: An Agile Toolkit",
+    "author": "Mary Poppendieck & Tom Poppendieck",
+    "category": "Project Management & Agile",
+    "subcategory": "Kanban, Lean & Flow",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2003,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "77935c43",
+    "onePageSummary": {
+      "elevatorPitch": "What if most of the stress, delays, and bugs in modern work are caused by the hidden physics of queues and feedback loops\\u2014not lazy people? Mary and Tom Poppendieck reveal the secret system mechanics behind Toyota's legendary efficiency and show how seven simple principles turn chaotic software projects into calm, fast-flowing machines.",
+      "coreThesis": "Speed and quality are not opposites; they are two faces of the same healthy flow system. When you eliminate waste, shorten feedback loops, and trust the people doing the work, software arrives faster and works better.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Lean Software Development: An Agile Toolkit"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "learn-like-a-pro",
     "title": "Learn Like a Pro",
     "author": "Barbara Oakley & Olav Schewe",
@@ -18311,6 +18549,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Productivity",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "learning-agile-understanding-scrum-xp-lean-and-kanban",
+    "title": "Learning Agile: Understanding Scrum, XP, Lean, and Kanban",
+    "author": "Andrew Stellman & Jennifer Greene",
+    "category": "Project Management & Agile",
+    "subcategory": "Agile & Scrum Mastery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2014,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "724e8f79",
+    "onePageSummary": {
+      "elevatorPitch": "What if complex projects behave less like a factory assembly line and more like a living garden? This book pulls back the curtain on Scrum, XP, Lean, and Kanban to show the hidden feedback loops that help real teams adapt fast, cut waste, and actually enjoy doing great work.",
+      "coreThesis": "Agile is not a rigid rulebook or a magic checklist; it is a shared mindset built on short feedback loops, visible work, and constant learning. When teams pick practices that match their real environment instead of blindly copying rituals, complexity becomes manageable and quality rises naturally.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Learning Agile: Understanding Scrum, XP, Lean, and Kanban"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -19677,6 +19953,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Productivity",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "management-3-0-leading-agile-developers-developing-agile-leaders",
+    "title": "Management 3.0: Leading Agile Developers, Developing Agile Leaders",
+    "author": "Jurgen Appelo",
+    "category": "Project Management & Agile",
+    "subcategory": "Agile & Scrum Mastery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 80,
+    "publishedYear": 2010,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "f3c0b954",
+    "onePageSummary": {
+      "elevatorPitch": "Most managers treat their teams like a car engine\\u2014tweak a bolt, expect a predictable result. Jurgen Appelo reveals the hidden truth: workplaces are living ecosystems, and the secret to great leadership is tending the system instead of trying to control every single person.",
+      "coreThesis": "Manage the system, not the people. When you shape the environment, boundaries, and feedback loops around a team, great results emerge naturally without micromanagement.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Management 3.0: Leading Agile Developers, Developing Agile Leaders"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -24690,6 +25004,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Productivity",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "personal-kanban-mapping-work-navigating-life",
+    "title": "Personal Kanban: Mapping Work / Navigating Life",
+    "author": "Jim Benson & Tonianne DeMaria Barry",
+    "category": "Project Management & Agile",
+    "subcategory": "Kanban, Lean & Flow",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2011,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "a963e594",
+    "onePageSummary": {
+      "elevatorPitch": "Your brain is a terrible storage closet for unfinished tasks, and juggling too much at once slows everything to a crawl. Personal Kanban reveals the hidden physics of everyday work using two simple rules that turn mental chaos into steady, visible flow.",
+      "coreThesis": "By visualizing all your work and strictly limiting how much you do at once, you replace frantic multitasking with clear choices and steady completion.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Personal Kanban: Mapping Work / Navigating Life"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -31141,6 +31493,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "strategize-product-strategy-and-product-roadmap-practices",
+    "title": "Strategize: Product Strategy and Product Roadmap Practices",
+    "author": "Roman Pichler",
+    "category": "Project Management & Agile",
+    "subcategory": "Governance, Quality & Value Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2016,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "cc17a534",
+    "onePageSummary": {
+      "elevatorPitch": "Most teams mistake a busy to-do list for a real plan\\u2014and wonder why they run in circles. *Strategize* reveals the hidden compass and feedback loops that turn scattered product effort into steady, meaningful momentum.",
+      "coreThesis": "Lasting product success comes from linking an inspiring vision, a validated strategy, and a goal-oriented roadmap inside a continuous loop of testing and learning.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Strategize: Product Strategy and Product Roadmap Practices"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
