@@ -48,6 +48,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "agile-and-business-analysis-practical-guidance-for-it-professionals": "./books/agileAndBusinessAnalysisPracticalGuidanceForItProfessionalsExpanded.ts",
   "agile-estimating-and-planning": "./books/agileEstimatingAndPlanningExpanded.ts",
   "agile-extension-to-the-babok-guide": "./books/agileExtensionToTheBabokGuideExpanded.ts",
+  "agile-portfolio-management-best-practices-for-transforming-the-enterpris": "./books/agilePortfolioManagementBestPracticesForTransformingTheEnterprisExpanded.ts",
   "agile-project-management-with-kanban": "./books/agileProjectManagementWithKanbanExpanded.ts",
   "agile-retrospectives-making-good-teams-great": "./books/agileRetrospectivesMakingGoodTeamsGreatExpanded.ts",
   "alchemy-the-dark-art-and-curious-science-of-creating-magic-i": "./books/alchemyTheDarkArtAndCuriousScienceOfCreatingMagicIExpanded.ts",
@@ -88,6 +89,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "awakening-the-mind-lightening-the-heart": "./books/awakeningTheMindLighteningTheHeartExpanded.ts",
   "awareness-alone-is-not-enough": "./books/awarenessAloneIsNotEnoughExpanded.ts",
   "awe-the-new-science-of-everyday-wonder-and-how-it-can-transf": "./books/aweTheNewScienceOfEverydayWonderAndHowItCanTransfExpanded.ts",
+  "badass-making-users-awesome": "./books/badassMakingUsersAwesomeExpanded.ts",
   "banter-master-small-talk-sexy-banter-and-flirting": "./books/banterMasterSmallTalkSexyBanterAndFlirtingExpanded.ts",
   "bare-knuckled-project-management": "./books/bareKnuckledProjectManagementExpanded.ts",
   "bargaining-for-advantage-negotiation-strategies-for-reasonab": "./books/bargainingForAdvantageNegotiationStrategiesForReasonabExpanded.ts",
@@ -278,6 +280,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "engaging-stakeholders-on-projects-how-to-harness-people-power": "./books/engagingStakeholdersOnProjectsHowToHarnessPeoplePowerExpanded.ts",
   "escaping-the-build-trap-how-effective-product-management-cre": "./books/escapingTheBuildTrapHowEffectiveProductManagementCreExpanded.ts",
   "escaping-the-build-trap-how-effective-product-management-creates-real-va": "./books/escapingTheBuildTrapHowEffectiveProductManagementCreatesRealVaExpanded.ts",
+  "essential-kanban-condensed": "./books/essentialKanbanCondensedExpanded.ts",
   "essential-scrum-a-practical-guide-to-the-most-popular-agile-process": "./books/essentialScrumAPracticalGuideToTheMostPopularAgileProcessExpanded.ts",
   "essentialism-the-disciplined-pursuit-of-less": "./books/essentialismTheDisciplinedPursuitOfLessExpanded.ts",
   "ethics-for-the-new-millennium": "./books/ethicsForTheNewMillenniumExpanded.ts",
@@ -342,6 +345,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "getting-the-love-you-want-a-guide-for-couples": "./books/gettingTheLoveYouWantAGuideForCouplesExpanded.ts",
   "getting-things-done-the-art-of-stress-free-productivity": "./books/gettingThingsDoneTheArtOfStressFreeProductivityExpanded.ts",
   "getting-to-yes-negotiating-agreement-without-giving-in": "./books/gettingToYesNegotiatingAgreementWithoutGivingInExpanded.ts",
+  "getting-value-out-of-agile-retrospectives": "./books/gettingValueOutOfAgileRetrospectivesExpanded.ts",
   "give-and-take-why-helping-others-drives-our-success": "./books/giveAndTakeWhyHelpingOthersDrivesOurSuccessExpanded.ts",
   "give-it-up-and-be-happy": "./books/giveItUpAndBeHappyExpanded.ts",
   "gods-and-the-universe-in-buddhist-perspective": "./books/godsAndTheUniverseInBuddhistPerspectiveExpanded.ts",
@@ -457,6 +461,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "leading-change": "./books/leadingChangeExpanded.ts",
   "leading-sales-compensation-a-guide-to-designing-plans-that-d": "./books/leadingSalesCompensationAGuideToDesigningPlansThatDExpanded.ts",
   "lean-software-development-an-agile-toolkit": "./books/leanSoftwareDevelopmentAnAgileToolkitExpanded.ts",
+  "lean-ux-designing-great-products-with-agile-teams": "./books/leanUxDesigningGreatProductsWithAgileTeamsExpanded.ts",
   "learn-like-a-pro": "./books/learnLikeAProExpanded.ts",
   "learned-optimism": "./books/learnedOptimismExpanded.ts",
   "learning-agile-understanding-scrum-xp-lean-and-kanban": "./books/learningAgileUnderstandingScrumXpLeanAndKanbanExpanded.ts",
@@ -494,9 +499,11 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "major-account-sales-strategy": "./books/majorAccountSalesStrategyExpanded.ts",
   "make-it-stick-the-science-of-successful-learning": "./books/makeItStickTheScienceOfSuccessfulLearningExpanded.ts",
   "make-time-how-to-focus-on-what-matters-every-day": "./books/makeTimeHowToFocusOnWhatMattersEveryDayExpanded.ts",
+  "making-strategy-work-leading-effective-execution-and-change": "./books/makingStrategyWorkLeadingEffectiveExecutionAndChangeExpanded.ts",
   "man-and-his-symbols": "./books/manAndHisSymbolsExpanded.ts",
   "man-s-search-for-meaning": "./books/manSSearchForMeaningExpanded.ts",
   "management-3-0-leading-agile-developers-developing-agile-leaders": "./books/management30LeadingAgileDevelopersDevelopingAgileLeadersExpanded.ts",
+  "managing-benefits-optimizing-the-return-from-investments": "./books/managingBenefitsOptimizingTheReturnFromInvestmentsExpanded.ts",
   "managing-software-requirements-a-use-case-approach": "./books/managingSoftwareRequirementsAUseCaseApproachExpanded.ts",
   "managing-the-boss": "./books/managingTheBossExpanded.ts",
   "managing-transitions-making-the-most-of-change": "./books/managingTransitionsMakingTheMostOfChangeExpanded.ts",
@@ -657,6 +664,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "process-of-consciousness-according-to-abhidhamma": "./books/processOfConsciousnessAccordingToAbhidhammaExpanded.ts",
   "project-management-a-systems-approach-to-planning-scheduling-and-control": "./books/projectManagementASystemsApproachToPlanningSchedulingAndControlExpanded.ts",
   "project-management-absolute-beginner-s-guide": "./books/projectManagementAbsoluteBeginnerSGuideExpanded.ts",
+  "project-portfolio-management-a-view-from-the-management-trenches": "./books/projectPortfolioManagementAViewFromTheManagementTrenchesExpanded.ts",
   "projectthink-why-good-managers-make-poor-project-choices": "./books/projectthinkWhyGoodManagersMakePoorProjectChoicesExpanded.ts",
   "protection-through-satipatthana": "./books/protectionThroughSatipatthanaExpanded.ts",
   "the-psychology-of-money-timeless-lessons-on-wealth-greed-and": "./books/psychologyOfMoneyExpanded.ts",
@@ -805,6 +813,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "storyworthy-engage-teach-persuade-and-change-your-life-throu": "./books/storyworthyEngageTeachPersuadeAndChangeYourLifeThrouExpanded.ts",
   "straight-from-the-heart-dhamma-talks": "./books/straightFromTheHeartDhammaTalksExpanded.ts",
   "strangers-to-ourselves-discovering-the-adaptive-unconscious": "./books/strangersToOurselvesDiscoveringTheAdaptiveUnconsciousExpanded.ts",
+  "strategic-portfolio-management-enabling-a-successful-enterprise": "./books/strategicPortfolioManagementEnablingASuccessfulEnterpriseExpanded.ts",
   "strategic-project-management-made-simple": "./books/strategicProjectManagementMadeSimpleExpanded.ts",
   "strategic-selling-the-unique-sales-system-proven-successful-": "./books/strategicSellingTheUniqueSalesSystemProvenSuccessfulExpanded.ts",
   "strategize-product-strategy-and-product-roadmap-practices": "./books/strategizeProductStrategyAndProductRoadmapPracticesExpanded.ts",
@@ -1025,6 +1034,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-great-mental-models-vol-1-2": "./books/theGreatMentalModelsVol12Expanded.ts",
   "the-great-scrummaster-scrummasterway": "./books/theGreatScrummasterScrummasterwayExpanded.ts",
   "the-greater-discourse-on-voidness-maha-sunnata-sutta": "./books/theGreaterDiscourseOnVoidnessMahaSunnataSuttaExpanded.ts",
+  "the-handbook-of-program-management": "./books/theHandbookOfProgramManagementExpanded.ts",
   "the-hard-thing-about-hard-things-building-a-business-when-th": "./books/theHardThingAboutHardThingsBuildingABusinessWhenThExpanded.ts",
   "the-heart-of-buddhist-meditation": "./books/theHeartOfBuddhistMeditationExpanded.ts",
   "the-heart-of-compassion-a-practical-approach": "./books/theHeartOfCompassionAPracticalApproachExpanded.ts",
@@ -3197,6 +3207,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "agile-portfolio-management-best-practices-for-transforming-the-enterpris",
+    "title": "Agile Portfolio Management: Best Practices for Transforming the Enterprise",
+    "author": "Jochen Krebs",
+    "category": "Project Management & Agile",
+    "subcategory": "Program & Portfolio Management",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2008,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "5007f00c",
+    "onePageSummary": {
+      "elevatorPitch": "Most big companies run their future like a locked-in road trip from five years ago\\u2014ignoring traffic, weather, and better routes. Jochen Krebs reveals the hidden three-part engine that lets entire organizations steer, prune, and rebalance their investments in real time.",
+      "coreThesis": "True enterprise agility happens only when leaders manage projects, people, and existing assets together as one connected feedback loop. Without balancing all three portfolios continuously, even the best agile teams get trapped inside a rigid, overloaded system.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Agile Portfolio Management: Best Practices for Transforming the Enterprise"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "agile-project-management-with-kanban",
     "title": "Agile Project Management with Kanban",
     "author": "Eric Brechner",
@@ -4709,6 +4757,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "badass-making-users-awesome",
+    "title": "Badass: Making Users Awesome",
+    "author": "Kathy Sierra",
+    "category": "Project Management & Agile",
+    "subcategory": "Governance, Quality & Value Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "ce53bac6",
+    "onePageSummary": {
+      "elevatorPitch": "Nobody brags about owning a great pan\\u2014they brag about the meal they cooked in it. This book reveals the hidden brain mechanics that turn ordinary tools into catalysts for human confidence and word-of-mouth obsession.",
+      "coreThesis": "Successful products do not make the brand look awesome; they make the user awesome at the larger task they came to accomplish. Protect your users' limited mental energy and accelerate their real-world skill, and sustainable growth follows automatically.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Badass: Making Users Awesome"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -11929,6 +12015,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "essential-kanban-condensed",
+    "title": "Essential Kanban Condensed",
+    "author": "David J. Anderson & Andy Carmichael",
+    "category": "Project Management & Agile",
+    "subcategory": "Kanban, Lean & Flow",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2016,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "4c68945a",
+    "onePageSummary": {
+      "elevatorPitch": "Most teams are secretly stuck in traffic because they keep starting new things instead of finishing what is already on the road. Essential Kanban Condensed reveals the simple physics of flow that lets any team clear the jam and deliver faster without working harder.",
+      "coreThesis": "Limiting work in progress and visualizing the flow of work uncovers hidden bottlenecks, reduces chaos, and enables steady, predictable delivery through small, continuous experiments.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Essential Kanban Condensed"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "essential-scrum-a-practical-guide-to-the-most-popular-agile-process",
     "title": "Essential Scrum: A Practical Guide to the Most Popular Agile Process",
     "author": "Kenneth S. Rubin",
@@ -14353,6 +14477,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Philosophy",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "getting-value-out-of-agile-retrospectives",
+    "title": "Getting Value out of Agile Retrospectives",
+    "author": "Luis Goncalves & Ben Linders",
+    "category": "Project Management & Agile",
+    "subcategory": "Agile & Scrum Mastery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2013,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "1a70b49c",
+    "onePageSummary": {
+      "elevatorPitch": "Every team has invisible friction slowing it down, just like a garden choked by weeds you stop noticing after walking past them every day. This book reveals the practical mechanics of Agile retrospectives\\u2014short, structured pauses that turn hidden patterns into steady, compounding improvement.",
+      "coreThesis": "Teams improve fastest when they replace autopilot execution with regular, safe, and varied reflection loops that expose hidden friction and convert insight into small, actionable experiments.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Getting Value out of Agile Retrospectives"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -18726,6 +18888,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "lean-ux-designing-great-products-with-agile-teams",
+    "title": "Lean UX: Designing Great Products with Agile Teams",
+    "author": "Jeff Gothelf & Josh Seiden",
+    "category": "Project Management & Agile",
+    "subcategory": "Governance, Quality & Value Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2016,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "dbc98477",
+    "onePageSummary": {
+      "elevatorPitch": "What if every product blueprint was really just an educated guess waiting to be tested? Lean UX reveals the hidden feedback loops that turn slow, ego-driven software building into a fast, living science experiment.",
+      "coreThesis": "Treat every product requirement as an untested hypothesis, not a guaranteed fact. The fastest path to a great product is building a tight feedback loop that turns real user behavior into shared team learning.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Lean UX: Designing Great Products with Agile Teams"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "learn-like-a-pro",
     "title": "Learn Like a Pro",
     "author": "Barbara Oakley & Olav Schewe",
@@ -20130,6 +20330,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "making-strategy-work-leading-effective-execution-and-change",
+    "title": "Making Strategy Work: Leading Effective Execution and Change",
+    "author": "Lawrence G. Hrebiniak",
+    "category": "Project Management & Agile",
+    "subcategory": "Program & Portfolio Management",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2005,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "c50cbb04",
+    "onePageSummary": {
+      "elevatorPitch": "Most great plans don't fail on the whiteboard\\u2014they unravel inside the invisible wiring of daily habits, misread incentives, and disconnected teams. Lawrence Hrebiniak pulls back the curtain on the hidden mechanics that turn bold strategy into real, measurable action.",
+      "coreThesis": "Execution fails when organizations treat planning as a smart thinking exercise and doing as a simple follow-through step. Lasting results only appear when strategy, structure, coordination, incentives, culture, and power are engineered to reinforce one another as a single connected system.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Making Strategy Work: Leading Effective Execution and Change"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "man-and-his-symbols",
     "title": "Man and His Symbols",
     "author": "Carl G. Jung",
@@ -20231,6 +20469,44 @@ export const BOOK_CATALOG: Book[] = [
     "mindMap": {
       "id": "root",
       "label": "Management 3.0: Leading Agile Developers, Developing Agile Leaders"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "managing-benefits-optimizing-the-return-from-investments",
+    "title": "Managing Benefits: Optimizing the Return from Investments",
+    "author": "Steve Jenner & APM",
+    "category": "Project Management & Agile",
+    "subcategory": "Program & Portfolio Management",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2012,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "12ec08d1",
+    "onePageSummary": {
+      "elevatorPitch": "Spending money on a shiny new project is easy; getting back more than you put in is rare. This book shows how to stop funding optimism and start managing investments until the real payoff actually hits the bank.",
+      "coreThesis": "A project is only a cost until its intended benefits are actually realized in daily life. True return on investment requires managing the payoff with the same discipline, honesty, and follow-through used to manage cash.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Managing Benefits: Optimizing the Return from Investments"
     },
     "reflectionExercises": [],
     "actionItems": [],
@@ -26320,6 +26596,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "project-portfolio-management-a-view-from-the-management-trenches",
+    "title": "Project Portfolio Management: A View from the Management Trenches",
+    "author": "August Jackson",
+    "category": "Project Management & Agile",
+    "subcategory": "Program & Portfolio Management",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2009,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "9a38b443",
+    "onePageSummary": {
+      "elevatorPitch": "Every busy organization is secretly a crowded highway where too many projects fight for the same narrow lane. This book reveals the hidden traffic laws that let leaders pick the right work, stop overloading their teams, and actually collect the rewards they paid for.",
+      "coreThesis": "Organizations do not fail from a lack of good ideas; they fail from trying to run too many ideas at once without matching demand to real human capacity. A simple, transparent portfolio system turns scattered effort into predictable, measurable value.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Project Portfolio Management: A View from the Management Trenches"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "projectthink-why-good-managers-make-poor-project-choices",
     "title": "ProjectThink: Why Good Managers Make Poor Project Choices",
     "author": "Lev Virine & Michael Trumper",
@@ -31931,6 +32245,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "strategic-portfolio-management-enabling-a-successful-enterprise",
+    "title": "Strategic Portfolio Management: Enabling a Successful Enterprise",
+    "author": "Alka Jarvis & Paul Palmes",
+    "category": "Project Management & Agile",
+    "subcategory": "Program & Portfolio Management",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "f14d8b34",
+    "onePageSummary": {
+      "elevatorPitch": "Ever wonder why hard-working organizations still stall, leak money, and trip over their own projects? This book reveals the hidden plumbing that turns scattered daily effort into a self-correcting engine for lasting enterprise success.",
+      "coreThesis": "An enterprise succeeds not by doing more projects at once, but by connecting strategy, risk, capacity, and honest feedback into one living system where every active initiative earns its place.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Strategic Portfolio Management: Enabling a Successful Enterprise"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -40283,6 +40635,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-handbook-of-program-management",
+    "title": "The Handbook of Program Management",
+    "author": "James P. Lewis",
+    "category": "Project Management & Agile",
+    "subcategory": "Program & Portfolio Management",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2008,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "20e43850",
+    "onePageSummary": {
+      "elevatorPitch": "Running one project is like cooking a single dish; running a program is like running an entire dinner service where every plate has to land hot on the table at the exact same moment. This book reveals the hidden mechanics that turn sprawling, chaotic multi-project efforts into calm, coordinated systems.",
+      "coreThesis": "Big initiatives fail less from bad individual work and more from disconnected parts fighting each other. A program succeeds when a leader steps back from tasks to manage the relationships, feedback loops, and shared purpose that bind those parts into one working whole.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Handbook of Program Management"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
