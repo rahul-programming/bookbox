@@ -55,6 +55,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "all-about-asset-allocation": "./books/allAboutAssetAllocationExpanded.ts",
   "all-of-us-beset-by-birth-decay-and-death": "./books/allOfUsBesetByBirthDecayAndDeathExpanded.ts",
   "alone-together-why-we-expect-more-from-technology-and-less-f": "./books/aloneTogetherWhyWeExpectMoreFromTechnologyAndLessFExpanded.ts",
+  "alpha-project-managers-what-the-top-2-know": "./books/alphaProjectManagersWhatTheTop2KnowExpanded.ts",
   "already-free-buddhism-meets-psychotherapy-on-the-path-of-lib": "./books/alreadyFreeBuddhismMeetsPsychotherapyOnThePathOfLibExpanded.ts",
   "amp-it-up-leading-for-hypergrowth-by-raising-expectations-in": "./books/ampItUpLeadingForHypergrowthByRaisingExpectationsInExpanded.ts",
   "an-analysis-of-the-sutta-nipata": "./books/anAnalysisOfTheSuttaNipataExpanded.ts",
@@ -144,6 +145,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "built-to-sell-creating-a-business-that-can-thrive-without-yo": "./books/builtToSellCreatingABusinessThatCanThriveWithoutYoExpanded.ts",
   "bullshit-jobs-on-bullshit": "./books/bullshitJobsOnBullshitExpanded.ts",
   "burnout-the-secret-to-unlocking-the-stress-cycle": "./books/burnoutTheSecretToUnlockingTheStressCycleExpanded.ts",
+  "business-analysis-and-leadership-influencing-change": "./books/businessAnalysisAndLeadershipInfluencingChangeExpanded.ts",
   "business-analysis": "./books/businessAnalysisExpanded.ts",
   "business-analysis-for-practitioners-a-practice-guide": "./books/businessAnalysisForPractitionersAPracticeGuideExpanded.ts",
   "business-analysis-techniques-99-essential-tools-for-success": "./books/businessAnalysisTechniques99EssentialToolsForSuccessExpanded.ts",
@@ -395,6 +397,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "i-hear-you-the-surprisingly-simple-skill-behind-extraordinar": "./books/iHearYouTheSurprisinglySimpleSkillBehindExtraordinarExpanded.ts",
   "i-thought-it-was-just-me-but-it-isn-t": "./books/iThoughtItWasJustMeButItIsnTExpanded.ts",
   "i-will-teach-you-to-be-rich": "./books/iWillTeachYouToBeRichExpanded.ts",
+  "identifying-and-managing-project-risk": "./books/identifyingAndManagingProjectRiskExpanded.ts",
   "ikigai-the-japanese-secret-to-a-long-and-happy-life": "./books/ikigaiTheJapaneseSecretToALongAndHappyLifeExpanded.ts",
   "impact-mapping-making-a-big-impact-with-software-products-and-projects": "./books/impactMappingMakingABigImpactWithSoftwareProductsAndProjectsExpanded.ts",
   "improv-wisdom-don-t-prepare-just-show-up": "./books/improvWisdomDonTPrepareJustShowUpExpanded.ts",
@@ -637,6 +640,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "power-base-selling-secrets-of-an-intrigue-seller": "./books/powerBaseSellingSecretsOfAnIntrigueSellerExpanded.ts",
   "power-questions-build-relationships-win-new-business-and-inf": "./books/powerQuestionsBuildRelationshipsWinNewBusinessAndInfExpanded.ts",
   "power-why-some-people-have-it-and-others-don-t": "./books/powerWhySomePeopleHaveItAndOthersDonTExpanded.ts",
+  "practical-people-engagement-leading-change-through-relationships": "./books/practicalPeopleEngagementLeadingChangeThroughRelationshipsExpanded.ts",
   "practical-vipassana-meditative-exercises": "./books/practicalVipassanaMeditativeExercisesExpanded.ts",
   "pre-suasion-a-revolutionary-way-to-influence-and-persuade": "./books/preSuasionARevolutionaryWayToInfluenceAndPersuadeExpanded.ts",
   "predictable-revenue-turn-your-business-into-a-sales-machine-": "./books/predictableRevenueTurnYourBusinessIntoASalesMachineExpanded.ts",
@@ -648,6 +652,8 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "principles-for-navigating-big-debt-crises": "./books/principlesForNavigatingBigDebtCrisesExpanded.ts",
   "principles-life-and-work": "./books/principlesLifeAndWorkExpanded.ts",
   "process-of-consciousness-according-to-abhidhamma": "./books/processOfConsciousnessAccordingToAbhidhammaExpanded.ts",
+  "project-management-absolute-beginner-s-guide": "./books/projectManagementAbsoluteBeginnerSGuideExpanded.ts",
+  "projectthink-why-good-managers-make-poor-project-choices": "./books/projectthinkWhyGoodManagersMakePoorProjectChoicesExpanded.ts",
   "protection-through-satipatthana": "./books/protectionThroughSatipatthanaExpanded.ts",
   "the-psychology-of-money-timeless-lessons-on-wealth-greed-and": "./books/psychologyOfMoneyExpanded.ts",
   "psychopath-free-recovering-from-emotional-abuse": "./books/psychopathFreeRecoveringFromEmotionalAbuseExpanded.ts",
@@ -756,6 +762,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "so-good-they-can-t-ignore-you": "./books/soGoodTheyCanTIgnoreYouExpanded.ts",
   "so-good-they-can-t-ignore-you-why-skills-trump-passion-in-th": "./books/soGoodTheyCanTIgnoreYouWhySkillsTrumpPassionInThExpanded.ts",
   "socratic-logic": "./books/socraticLogicExpanded.ts",
+  "software-estimation-demystifying-the-black-art": "./books/softwareEstimationDemystifyingTheBlackArtExpanded.ts",
   "software-requirements": "./books/softwareRequirementsExpanded.ts",
   "solution-selling-creating-buyers-in-difficult-markets": "./books/solutionSellingCreatingBuyersInDifficultMarketsExpanded.ts",
   "solving-the-procrastination-puzzle": "./books/solvingTheProcrastinationPuzzleExpanded.ts",
@@ -978,6 +985,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-experiential-path-of-satipatthana": "./books/theExperientialPathOfSatipatthanaExpanded.ts",
   "the-face-of-emotion": "./books/theFaceOfEmotionExpanded.ts",
   "the-farther-reaches-of-human-nature": "./books/theFartherReachesOfHumanNatureExpanded.ts",
+  "the-fast-forward-mba-in-project-management": "./books/theFastForwardMbaInProjectManagementExpanded.ts",
   "the-fearless-organization-creating-psychological-safety-in-t": "./books/theFearlessOrganizationCreatingPsychologicalSafetyInTExpanded.ts",
   "the-fifth-discipline": "./books/theFifthDisciplineExpanded.ts",
   "the-fire-sermon-adittapariyaya-sutta": "./books/theFireSermonAdittapariyayaSuttaExpanded.ts",
@@ -1018,6 +1026,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-high-velocity-sales-organization": "./books/theHighVelocitySalesOrganizationExpanded.ts",
   "the-humorous-approach": "./books/theHumorousApproachExpanded.ts",
   "the-image-a-guide-to-pseudo-events-in-america": "./books/theImageAGuideToPseudoEventsInAmericaExpanded.ts",
+  "the-influence-agenda-aligning-stakeholders-in-times-of-change": "./books/theInfluenceAgendaAligningStakeholdersInTimesOfChangeExpanded.ts",
   "the-information-diet-a-case-for-conscious-consumption": "./books/theInformationDietACaseForConsciousConsumptionExpanded.ts",
   "the-information-diet": "./books/theInformationDietExpanded.ts",
   "the-inner-citadel-the-meditations-of-marcus-aurelius": "./books/theInnerCitadelTheMeditationsOfMarcusAureliusExpanded.ts",
@@ -1280,6 +1289,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "voice-and-the-actor": "./books/voiceAndTheActorExpanded.ts",
   "volition-the-real-mastermind-behind-kamma": "./books/volitionTheRealMastermindBehindKammaExpanded.ts",
   "waking-up-a-guide-to-spirituality-without-religion": "./books/wakingUpAGuideToSpiritualityWithoutReligionExpanded.ts",
+  "waltzing-with-bears-managing-risk-on-software-projects": "./books/waltzingWithBearsManagingRiskOnSoftwareProjectsExpanded.ts",
   "was-the-buddha-a-pessimist": "./books/wasTheBuddhaAPessimistExpanded.ts",
   "way-of-the-wolf-straight-line-selling-master-the-art-of-pers": "./books/wayOfTheWolfStraightLineSellingMasterTheArtOfPersExpanded.ts",
   "we-need-to-talk-how-to-have-conversations-that-matter": "./books/weNeedToTalkHowToHaveConversationsThatMatterExpanded.ts",
@@ -3437,6 +3447,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Philosophy",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "alpha-project-managers-what-the-top-2-know",
+    "title": "Alpha Project Managers: What the Top 2% Know",
+    "author": "Andy Crowe",
+    "category": "Project Management & Agile",
+    "subcategory": "Project Management & Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2006,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "5e385671",
+    "onePageSummary": {
+      "elevatorPitch": "What separates the top 2% of project managers from the other 98%? Andy Crowe studied 860 professionals and uncovered the subtle, repeatable habits and feedback loops that turn chaotic projects into quiet, reliable wins.",
+      "coreThesis": "The top 2% of project managers do not rely on luck or rigid bureaucracy; they master a repeatable system of mindset, alignment, communication, and proactive feedback loops that prevent chaos before it starts.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Alpha Project Managers: What the Top 2% Know"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -6816,6 +6864,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Productivity",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "business-analysis-and-leadership-influencing-change",
+    "title": "Business Analysis and Leadership: Influencing Change",
+    "author": "Penny Pullan & James Archer",
+    "category": "Project Management & Agile",
+    "subcategory": "Stakeholder Management & Alignment",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 75,
+    "publishedYear": 2013,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "d97adc66",
+    "onePageSummary": {
+      "elevatorPitch": "Great analysis can find the exact right answer, yet still die quietly in a forgotten slide deck. This book reveals the hidden human wiring\\u2014trust, incentives, and feedback loops\\u2014that turns sharp insight into real-world change.",
+      "coreThesis": "Data points the compass, but human trust, clarity, and influence actually move the vehicle. Leadership in business analysis is not about holding authority; it is about shaping the social system so good ideas survive contact with reality.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Business Analysis and Leadership: Influencing Change"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -16350,6 +16436,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "identifying-and-managing-project-risk",
+    "title": "Identifying and Managing Project Risk",
+    "author": "Tom Kendrick",
+    "category": "Project Management & Agile",
+    "subcategory": "Risk, Scope & Estimation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2003,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "899502b5",
+    "onePageSummary": {
+      "elevatorPitch": "Most projects do not fail because people stop working hard; they fail because invisible chain reactions pile up unnoticed until it is too late. This book reveals the hidden physics of project surprises\\u2014and gives you plain, practical tools to spot and steer around them before they hit.",
+      "coreThesis": "Project failures follow predictable patterns across scope, schedule, and resources. When you surface those patterns early and build simple feedback loops, you turn frightening surprises into manageable adjustments.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Identifying and Managing Project Risk"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "ikigai-the-japanese-secret-to-a-long-and-happy-life",
     "title": "Ikigai: The Japanese Secret to a Long and Happy Life",
     "author": "H\\u00e9ctor Garc\\u00eda & Francesc Miralles",
@@ -25540,6 +25664,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "practical-people-engagement-leading-change-through-relationships",
+    "title": "Practical People Engagement: Leading Change Through Relationships",
+    "author": "Patrick Mayfield",
+    "category": "Project Management & Agile",
+    "subcategory": "Stakeholder Management & Alignment",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 65,
+    "publishedYear": 2013,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "a0aadce5",
+    "onePageSummary": {
+      "elevatorPitch": "Most projects do not fail because the blueprint is broken; they fail because the humans around it quietly stop caring. Patrick Mayfield reveals the hidden relational mechanics that turn skeptical bystanders into willing partners of change.",
+      "coreThesis": "Change succeeds or stalls inside the invisible network of human relationships, not on the Gantt chart. Treat stakeholder engagement as a curious, ongoing conversation powered by purpose and feedback\\u2014not a one-way announcement.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Practical People Engagement: Leading Change Through Relationships"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "practical-vipassana-meditative-exercises",
     "title": "Practical Vipassana Meditative Exercises",
     "author": "Mahasi Sayadaw",
@@ -25953,6 +26115,82 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "project-management-absolute-beginner-s-guide",
+    "title": "Project Management Absolute Beginner's Guide",
+    "author": "Greg Horine",
+    "category": "Project Management & Agile",
+    "subcategory": "Project Management & Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 125,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "94048e14",
+    "onePageSummary": {
+      "elevatorPitch": "Most projects do not fail because people are lazy or unskilled; they fail because invisible systems of misalignment, silent assumptions, and scope creep quietly pull them off course. Greg Horine pulls back the curtain on the simple, repeatable mechanics that turn chaotic efforts into calm, predictable wins.",
+      "coreThesis": "Successful projects are not built on luck, charisma, or 80-hour weeks; they emerge from clear definitions, honest trade-offs, and steady feedback loops that keep people and plans aligned.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Project Management Absolute Beginner's Guide"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "projectthink-why-good-managers-make-poor-project-choices",
+    "title": "ProjectThink: Why Good Managers Make Poor Project Choices",
+    "author": "Lev Virine & Michael Trumper",
+    "category": "Project Management & Agile",
+    "subcategory": "Risk, Scope & Estimation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 70,
+    "publishedYear": 2013,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "7331b2fa",
+    "onePageSummary": {
+      "elevatorPitch": "Even brilliant, experienced managers wreck projects not because they lack tools, but because human brains come wired with hidden optical illusions. ProjectThink pulls back the curtain on those invisible mental glitches and shows how simple design tweaks steer any team back toward reality.",
+      "coreThesis": "Good managers make poor project choices because predictable mental biases quietly distort how we remember, feel, and estimate under pressure. The cure is not stricter willpower or heavier rules, but choice engineering\\u2014redesigning processes so clear, evidence-based decisions happen naturally.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "ProjectThink: Why Good Managers Make Poor Project Choices"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -30050,6 +30288,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "software-estimation-demystifying-the-black-art",
+    "title": "Software Estimation: Demystifying the Black Art",
+    "author": "Steve McConnell",
+    "category": "Project Management & Agile",
+    "subcategory": "Risk, Scope & Estimation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 115,
+    "publishedYear": 2006,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "f4ae956d",
+    "onePageSummary": {
+      "elevatorPitch": "What if bad software estimates aren't caused by lazy engineers or unlucky guesses, but by predictable quirks in human psychology and hidden system physics? Steve McConnell cracks open the black box and shows you how to forecast complex work with calm, scientific clarity.",
+      "coreThesis": "Estimation is not a mystical art of predicting the future; it is an empirical system of narrowing uncertainty using measurement, history, and honest communication. When you separate estimates from targets and account for human bias, accuracy becomes a learnable habit.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Software Estimation: Demystifying the Black Art"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -38485,6 +38761,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-fast-forward-mba-in-project-management",
+    "title": "The Fast Forward MBA in Project Management",
+    "author": "Eric Verzuh",
+    "category": "Project Management & Agile",
+    "subcategory": "Project Management & Delivery",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 100,
+    "publishedYear": 1999,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "96ce8775",
+    "onePageSummary": {
+      "elevatorPitch": "Ever wonder why some ambitious plans glide to the finish line while others dissolve into endless meetings and blown budgets? This book pulls back the curtain on the quiet physics of getting complex things done\\u2014turning chaotic wishes into reliable, repeatable results.",
+      "coreThesis": "Successful delivery is not about heroic last-minute effort or rigid control; it is about making invisible work, trade-offs, and risks visible early so teams can adapt calmly. When clarity replaces guesswork, complex goals become predictable and repeatable.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Fast Forward MBA in Project Management"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-fearless-organization-creating-psychological-safety-in-t",
     "title": "The Fearless Organization: Creating Psychological Safety in the Workplace",
     "author": "Amy C. Edmondson",
@@ -39997,6 +40311,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Leadership & Career",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-influence-agenda-aligning-stakeholders-in-times-of-change",
+    "title": "The Influence Agenda: Aligning Stakeholders in Times of Change",
+    "author": "Mike Clayton",
+    "category": "Project Management & Agile",
+    "subcategory": "Stakeholder Management & Alignment",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2014,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "c742cae1",
+    "onePageSummary": {
+      "elevatorPitch": "Great plans rarely fail because the logic is broken\\u2014they fail because invisible human systems push back. Mike Clayton pulls back the curtain on the hidden mechanics of influence, turning messy office politics into a clear, testable science of stakeholder alignment.",
+      "coreThesis": "Successful change depends less on the brilliance of your plan and more on understanding the human system around it. When you combine clear stakeholder mapping, tailored messaging, and behavioral science into a structured campaign, alignment stops being a matter of luck and becomes a repeatable craft.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Influence Agenda: Aligning Stakeholders in Times of Change"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
@@ -49943,6 +50295,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "waltzing-with-bears-managing-risk-on-software-projects",
+    "title": "Waltzing with Bears: Managing Risk on Software Projects",
+    "author": "Tom DeMarco & Timothy Lister",
+    "category": "Project Management & Agile",
+    "subcategory": "Risk, Scope & Estimation",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 100,
+    "publishedYear": 2003,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "8895daf9",
+    "onePageSummary": {
+      "elevatorPitch": "Most projects do not fail because people are lazy; they fail because everyone politely ignores the bear in the room. This book reveals the hidden mechanics of project risk\\u2014and shows how facing uncertainty head-on actually makes your work calmer, faster, and far more predictable.",
+      "coreThesis": "Ignoring risk does not make it vanish; it only removes your ability to respond while it is still small and manageable. Great project management is not about eliminating uncertainty, but about naming it early, measuring it honestly, and steering straight through it.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Waltzing with Bears: Managing Risk on Software Projects"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Project Management & Agile",
       "Strategy",
       "Mental Models"
     ]
