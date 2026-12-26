@@ -115,6 +115,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "bhavana-mind-development-in-everyday-reality": "./books/bhavanaMindDevelopmentInEverydayRealityExpanded.ts",
   "big-magic-creative-living-beyond-fear": "./books/bigMagicCreativeLivingBeyondFearExpanded.ts",
   "bird-by-bird-some-instructions-on-writing-and-life": "./books/birdByBirdSomeInstructionsOnWritingAndLifeExpanded.ts",
+  "bittersweet-how-sorrow-and-longing-make-us-whole": "./books/bittersweetHowSorrowAndLongingMakeUsWholeExpanded.ts",
   "blink-the-art-of-the-glance": "./books/blinkTheArtOfTheGlanceExpanded.ts",
   "blink-the-power-of-thinking-without-thinking": "./books/blinkThePowerOfThinkingWithoutThinkingExpanded.ts",
   "blue-ocean-strategy": "./books/blueOceanStrategyExpanded.ts",
@@ -435,6 +436,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "into-the-stream-a-study-guide-on-the-first-stage-of-awakening": "./books/intoTheStreamAStudyGuideOnTheFirstStageOfAwakeningExpanded.ts",
   "introduction-to-logic": "./books/introductionToLogicExpanded.ts",
   "introvert-power-why-your-inner-life-is-your-hidden-strength": "./books/introvertPowerWhyYourInnerLifeIsYourHiddenStrengthExpanded.ts",
+  "introverts-in-love-the-quiet-way-to-happily-ever-after": "./books/introvertsInLoveTheQuietWayToHappilyEverAfterExpanded.ts",
   "intuitive-awareness-living-in-the-unconditioned": "./books/intuitiveAwarenessLivingInTheUnconditionedExpanded.ts",
   "investigating-the-dhamma-a-collection-of-essays": "./books/investigatingTheDhammaACollectionOfEssaysExpanded.ts",
   "invisible-influence-the-hidden-forces-that-shape-behavior": "./books/invisibleInfluenceTheHiddenForcesThatShapeBehaviorExpanded.ts",
@@ -728,6 +730,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "satipatthana-meditation-a-practice-guide": "./books/satipatthanaMeditationAPracticeGuideExpanded.ts",
   "satipatthana-the-direct-path-to-realization": "./books/satipatthanaTheDirectPathToRealizationExpanded.ts",
   "satipatthana-vipassana-meditation-basic-and-progressive-practice": "./books/satipatthanaVipassanaMeditationBasicAndProgressivePracticeExpanded.ts",
+  "save-the-cat-the-last-book-on-screenwriting-you-ll-ever-need": "./books/saveTheCatTheLastBookOnScreenwritingYouLlEverNeedExpanded.ts",
   "savor-mindful-eating-mindful-life": "./books/savorMindfulEatingMindfulLifeExpanded.ts",
   "say-good-night-to-insomnia": "./books/sayGoodNightToInsomniaExpanded.ts",
   "say-what-you-mean-a-mindful-approach-to-nonviolent-communica": "./books/sayWhatYouMeanAMindfulApproachToNonviolentCommunicaExpanded.ts",
@@ -783,6 +786,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "slight-edge": "./books/slightEdgeExpanded.ts",
   "slow-productivity-the-lost-art-of-accomplishment-without-bur": "./books/slowProductivityTheLostArtOfAccomplishmentWithoutBurExpanded.ts",
   "small-boat-great-mountain-reflections-on-dzogchen-and-theravada": "./books/smallBoatGreatMountainReflectionsOnDzogchenAndTheravadaExpanded.ts",
+  "small-talk-big-results-chit-chat-your-way-to-success": "./books/smallTalkBigResultsChitChatYourWayToSuccessExpanded.ts",
   "smart-brevity-the-power-of-saying-more-with-less": "./books/smartBrevityThePowerOfSayingMoreWithLessExpanded.ts",
   "smart-calling-eliminate-the-fear-failure-and-rejection-from-": "./books/smartCallingEliminateTheFearFailureAndRejectionFromExpanded.ts",
   "smart-choices": "./books/smartChoicesExpanded.ts",
@@ -793,6 +797,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "socratic-logic": "./books/socraticLogicExpanded.ts",
   "software-estimation-demystifying-the-black-art": "./books/softwareEstimationDemystifyingTheBlackArtExpanded.ts",
   "software-requirements": "./books/softwareRequirementsExpanded.ts",
+  "solitude-in-pursuit-of-a-singular-life-in-a-crowded-world": "./books/solitudeInPursuitOfASingularLifeInACrowdedWorldExpanded.ts",
   "solution-selling-creating-buyers-in-difficult-markets": "./books/solutionSellingCreatingBuyersInDifficultMarketsExpanded.ts",
   "solving-the-procrastination-puzzle": "./books/solvingTheProcrastinationPuzzleExpanded.ts",
   "somatics-reawakening-the-mind-s-control-of-movement": "./books/somaticsReawakeningTheMindSControlOfMovementExpanded.ts",
@@ -879,6 +884,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-all-embracing-net-of-views-brahmajala-sutta": "./books/theAllEmbracingNetOfViewsBrahmajalaSuttaExpanded.ts",
   "the-almanack-of-naval-ravikant-a-guide-to-wealth-and-happine": "./books/theAlmanackOfNavalRavikantAGuideToWealthAndHappineExpanded.ts",
   "the-anapanasati-sutta-full-translation-and-notes": "./books/theAnapanasatiSuttaFullTranslationAndNotesExpanded.ts",
+  "the-anatomy-of-story-22-steps-to-becoming-a-master-storyteller": "./books/theAnatomyOfStory22StepsToBecomingAMasterStorytellerExpanded.ts",
   "the-anxiety-and-phobia-workbook": "./books/theAnxietyAndPhobiaWorkbookExpanded.ts",
   "the-anxious-generation-how-the-great-rewiring-of-childhood-i": "./books/theAnxiousGenerationHowTheGreatRewiringOfChildhoodIExpanded.ts",
   "the-archetypes-and-the-collective-unconscious": "./books/theArchetypesAndTheCollectiveUnconsciousExpanded.ts",
@@ -1060,6 +1066,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-heart-of-practice-ajaan-mun-s-dhamma-sermons": "./books/theHeartOfPracticeAjaanMunSDhammaSermonsExpanded.ts",
   "the-heart-of-the-buddha-s-teaching": "./books/theHeartOfTheBuddhaSTeachingExpanded.ts",
   "the-heritage-of-the-sangha": "./books/theHeritageOfTheSanghaExpanded.ts",
+  "the-hero-with-a-thousand-faces": "./books/theHeroWithAThousandFacesExpanded.ts",
   "the-hidden-dimension": "./books/theHiddenDimensionExpanded.ts",
   "the-high-velocity-sales-organization": "./books/theHighVelocitySalesOrganizationExpanded.ts",
   "the-highly-sensitive-person-how-to-thrive-when-the-world-overwhelms-you": "./books/theHighlySensitivePersonHowToThriveWhenTheWorldOverwhelmsYouExpanded.ts",
@@ -1074,6 +1081,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-introvert-entrepreneur-amplify-your-strengths-and-create-success-on-your-own-terms": "./books/theIntrovertEntrepreneurAmplifyYourStrengthsAndCreateSuccessOnYourOwnTermsExpanded.ts",
   "the-introvert-s-edge-how-the-quiet-and-shy-can-outsell-anyone": "./books/theIntrovertSEdgeHowTheQuietAndShyCanOutsellAnyoneExpanded.ts",
   "the-introvert-s-edge-to-networking-work-the-room-leverage-social-media-develop-powerful-connections": "./books/theIntrovertSEdgeToNetworkingWorkTheRoomLeverageSocialMediaDevelopPowerfulConnectionsExpanded.ts",
+  "the-introvert-s-way-living-a-quiet-life-in-a-noisy-world": "./books/theIntrovertSWayLivingAQuietLifeInANoisyWorldExpanded.ts",
   "the-introverted-leader-building-on-your-quiet-strength": "./books/theIntrovertedLeaderBuildingOnYourQuietStrengthExpanded.ts",
   "the-invisible-gorilla-how-our-intuitions-deceive-us": "./books/theInvisibleGorillaHowOurIntuitionsDeceiveUsExpanded.ts",
   "the-irresistible-introvert-harness-the-power-of-quiet-charisma-in-a-loud-world": "./books/theIrresistibleIntrovertHarnessThePowerOfQuietCharismaInALoudWorldExpanded.ts",
@@ -1186,6 +1194,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-saas-sales-method-sales-as-a-science": "./books/theSaasSalesMethodSalesAsAScienceExpanded.ts",
   "the-sales-acceleration-formula-using-data-technology-and-inb": "./books/theSalesAccelerationFormulaUsingDataTechnologyAndInbExpanded.ts",
   "the-sandler-rules-49-timeless-selling-principles": "./books/theSandlerRules49TimelessSellingPrinciplesExpanded.ts",
+  "the-science-of-storytelling-why-stories-make-us-human-and-how-to-tell-them-better": "./books/theScienceOfStorytellingWhyStoriesMakeUsHumanAndHowToTellThemBetterExpanded.ts",
   "the-scout-mindset": "./books/theScoutMindsetExpanded.ts",
   "the-scrum-guide": "./books/theScrumGuideExpanded.ts",
   "the-second-mountain-the-quest-for-a-moral-life": "./books/theSecondMountainTheQuestForAMoralLifeExpanded.ts",
@@ -1272,6 +1281,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-world-of-tibetan-buddhism-philosophy-and-practice": "./books/theWorldOfTibetanBuddhismPhilosophyAndPracticeExpanded.ts",
   "the-worn-out-skin-reflections-on-the-uraga-sutta": "./books/theWornOutSkinReflectionsOnTheUragaSuttaExpanded.ts",
   "the-worry-trick": "./books/theWorryTrickExpanded.ts",
+  "the-writer-s-journey-mythic-structure-for-writers": "./books/theWriterSJourneyMythicStructureForWritersExpanded.ts",
   "the-year-of-less": "./books/theYearOfLessExpanded.ts",
   "theragatha-verses-of-the-senior-monks": "./books/theragathaVersesOfTheSeniorMonksExpanded.ts",
   "therigatha-poems-of-early-buddhist-nuns": "./books/therigathaPoemsOfEarlyBuddhistNunsExpanded.ts",
@@ -5775,6 +5785,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "bittersweet-how-sorrow-and-longing-make-us-whole",
+    "title": "Bittersweet: How Sorrow and Longing Make Us Whole",
+    "author": "Susan Cain",
+    "category": "Personal Growth",
+    "subcategory": "Authenticity & Self-Worth",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2022,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "556fa71f",
+    "onePageSummary": {
+      "elevatorPitch": "What if sadness is not a glitch in your mental wiring, but a precision instrument for empathy, creativity, and deep joy? Susan Cain uncovers the hidden science behind bittersweet emotion\\u2014showing why embracing sorrow and longing makes us more connected, resilient, and fully alive.",
+      "coreThesis": "Sorrow and longing are not signs of a broken life, but essential human signals that deepen empathy, fuel creativity, and reveal what we love most. When we accept impermanence and honor our bittersweet nature, we stop wasting energy on fake positivity and become whole.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Bittersweet: How Sorrow and Longing Make Us Whole"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Personal Growth",
       "Strategy",
       "Mental Models"
     ]
@@ -17930,6 +17978,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "introverts-in-love-the-quiet-way-to-happily-ever-after",
+    "title": "Introverts in Love: The Quiet Way to Happily Ever After",
+    "author": "Sophia Dembling",
+    "category": "Communication",
+    "subcategory": "Relationships & Love",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "b67fee50",
+    "onePageSummary": {
+      "elevatorPitch": "Most dating advice tells quiet people to turn up the volume\\u2014like forcing a solar-powered engine to run on jet fuel. Sophia Dembling reveals the hidden operating system behind introvert romance, showing how depth, pacing, and clear boundaries build stronger love than noise ever could.",
+      "coreThesis": "Introverts do not need to become louder or more outgoing to find lasting love; they need to design their dating, communication, and home routines around how their nervous system actually recharges.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Introverts in Love: The Quiet Way to Happily Ever After"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Communication",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "intuitive-awareness-living-in-the-unconditioned",
     "title": "Intuitive Awareness: Living in the Unconditioned",
     "author": "Ajahn Sumedho",
@@ -29056,6 +29142,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "save-the-cat-the-last-book-on-screenwriting-you-ll-ever-need",
+    "title": "Save the Cat!: The Last Book on Screenwriting You'll Ever Need",
+    "author": "Blake Snyder",
+    "category": "Creativity & Expression",
+    "subcategory": "Writing & Storytelling",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2005,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "07e94c83",
+    "onePageSummary": {
+      "elevatorPitch": "Ever wonder why some movies grip you effortlessly while others put you to sleep in twenty minutes? Blake Snyder pulls back the curtain on the invisible clockwork of great storytelling and turns it into a clear, repeatable blueprint anyone can use.",
+      "coreThesis": "Compelling stories run on universal psychological patterns and hidden structural physics. Once you master that reliable framework, you gain the freedom to make your ideas fresher, bolder, and deeply resonant.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Save the Cat!: The Last Book on Screenwriting You'll Ever Need"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "savor-mindful-eating-mindful-life",
     "title": "Savor: Mindful Eating, Mindful Life",
     "author": "Thich Nhat Hanh & Lilian Cheung",
@@ -31142,6 +31266,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "small-talk-big-results-chit-chat-your-way-to-success",
+    "title": "Small Talk Big Results: Chit Chat Your Way to Success!",
+    "author": "Diane Windingland",
+    "category": "Communication",
+    "subcategory": "Social Skills & Charisma",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2010,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "5d8490b0",
+    "onePageSummary": {
+      "elevatorPitch": "Small talk is not empty chatter\\u2014it is the invisible wiring that connects human beings before real trust can flow. This practical guide reveals the simple, repeatable mechanics that turn awkward hellos into genuine opportunities.",
+      "coreThesis": "Small talk is the low-friction entry ramp to every meaningful relationship, career break, and collaboration. By mastering a handful of simple, observable behaviors, anyone can turn brief everyday encounters into lasting trust.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Small Talk Big Results: Chit Chat Your Way to Success!"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Communication",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "smart-brevity-the-power-of-saying-more-with-less",
     "title": "Smart Brevity: The Power of Saying More with Less",
     "author": "Jim VandeHei, Mike Allen, Roy Schwartz",
@@ -31516,6 +31678,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "solitude-in-pursuit-of-a-singular-life-in-a-crowded-world",
+    "title": "Solitude: In Pursuit of a Singular Life in a Crowded World",
+    "author": "Michael Harris",
+    "category": "Personal Growth",
+    "subcategory": "Authenticity & Self-Worth",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "7df6ceca",
+    "onePageSummary": {
+      "elevatorPitch": "What happens to a brain that never gets to turn off the noise? Solitude uncovers the hidden science of why being alone is not a symptom of failure, but the secret engine behind clear thinking, deep love, and a truly original life.",
+      "coreThesis": "Solitude is not the opposite of connection; it is the biological and psychological maintenance cycle that makes independent thought, emotional resilience, and authentic relationships possible.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Solitude: In Pursuit of a Singular Life in a Crowded World"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Personal Growth",
       "Strategy",
       "Mental Models"
     ]
@@ -34781,6 +34981,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-anatomy-of-story-22-steps-to-becoming-a-master-storyteller",
+    "title": "The Anatomy of Story: 22 Steps to Becoming a Master Storyteller",
+    "author": "John Truby",
+    "category": "Creativity & Expression",
+    "subcategory": "Writing & Storytelling",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2007,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "f3e11b6a",
+    "onePageSummary": {
+      "elevatorPitch": "Forget rigid fill-in-the-blank formulas\\u2014this book cracks open the hidden wiring of great stories and shows you how they work like living systems. It reveals the exact psychological feedback loops that make an audience lean in, care deeply, and stay hooked until the final breath.",
+      "coreThesis": "Great stories are organic, interconnected systems driven by a character's inner need colliding with an outer goal. When plot, world, character, and theme grow from the same central seed, every scene feels both surprising and inevitable.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Anatomy of Story: 22 Steps to Becoming a Master Storyteller"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
       "Strategy",
       "Mental Models"
     ]
@@ -41658,6 +41896,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-hero-with-a-thousand-faces",
+    "title": "The Hero with a Thousand Faces",
+    "author": "Joseph Campbell",
+    "category": "Creativity & Expression",
+    "subcategory": "Writing & Storytelling",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 1949,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "b4491f32",
+    "onePageSummary": {
+      "elevatorPitch": "Humans have been telling the exact same story for thousands of years, just wearing different outfits. Joseph Campbell cracks open the hidden wiring behind every great myth and reveals it as a practical map for navigating real-world change.",
+      "coreThesis": "One universal story pattern\\u2014departure, initiation, and return\\u2014drives human mythology because it mirrors the real psychological cycle of growth and renewal.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Hero with a Thousand Faces"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-hidden-dimension",
     "title": "The Hidden Dimension",
     "author": "Edward T. Hall",
@@ -42185,6 +42461,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Communication",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-introvert-s-way-living-a-quiet-life-in-a-noisy-world",
+    "title": "The Introvert's Way: Living a Quiet Life in a Noisy World",
+    "author": "Sophia Dembling",
+    "category": "Personal Growth",
+    "subcategory": "Authenticity & Self-Worth",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 140,
+    "publishedYear": 2012,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "dafc4347",
+    "onePageSummary": {
+      "elevatorPitch": "What if being drained by noisy rooms isn't a flaw to fix, but a finely tuned nervous system doing its exact job? Sophia Dembling flips the script on our loud world, revealing the hidden mechanics of quiet minds so you can stop faking extroversion and start living with your natural wiring.",
+      "coreThesis": "Introversion is not shyness, brokenness, or a social defect\\u2014it is a biological energy system that recharges in solitude and burns out in constant noise. Thriving means stopping the exhausting performance of extroversion and building your life around your actual wiring.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Introvert's Way: Living a Quiet Life in a Noisy World"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Personal Growth",
       "Strategy",
       "Mental Models"
     ]
@@ -46443,6 +46757,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-science-of-storytelling-why-stories-make-us-human-and-how-to-tell-them-better",
+    "title": "The Science of Storytelling: Why Stories Make Us Human and How to Tell Them Better",
+    "author": "Will Storr",
+    "category": "Creativity & Expression",
+    "subcategory": "Writing & Storytelling",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2019,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "5531649e",
+    "onePageSummary": {
+      "elevatorPitch": "Your brain isn't a camera recording reality\\u2014it's a restless storyteller building a movie inside your skull to help you survive. Will Storr cracks open the neuroscience and psychology behind why certain tales instantly seize our attention and refuse to let go.",
+      "coreThesis": "Stories move us because they reverse-engineer the brain's own model-making machinery: they begin with unexpected change, expose a character's deeply held illusion about control, and test that illusion under social and moral pressure until truth breaks through.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Science of Storytelling: Why Stories Make Us Human and How to Tell Them Better"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-scout-mindset",
     "title": "The Scout Mindset",
     "author": "Julia Galef",
@@ -49703,6 +50055,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Productivity",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-writer-s-journey-mythic-structure-for-writers",
+    "title": "The Writer's Journey: Mythic Structure for Writers",
+    "author": "Christopher Vogler",
+    "category": "Creativity & Expression",
+    "subcategory": "Writing & Storytelling",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 110,
+    "publishedYear": 1992,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "2ff241f0",
+    "onePageSummary": {
+      "elevatorPitch": "Every unforgettable story\\u2014from a blockbuster film to a tense workplace pivot\\u2014runs on the same hidden psychological operating system. Christopher Vogler hands you the blueprint to engineer stories that tap straight into how the human brain processes change, fear, and growth.",
+      "coreThesis": "Stories work because they mirror the universal psychological process of leaving comfort, confronting uncertainty, and returning with usable wisdom. Mastering those recurring structural patterns lets any writer create emotional resonance without relying on luck.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Writer's Journey: Mythic Structure for Writers"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
       "Strategy",
       "Mental Models"
     ]
