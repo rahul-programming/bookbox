@@ -681,6 +681,9 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "purification-of-mind-and-view": "./books/purificationOfMindAndViewExpanded.ts",
   "purity-of-heart-essays-on-the-buddhist-path": "./books/purityOfHeartEssaysOnTheBuddhistPathExpanded.ts",
   "quality-investing-owning-the-best-companies-for-the-long-ter": "./books/qualityInvestingOwningTheBestCompaniesForTheLongTerExpanded.ts",
+  "quiet-impact-how-to-be-a-successful-introvert-in-an-extroverted-world": "./books/quietImpactHowToBeASuccessfulIntrovertInAnExtrovertedWorldExpanded.ts",
+  "quiet-influence-the-introvert-s-guide-to-making-a-difference": "./books/quietInfluenceTheIntrovertSGuideToMakingADifferenceExpanded.ts",
+  "quiet-the-power-of-introverts-in-a-world-that-can-t-stop-talking": "./books/quietThePowerOfIntrovertsInAWorldThatCanTStopTalkingExpanded.ts",
   "quit-like-a-millionaire": "./books/quitLikeAMillionaireExpanded.ts",
   "radical-acceptance-embracing-your-life-with-the-heart-of-a-b": "./books/radicalAcceptanceEmbracingYourLifeWithTheHeartOfABExpanded.ts",
   "radical-acceptance": "./books/radicalAcceptanceExpanded.ts",
@@ -1031,6 +1034,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-gardener-and-the-carpenter-what-the-new-science-of-child": "./books/theGardenerAndTheCarpenterWhatTheNewScienceOfChildExpanded.ts",
   "the-gelug-kagyu-tradition-of-mahamudra": "./books/theGelugKagyuTraditionOfMahamudraExpanded.ts",
   "the-genesis-of-the-bodhisattva-ideal": "./books/theGenesisOfTheBodhisattvaIdealExpanded.ts",
+  "the-genius-of-opposites-how-introverts-and-extroverts-achieve-extraordinary-results-together": "./books/theGeniusOfOppositesHowIntrovertsAndExtrovertsAchieveExtraordinaryResultsTogetherExpanded.ts",
   "the-gift-of-fear-survival-signals-that-protect-us-from-viole": "./books/theGiftOfFearSurvivalSignalsThatProtectUsFromVioleExpanded.ts",
   "the-gifts-of-imperfection": "./books/theGiftsOfImperfectionExpanded.ts",
   "the-goal-a-process-of-ongoing-improvement": "./books/theGoalAProcessOfOngoingImprovementExpanded.ts",
@@ -1059,7 +1063,13 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-information-diet": "./books/theInformationDietExpanded.ts",
   "the-inner-citadel-the-meditations-of-marcus-aurelius": "./books/theInnerCitadelTheMeditationsOfMarcusAureliusExpanded.ts",
   "the-intelligent-investor": "./books/theIntelligentInvestorExpanded.ts",
+  "the-introvert-advantage-how-quiet-people-can-thrive-in-an-extrovert-world": "./books/theIntrovertAdvantageHowQuietPeopleCanThriveInAnExtrovertWorldExpanded.ts",
+  "the-introvert-entrepreneur-amplify-your-strengths-and-create-success-on-your-own-terms": "./books/theIntrovertEntrepreneurAmplifyYourStrengthsAndCreateSuccessOnYourOwnTermsExpanded.ts",
+  "the-introvert-s-edge-how-the-quiet-and-shy-can-outsell-anyone": "./books/theIntrovertSEdgeHowTheQuietAndShyCanOutsellAnyoneExpanded.ts",
+  "the-introvert-s-edge-to-networking-work-the-room-leverage-social-media-develop-powerful-connections": "./books/theIntrovertSEdgeToNetworkingWorkTheRoomLeverageSocialMediaDevelopPowerfulConnectionsExpanded.ts",
+  "the-introverted-leader-building-on-your-quiet-strength": "./books/theIntrovertedLeaderBuildingOnYourQuietStrengthExpanded.ts",
   "the-invisible-gorilla-how-our-intuitions-deceive-us": "./books/theInvisibleGorillaHowOurIntuitionsDeceiveUsExpanded.ts",
+  "the-irresistible-introvert-harness-the-power-of-quiet-charisma-in-a-loud-world": "./books/theIrresistibleIntrovertHarnessThePowerOfQuietCharismaInALoudWorldExpanded.ts",
   "the-island-an-anthology-of-the-buddha-s-teachings-on-nibbana": "./books/theIslandAnAnthologyOfTheBuddhaSTeachingsOnNibbanaExpanded.ts",
   "the-itivuttaka-the-buddha-s-sayings": "./books/theItivuttakaTheBuddhaSSayingsExpanded.ts",
   "the-jolt-effect-how-high-performers-overcome-customer-indeci": "./books/theJoltEffectHowHighPerformersOvercomeCustomerIndeciExpanded.ts",
@@ -27251,6 +27261,120 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "quiet-impact-how-to-be-a-successful-introvert-in-an-extroverted-world",
+    "title": "Quiet Impact: How to Be a Successful Introvert in an Extroverted World",
+    "author": "Sylvia Loehken",
+    "category": "Personal Growth",
+    "subcategory": "Self-Confidence & Courage",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2014,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "d8268fb8",
+    "onePageSummary": {
+      "elevatorPitch": "What if being quiet is not a flaw to fix, but a finely tuned nervous system built for deep focus and precision? Quiet Impact reveals the hidden mechanics of how introverts think, recharge, and win influence without pretending to be loud.",
+      "coreThesis": "Introversion is not shyness or weakness, but a distinct pattern of brain sensitivity with real strengths and clear energy rules. When you stop fighting your wiring and align your environment, habits, and communication style with it, quiet effort produces outsized impact.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Quiet Impact: How to Be a Successful Introvert in an Extroverted World"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Personal Growth",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "quiet-influence-the-introvert-s-guide-to-making-a-difference",
+    "title": "Quiet Influence: The Introvert's Guide to Making a Difference",
+    "author": "Jennifer B. Kahnweiler",
+    "category": "Leadership & Career",
+    "subcategory": "Executive Presence",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2013,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "f53d484b",
+    "onePageSummary": {
+      "elevatorPitch": "Stop trying to out-talk the loudest voice in the room. Quiet Influence hands introverts a tactical playbook to shape decisions, build durable trust, and win real leverage on their own terms.",
+      "coreThesis": "Influence is not about volume, speed, or personality theater. It is about converting deliberate preparation, deep listening, and crisp communication into trust and decisive action.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Quiet Influence: The Introvert's Guide to Making a Difference"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Leadership & Career",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "quiet-the-power-of-introverts-in-a-world-that-can-t-stop-talking",
+    "title": "Quiet: The Power of Introverts in a World That Can't Stop Talking",
+    "author": "Susan Cain",
+    "category": "Psychology",
+    "subcategory": "Personality & Shadow Work",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2012,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "60ed6559",
+    "onePageSummary": {
+      "elevatorPitch": "The modern world overpays for volume and underprices depth. Susan Cain maps out how introverts actually hold a quiet strategic edge\\u2014and how to deploy your energy without selling out your brain.",
+      "coreThesis": "Introversion is not a flaw to cure; it is a distinct operating system tuned for depth, risk discipline, and independent judgment. You win by matching your environment to your wiring and flexing outward only when the payoff justifies the energy cost.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Quiet: The Power of Introverts in a World That Can't Stop Talking"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "quit-like-a-millionaire",
     "title": "Quit Like a Millionaire",
     "author": "Kristy Shen & Bryce Leung",
@@ -40537,6 +40661,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-genius-of-opposites-how-introverts-and-extroverts-achieve-extraordinary-results-together",
+    "title": "The Genius of Opposites: How Introverts and Extroverts Achieve Extraordinary Results Together",
+    "author": "Jennifer B. Kahnweiler",
+    "category": "Communication",
+    "subcategory": "Social Skills & Charisma",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "18fc387f",
+    "onePageSummary": {
+      "elevatorPitch": "Two identical engines just burn twice the fuel while sharing the exact same blind spots. When an introvert and an extrovert pair up deliberately, their opposing wiring turns friction into a high-output creative system.",
+      "coreThesis": "Introverts and extroverts achieve better results together than apart when they stop trying to change each other and start treating their differences as a deliberate, complementary system.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Genius of Opposites: How Introverts and Extroverts Achieve Extraordinary Results Together"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Communication",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-gift-of-fear-survival-signals-that-protect-us-from-viole",
     "title": "The Gift of Fear: Survival Signals That Protect Us from Violence",
     "author": "Gavin de Becker",
@@ -41600,6 +41762,196 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-introvert-advantage-how-quiet-people-can-thrive-in-an-extrovert-world",
+    "title": "The Introvert Advantage: How Quiet People Can Thrive in an Extrovert World",
+    "author": "Marti Olsen Laney",
+    "category": "Psychology",
+    "subcategory": "Personality & Shadow Work",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2002,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "1d72921f",
+    "onePageSummary": {
+      "elevatorPitch": "Introversion isn't a personality glitch you need to outgrow\\u2014it's a completely different operating system built for depth, focus, and steady power. Once you see the hidden brain chemistry driving your energy, you stop forcing yourself to run like a race car and start mastering your own fuel tank.",
+      "coreThesis": "Introversion is a biological difference in how the brain processes energy and stimulation, not a flaw to fix. When you match your habits, work, and relationships to your real energy wiring, quiet strength becomes a reliable superpower.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Introvert Advantage: How Quiet People Can Thrive in an Extrovert World"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-introvert-entrepreneur-amplify-your-strengths-and-create-success-on-your-own-terms",
+    "title": "The Introvert Entrepreneur: Amplify Your Strengths and Create Success on Your Own Terms",
+    "author": "Beth Buelow",
+    "category": "Leadership & Career",
+    "subcategory": "Executive Presence",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "b2ddc303",
+    "onePageSummary": {
+      "elevatorPitch": "Most business playbooks are written for the loudest person in the room, forcing introverts to burn half their fuel playing a role that doesn't fit. This book strips away the extrovert bias and hands you a sharp, repeatable blueprint to turn quiet focus, deep preparation, and selective energy into an unfair business moat.",
+      "coreThesis": "Introversion is a strategic edge when you stop mimicking extroverts and instead build your business around deep focus, deliberate visibility, and disciplined energy allocation.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Introvert Entrepreneur: Amplify Your Strengths and Create Success on Your Own Terms"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Leadership & Career",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-introvert-s-edge-how-the-quiet-and-shy-can-outsell-anyone",
+    "title": "The Introvert's Edge: How the Quiet and Shy Can Outsell Anyone",
+    "author": "Matthew Pollard",
+    "category": "Communication",
+    "subcategory": "Social Skills & Charisma",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2018,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "be789cd7",
+    "onePageSummary": {
+      "elevatorPitch": "The loud, fast-talking salesperson is a myth. Quiet thinkers can outsell anyone by replacing improvisation with a calm, repeatable system that lets curiosity do the heavy lifting.",
+      "coreThesis": "Sales is a repeatable process, not an extrovert's personality trait. By preparing a clear conversational system and practicing it until it feels natural, introverts can listen more deeply, reduce anxiety, and outperform improvisers.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Introvert's Edge: How the Quiet and Shy Can Outsell Anyone"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Communication",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-introvert-s-edge-to-networking-work-the-room-leverage-social-media-develop-powerful-connections",
+    "title": "The Introvert's Edge to Networking: Work the Room. Leverage Social Media. Develop Powerful Connections.",
+    "author": "Matthew Pollard",
+    "category": "Communication",
+    "subcategory": "Social Skills & Charisma",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2021,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "ba90ce1c",
+    "onePageSummary": {
+      "elevatorPitch": "Most people treat networking like a lottery\\u2014show up, pass out business cards, and hope for luck. This book turns it into a precision system built for introverts, proving that quiet preparation, sharp positioning, and disciplined follow-up beat loud charisma every time.",
+      "coreThesis": "Networking rewards preparation, specificity, and follow-through\\u2014not loudness. When introverts run a repeatable system centered on a clear niche and authentic stories, their natural strengths become an unfair advantage.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Introvert's Edge to Networking: Work the Room. Leverage Social Media. Develop Powerful Connections."
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Communication",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-introverted-leader-building-on-your-quiet-strength",
+    "title": "The Introverted Leader: Building on Your Quiet Strength",
+    "author": "Jennifer B. Kahnweiler",
+    "category": "Leadership & Career",
+    "subcategory": "Executive Presence",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2009,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "f80d9a73",
+    "onePageSummary": {
+      "elevatorPitch": "Loudest does not mean sharpest. This book is a field manual for turning quiet focus, deep preparation, and calm execution into an unfair leadership edge inside an extrovert-biased workplace.",
+      "coreThesis": "Introverted leaders do not win by acting like extroverts; they win by leveraging deep preparation, calm focus, and deliberate visibility to outperform noisier peers.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Introverted Leader: Building on Your Quiet Strength"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Leadership & Career",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-invisible-gorilla-how-our-intuitions-deceive-us",
     "title": "The Invisible Gorilla: How Our Intuitions Deceive Us",
     "author": "Christopher Chabris & Daniel Simons",
@@ -41633,6 +41985,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-irresistible-introvert-harness-the-power-of-quiet-charisma-in-a-loud-world",
+    "title": "The Irresistible Introvert: Harness the Power of Quiet Charisma in a Loud World",
+    "author": "Michaela Chung",
+    "category": "Communication",
+    "subcategory": "Social Skills & Charisma",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2016,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "c084ee8e",
+    "onePageSummary": {
+      "elevatorPitch": "Stop burning your energy trying to out-shout the room. Quiet charisma is a sharper, rarer competitive edge that draws high-value people in while everyone else fights for scraps of attention.",
+      "coreThesis": "True charisma is not about dominating the room through volume; it is about commanding respect through scarcity, deep presence, and disciplined energy management. When you stop imitating extroverts and double down on your natural wiring, quietness becomes your sharpest strategic advantage.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Irresistible Introvert: Harness the Power of Quiet Charisma in a Loud World"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Communication",
       "Strategy",
       "Mental Models"
     ]
