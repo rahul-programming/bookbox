@@ -194,6 +194,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "courage-under-fire-testing-epictetus-s-doctrines-in-a-labora": "./books/courageUnderFireTestingEpictetusSDoctrinesInALaboraExpanded.ts",
   "cracking-the-sales-management-code-the-secrets-to-measuring-": "./books/crackingTheSalesManagementCodeTheSecretsToMeasuringExpanded.ts",
   "cracking-the-walnut-secret-teachings-on-awakening": "./books/crackingTheWalnutSecretTeachingsOnAwakeningExpanded.ts",
+  "creating-character-arcs-the-masterful-author-s-guide-to-uniting-story-structure-plot-and-character-development": "./books/creatingCharacterArcsTheMasterfulAuthorSGuideToUnitingStoryStructurePlotAndCharacterDevelopmentExpanded.ts",
   "creating-true-peace-ending-violence-in-yourself-and-the-world": "./books/creatingTruePeaceEndingViolenceInYourselfAndTheWorldExpanded.ts",
   "creative-confidence-unleashing-the-creative-potential-within": "./books/creativeConfidenceUnleashingTheCreativePotentialWithinExpanded.ts",
   "critical-chain": "./books/criticalChainExpanded.ts",
@@ -273,6 +274,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "early-buddhist-oral-tradition-and-textual-transmission": "./books/earlyBuddhistOralTraditionAndTextualTransmissionExpanded.ts",
   "early-buddhist-theory-of-knowledge": "./books/earlyBuddhistTheoryOfKnowledgeExpanded.ts",
   "early-retirement-extreme-a-philosophical-and-practical-guide": "./books/earlyRetirementExtremeAPhilosophicalAndPracticalGuideExpanded.ts",
+  "effective-data-storytelling-how-to-drive-change-with-data-narrative-and-visuals": "./books/effectiveDataStorytellingHowToDriveChangeWithDataNarrativeAndVisualsExpanded.ts",
   "effortless-make-it-easier-to-do-what-matters-most": "./books/effortlessMakeItEasierToDoWhatMattersMostExpanded.ts",
   "eight-dates-essential-conversations-for-a-lifetime-of-love": "./books/eightDatesEssentialConversationsForALifetimeOfLoveExpanded.ts",
   "eight-mindful-steps-to-happiness": "./books/eightMindfulStepsToHappinessExpanded.ts",
@@ -434,6 +436,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "institutes-of-oratory": "./books/institutesOfOratoryExpanded.ts",
   "interbeing-fourteen-precepts-of-engaged-buddhism": "./books/interbeingFourteenPreceptsOfEngagedBuddhismExpanded.ts",
   "into-the-stream-a-study-guide-on-the-first-stage-of-awakening": "./books/intoTheStreamAStudyGuideOnTheFirstStageOfAwakeningExpanded.ts",
+  "into-the-woods-a-five-act-journey-into-story": "./books/intoTheWoodsAFiveActJourneyIntoStoryExpanded.ts",
   "introduction-to-logic": "./books/introductionToLogicExpanded.ts",
   "introvert-power-why-your-inner-life-is-your-hidden-strength": "./books/introvertPowerWhyYourInnerLifeIsYourHiddenStrengthExpanded.ts",
   "introverts-in-love-the-quiet-way-to-happily-ever-after": "./books/introvertsInLoveTheQuietWayToHappilyEverAfterExpanded.ts",
@@ -504,6 +507,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "loving-kindness-in-plain-english": "./books/lovingKindnessInPlainEnglishExpanded.ts",
   "lovingkindness-the-revolutionary-art-of-happiness": "./books/lovingkindnessTheRevolutionaryArtOfHappinessExpanded.ts",
   "lsd-and-the-mind-of-the-universe": "./books/lsdAndTheMindOfTheUniverseExpanded.ts",
+  "made-to-stick-why-some-ideas-survive-and-others-die": "./books/madeToStickWhySomeIdeasSurviveAndOthersDieExpanded.ts",
   "maha-kassapa-father-of-the-sangha": "./books/mahaKassapaFatherOfTheSanghaExpanded.ts",
   "maha-moggallana-master-of-psychic-power": "./books/mahaMoggallanaMasterOfPsychicPowerExpanded.ts",
   "major-account-sales-strategy": "./books/majorAccountSalesStrategyExpanded.ts",
@@ -831,7 +835,10 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "stop-walking-on-eggshells": "./books/stopWalkingOnEggshellsExpanded.ts",
   "stories-of-the-dhammapada": "./books/storiesOfTheDhammapadaExpanded.ts",
   "stories-that-stick": "./books/storiesThatStickExpanded.ts",
+  "story-genius-how-to-use-brain-science-to-go-beyond-outlining-and-write-a-riveting-novel": "./books/storyGeniusHowToUseBrainScienceToGoBeyondOutliningAndWriteARivetingNovelExpanded.ts",
   "story-style-structure-substance-and-the-principles-of-screen": "./books/storyStyleStructureSubstanceAndThePrinciplesOfScreenExpanded.ts",
+  "storynomics-story-driven-marketing-in-the-post-advertising-world": "./books/storynomicsStoryDrivenMarketingInThePostAdvertisingWorldExpanded.ts",
+  "storytelling-with-data-a-data-visualization-guide-for-business-professionals": "./books/storytellingWithDataADataVisualizationGuideForBusinessProfessionalsExpanded.ts",
   "storyworthy-engage-teach-persuade-and-change-your-life-throu": "./books/storyworthyEngageTeachPersuadeAndChangeYourLifeThrouExpanded.ts",
   "straight-from-the-heart-dhamma-talks": "./books/straightFromTheHeartDhammaTalksExpanded.ts",
   "strangers-to-ourselves-discovering-the-adaptive-unconscious": "./books/strangersToOurselvesDiscoveringTheAdaptiveUnconsciousExpanded.ts",
@@ -894,6 +901,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-art-of-communicating": "./books/theArtOfCommunicatingExpanded.ts",
   "the-art-of-dialogue": "./books/theArtOfDialogueExpanded.ts",
   "the-art-of-disappearing-the-path-to-lasting-joy": "./books/theArtOfDisappearingThePathToLastingJoyExpanded.ts",
+  "the-art-of-dramatic-writing": "./books/theArtOfDramaticWritingExpanded.ts",
   "the-art-of-everyday-assertiveness": "./books/theArtOfEverydayAssertivenessExpanded.ts",
   "the-art-of-fear-why-conquering-fear-won-t-work-and-what-to-d": "./books/theArtOfFearWhyConqueringFearWonTWorkAndWhatToDExpanded.ts",
   "the-art-of-happiness-a-handbook-for-living": "./books/theArtOfHappinessAHandbookForLivingExpanded.ts",
@@ -1015,6 +1023,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-elephant-footprint-cula-hatthipadopama-sutta": "./books/theElephantFootprintCulaHatthipadopamaSuttaExpanded.ts",
   "the-elephant-in-the-brain-hidden-motives-in-everyday-life": "./books/theElephantInTheBrainHiddenMotivesInEverydayLifeExpanded.ts",
   "the-elimination-of-anger": "./books/theEliminationOfAngerExpanded.ts",
+  "the-emotional-craft-of-fiction-how-to-write-the-story-beneath-the-surface": "./books/theEmotionalCraftOfFictionHowToWriteTheStoryBeneathTheSurfaceExpanded.ts",
   "the-end-of-burnout-why-work-drains-us-and-how-to-build-bette": "./books/theEndOfBurnoutWhyWorkDrainsUsAndHowToBuildBetteExpanded.ts",
   "the-end-of-your-world-clear-teachings-on-the-nature-of-enlig": "./books/theEndOfYourWorldClearTeachingsOnTheNatureOfEnligExpanded.ts",
   "the-energy-of-prayer-how-to-deepen-your-spiritual-practice": "./books/theEnergyOfPrayerHowToDeepenYourSpiritualPracticeExpanded.ts",
@@ -1231,6 +1240,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-state-of-mind-called-beautiful": "./books/theStateOfMindCalledBeautifulExpanded.ts",
   "the-status-game-on-social-position-and-how-we-use-it": "./books/theStatusGameOnSocialPositionAndHowWeUseItExpanded.ts",
   "the-storyteller-s-secret": "./books/theStorytellerSSecretExpanded.ts",
+  "the-storytelling-animal-how-stories-make-us-human": "./books/theStorytellingAnimalHowStoriesMakeUsHumanExpanded.ts",
   "the-stranger": "./books/theStrangerExpanded.ts",
   "the-structure-of-scientific-revolutions": "./books/theStructureOfScientificRevolutionsExpanded.ts",
   "the-sun-my-heart-from-mindfulness-to-insight-contemplation": "./books/theSunMyHeartFromMindfulnessToInsightContemplationExpanded.ts",
@@ -8789,6 +8799,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "creating-character-arcs-the-masterful-author-s-guide-to-uniting-story-structure-plot-and-character-development",
+    "title": "Creating Character Arcs: The Masterful Author's Guide to Uniting Story Structure, Plot, and Character Development",
+    "author": "K. M. Weiland",
+    "category": "Creativity & Expression",
+    "subcategory": "Writing & Storytelling",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 90,
+    "publishedYear": 2016,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "304f8ec6",
+    "onePageSummary": {
+      "elevatorPitch": "Great stories do not happen when exciting events collide with random people\\u2014they happen when plot and personality lock together like gears in a watch. K. M. Weiland reveals the hidden blueprint that turns flat scenes into unforgettable human transformation.",
+      "coreThesis": "Plot and character arc are two sides of the same single engine. Every major event in a story works best when it directly tests the false belief driving the protagonist's choices.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Creating Character Arcs: The Masterful Author's Guide to Uniting Story Structure, Plot, and Character Development"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "creating-true-peace-ending-violence-in-yourself-and-the-world",
     "title": "Creating True Peace: Ending Violence in Yourself and the World",
     "author": "Thich Nhat Hanh",
@@ -11784,6 +11832,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Money & Investing",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "effective-data-storytelling-how-to-drive-change-with-data-narrative-and-visuals",
+    "title": "Effective Data Storytelling: How to Drive Change with Data, Narrative and Visuals",
+    "author": "Brent Dykes",
+    "category": "Sales & Persuasion",
+    "subcategory": "Storytelling in Sales",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2019,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "1e4a5aa6",
+    "onePageSummary": {
+      "elevatorPitch": "Data tells you what happened, visuals show you where to look, and stories make you care enough to act. Brent Dykes reveals the hidden psychology that turns forgotten spreadsheets into decisions that actually stick.",
+      "coreThesis": "Data alone informs, but data woven with narrative and purposeful visuals transforms understanding into decisive action.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Effective Data Storytelling: How to Drive Change with Data, Narrative and Visuals"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Sales & Persuasion",
       "Strategy",
       "Mental Models"
     ]
@@ -17902,6 +17988,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "into-the-woods-a-five-act-journey-into-story",
+    "title": "Into the Woods: A Five-Act Journey Into Story",
+    "author": "John Yorke",
+    "category": "Creativity & Expression",
+    "subcategory": "Writing & Storytelling",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 90,
+    "publishedYear": 2013,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "37e7ec46",
+    "onePageSummary": {
+      "elevatorPitch": "Every unforgettable story\\u2014from ancient myths to hit TV dramas\\u2014runs on one hidden, fractal blueprint. John Yorke peels back the curtain to reveal the five-act feedback loop hardwired into how human minds make sense of change.",
+      "coreThesis": "Stories are not arbitrary inventions; they are fractal, five-act simulations of how human beings confront change and turn chaos into meaning. When a narrative matches this natural rhythm of order, disruption, insight, crisis, and renewal, it clicks effortlessly with the human mind.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Into the Woods: A Five-Act Journey Into Story"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "introduction-to-logic",
     "title": "Introduction to Logic",
     "author": "Irving M. Copi, Carl Cohen, Victor Rodych",
@@ -20556,6 +20680,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "made-to-stick-why-some-ideas-survive-and-others-die",
+    "title": "Made to Stick: Why Some Ideas Survive and Others Die",
+    "author": "Chip Heath & Dan Heath",
+    "category": "Sales & Persuasion",
+    "subcategory": "Storytelling in Sales",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2007,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "f15097e9",
+    "onePageSummary": {
+      "elevatorPitch": "Why does an urban legend travel around the world in a day while a vital business strategy dies in a conference room? Made to Stick uncovers the hidden psychological mechanics that make certain ideas grab the human brain and refuse to let go.",
+      "coreThesis": "Ideas survive not because they are the smartest or the loudest, but because they align with how human brains naturally pay attention, store memory, and feel compelled to act. Sticky communication is a learnable craft built on six repeatable principles.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Made to Stick: Why Some Ideas Survive and Others Die"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Sales & Persuasion",
       "Strategy",
       "Mental Models"
     ]
@@ -32974,6 +33136,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "story-genius-how-to-use-brain-science-to-go-beyond-outlining-and-write-a-riveting-novel",
+    "title": "Story Genius: How to Use Brain Science to Go Beyond Outlining and Write a Riveting Novel",
+    "author": "Lisa Cron",
+    "category": "Creativity & Expression",
+    "subcategory": "Writing & Storytelling",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 75,
+    "publishedYear": 2016,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "23ab5535",
+    "onePageSummary": {
+      "elevatorPitch": "Plot does not move the human heart\\u2014inner change does. Story Genius reveals how to build a novel from the inside out so readers feel every heartbeat, wound, and hard-won awakening as if it were their own.",
+      "coreThesis": "A story is never about what happens; it is about how what happens changes the person inside it. When every outer event presses directly against a character\\u2019s deepest misbelief, readers cannot look away.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Story Genius: How to Use Brain Science to Go Beyond Outlining and Write a Riveting Novel"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "story-style-structure-substance-and-the-principles-of-screen",
     "title": "Story: Style, Structure, Substance, and the Principles of Screenwriting",
     "author": "Robert McKee",
@@ -33007,6 +33207,82 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "storynomics-story-driven-marketing-in-the-post-advertising-world",
+    "title": "Storynomics: Story-Driven Marketing in the Post-Advertising World",
+    "author": "Robert McKee & Thomas Gerace",
+    "category": "Sales & Persuasion",
+    "subcategory": "Storytelling in Sales",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2018,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "54cd3767",
+    "onePageSummary": {
+      "elevatorPitch": "Traditional advertising works like a stranger shouting through a megaphone while everyone puts on noise-canceling headphones. Storynomics reveals the hidden psychological wiring that makes people lean in, trust a brand, and actually choose to buy\\u2014by turning marketing into a story worth hearing.",
+      "coreThesis": "Because modern buyers instinctively block hype and interruption, brands win attention and revenue only by putting the customer at the center of a true, tension-filled story where value visibly shifts.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Storynomics: Story-Driven Marketing in the Post-Advertising World"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "storytelling-with-data-a-data-visualization-guide-for-business-professionals",
+    "title": "Storytelling with Data: A Data Visualization Guide for Business Professionals",
+    "author": "Cole Nussbaumer Knaflic",
+    "category": "Sales & Persuasion",
+    "subcategory": "Storytelling in Sales",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "2c4d8840",
+    "onePageSummary": {
+      "elevatorPitch": "Most charts fail not because the numbers are wrong, but because they force busy human brains to solve a visual puzzle. This book reveals the hidden mechanics of how our eyes and minds process patterns\\u2014so you can turn cluttered spreadsheets into unmistakable stories that spark action.",
+      "coreThesis": "Data never speaks for itself; it needs a thoughtful guide who strips away visual noise, respects how the human brain pays attention, and frames the numbers as a clear story leading to action.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Storytelling with Data: A Data Visualization Guide for Business Professionals"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Sales & Persuasion",
       "Strategy",
       "Mental Models"
     ]
@@ -35361,6 +35637,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-art-of-dramatic-writing",
+    "title": "The Art of Dramatic Writing",
+    "author": "Lajos Egri",
+    "category": "Creativity & Expression",
+    "subcategory": "Writing & Storytelling",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 185,
+    "publishedYear": 1946,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "6588078d",
+    "onePageSummary": {
+      "elevatorPitch": "Most writers build stories backwards by gluing flashy twists onto empty cardboard people. Lajos Egri flips the microscope around, revealing the hidden physics that make a story come alive: one clear belief, three-dimensional people, and locked-in conflict.",
+      "coreThesis": "A compelling story is a living cause-and-effect system where a clear central belief drives complex characters into inescapable conflict. When you build the people right, the plot builds itself.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Art of Dramatic Writing"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
       "Strategy",
       "Mental Models"
     ]
@@ -39956,6 +40270,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-emotional-craft-of-fiction-how-to-write-the-story-beneath-the-surface",
+    "title": "The Emotional Craft of Fiction: How to Write the Story Beneath the Surface",
+    "author": "Donald Maass",
+    "category": "Creativity & Expression",
+    "subcategory": "Writing & Storytelling",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2016,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "2dddf6b4",
+    "onePageSummary": {
+      "elevatorPitch": "Plot may keep the pages turning, but emotion is the reason we remember a book years later. This book shows how to stop decorating scenes with feelings and start building a story that quietly moves the human heart.",
+      "coreThesis": "The strongest emotions in fiction are rarely announced aloud; they are sparked in the reader through contrast, restraint, and honest human contradiction.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Emotional Craft of Fiction: How to Write the Story Beneath the Surface"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
       "Strategy",
       "Mental Models"
     ]
@@ -48148,6 +48500,44 @@ export const BOOK_CATALOG: Book[] = [
     "mindMap": {
       "id": "root",
       "label": "The Storyteller's Secret"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-storytelling-animal-how-stories-make-us-human",
+    "title": "The Storytelling Animal: How Stories Make Us Human",
+    "author": "Jonathan Gottschall",
+    "category": "Creativity & Expression",
+    "subcategory": "Writing & Storytelling",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2012,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "f890ee31",
+    "onePageSummary": {
+      "elevatorPitch": "Humans do not just enjoy stories\\u2014we live inside them like fish live in water. This book cracks open the hidden wiring that makes narrative our species' ultimate survival tool, social glue, and reality-shaping engine.",
+      "coreThesis": "Storytelling is not a decorative luxury of human culture; it is an evolved biological system that helps us simulate social danger, make sense of chaos, and hold communities together.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Storytelling Animal: How Stories Make Us Human"
     },
     "reflectionExercises": [],
     "actionItems": [],
