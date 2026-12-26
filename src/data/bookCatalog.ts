@@ -82,6 +82,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "ashtavakra-gita": "./books/ashtavakraGitaExpanded.ts",
   "asset-allocation-balancing-financial-risk": "./books/assetAllocationBalancingFinancialRiskExpanded.ts",
   "at-the-existentialist-caf-freedom-being-and-apricot-cocktail": "./books/atTheExistentialistCafFreedomBeingAndApricotCocktailExpanded.ts",
+  "atomic-attraction-the-psychology-of-attraction": "./books/atomicAttractionThePsychologyOfAttractionExpanded.ts",
   "atomic-habits": "./books/atomicHabitsExpanded.ts",
   "attached-the-new-science-of-adult-attachment-and-how-it-can-": "./books/attachedTheNewScienceOfAdultAttachmentAndHowItCanExpanded.ts",
   "attacking-faulty-reasoning": "./books/attackingFaultyReasoningExpanded.ts",
@@ -265,6 +266,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "don-t-take-your-life-personally": "./books/donTTakeYourLifePersonallyExpanded.ts",
   "dopamine-nation-finding-balance-in-the-age-of-indulgence": "./books/dopamineNationFindingBalanceInTheAgeOfIndulgenceExpanded.ts",
   "dorie-clark-stand-out-how-to-find-your-breakthrough-idea-and": "./books/dorieClarkStandOutHowToFindYourBreakthroughIdeaAndExpanded.ts",
+  "double-your-dating-what-every-man-should-know-about-how-to-be-successful-with-women": "./books/doubleYourDatingWhatEveryManShouldKnowAboutHowToBeSuccessfulWithWomenExpanded.ts",
   "doubt-is-their-product": "./books/doubtIsTheirProductExpanded.ts",
   "dying-for-a-paycheck": "./books/dyingForAPaycheckExpanded.ts",
   "dynamic-reteaming-the-art-and-wisdom-of-changing-teams": "./books/dynamicReteamingTheArtAndWisdomOfChangingTeamsExpanded.ts",
@@ -397,17 +399,21 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "how-to-decide": "./books/howToDecideExpanded.ts",
   "how-to-have-impossible-conversations": "./books/howToHaveImpossibleConversationsExpanded.ts",
   "how-to-live-without-fear-and-worry": "./books/howToLiveWithoutFearAndWorryExpanded.ts",
+  "how-to-make-people-like-you-in-90-seconds-or-less": "./books/howToMakePeopleLikeYouIn90SecondsOrLessExpanded.ts",
   "how-to-manage-your-home-without-losing-your-mind": "./books/howToManageYourHomeWithoutLosingYourMindExpanded.ts",
   "how-to-practice-the-way-to-a-meaningful-life": "./books/howToPracticeTheWayToAMeaningfulLifeExpanded.ts",
   "how-to-read-a-book": "./books/howToReadABookExpanded.ts",
   "how-to-see-yourself-as-you-really-are": "./books/howToSeeYourselfAsYouReallyAreExpanded.ts",
   "how-to-spot-a-liar": "./books/howToSpotALiarExpanded.ts",
   "how-to-start-a-business-analyst-career": "./books/howToStartABusinessAnalystCareerExpanded.ts",
+  "how-to-start-a-conversation-and-make-friends": "./books/howToStartAConversationAndMakeFriendsExpanded.ts",
   "how-to-take-smart-notes": "./books/howToTakeSmartNotesExpanded.ts",
   "how-to-talk-so-kids-will-listen-listen-so-kids-will-talk": "./books/howToTalkSoKidsWillListenListenSoKidsWillTalkExpanded.ts",
+  "how-to-talk-to-anyone-92-little-tricks-for-big-success-in-relationships": "./books/howToTalkToAnyone92LittleTricksForBigSuccessInRelationshipsExpanded.ts",
   "how-to-tell-a-story-the-essential-guide-to-memorable-storytelling-from-the-moth": "./books/howToTellAStoryTheEssentialGuideToMemorableStorytellingFromTheMothExpanded.ts",
   "how-to-think-like-a-roman-emperor-the-stoic-philosophy-of-ma": "./books/howToThinkLikeARomanEmperorTheStoicPhilosophyOfMaExpanded.ts",
   "how-to-win-any-argument": "./books/howToWinAnyArgumentExpanded.ts",
+  "how-to-win-friends-and-influence-people": "./books/howToWinFriendsAndInfluencePeopleExpanded.ts",
   "humble-inquiry-the-gentle-art-of-asking-instead-of-telling": "./books/humbleInquiryTheGentleArtOfAskingInsteadOfTellingExpanded.ts",
   "humor-seriously-why-humor-is-a-secret-weapon-in-business-and": "./books/humorSeriouslyWhyHumorIsASecretWeaponInBusinessAndExpanded.ts",
   "hyperfocus-how-to-be-more-productive-in-a-world-of-distracti": "./books/hyperfocusHowToBeMoreProductiveInAWorldOfDistractiExpanded.ts",
@@ -586,6 +592,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "mini-habits": "./books/miniHabitsExpanded.ts",
   "misbehaving-the-making-of-behavioral-economics": "./books/misbehavingTheMakingOfBehavioralEconomicsExpanded.ts",
   "mistakes-were-made-but-not-by-me": "./books/mistakesWereMadeButNotByMeExpanded.ts",
+  "models-attract-women-through-honesty": "./books/modelsAttractWomenThroughHonestyExpanded.ts",
   "mom-s-house-dad-s-house-a-complete-guide-for-parents-who-are": "./books/momSHouseDadSHouseACompleteGuideForParentsWhoAreExpanded.ts",
   "monetizing-innovation": "./books/monetizingInnovationExpanded.ts",
   "moonwalking-with-einstein": "./books/moonwalkingWithEinsteinExpanded.ts",
@@ -923,6 +930,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-art-of-thinking-clearly": "./books/theArtOfThinkingClearlyExpanded.ts",
   "the-art-of-war": "./books/theArtOfWarExpanded.ts",
   "the-art-of-war-for-project-managers": "./books/theArtOfWarForProjectManagersExpanded.ts",
+  "the-art-of-witty-banter-be-clever-quick-magnetic": "./books/theArtOfWittyBanterBeCleverQuickMagneticExpanded.ts",
   "the-art-of-work": "./books/theArtOfWorkExpanded.ts",
   "the-artist-s-journey": "./books/theArtistSJourneyExpanded.ts",
   "the-artist-s-way-a-spiritual-path-to-higher-creativity": "./books/theArtistSWayASpiritualPathToHigherCreativityExpanded.ts",
@@ -1058,6 +1066,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-four-nutriments-of-life": "./books/theFourNutrimentsOfLifeExpanded.ts",
   "the-four-pillars-of-investing": "./books/theFourPillarsOfInvestingExpanded.ts",
   "the-four-sublime-states-brahma-vihara": "./books/theFourSublimeStatesBrahmaViharaExpanded.ts",
+  "the-game-penetrating-the-secret-society-of-pickup-artists": "./books/theGamePenetratingTheSecretSocietyOfPickupArtistsExpanded.ts",
   "the-gardener-and-the-carpenter-what-the-new-science-of-child": "./books/theGardenerAndTheCarpenterWhatTheNewScienceOfChildExpanded.ts",
   "the-gelug-kagyu-tradition-of-mahamudra": "./books/theGelugKagyuTraditionOfMahamudraExpanded.ts",
   "the-genesis-of-the-bodhisattva-ideal": "./books/theGenesisOfTheBodhisattvaIdealExpanded.ts",
@@ -1286,6 +1295,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-war-of-art-break-through-the-blocks-and-win-your-inner-c": "./books/theWarOfArtBreakThroughTheBlocksAndWinYourInnerCExpanded.ts",
   "the-war-of-art": "./books/theWarOfArtExpanded.ts",
   "the-way-of-mindfulness-satipatthana-sutta-commentary": "./books/theWayOfMindfulnessSatipatthanaSuttaCommentaryExpanded.ts",
+  "the-way-of-the-superior-man": "./books/theWayOfTheSuperiorManExpanded.ts",
   "the-way-of-zen": "./books/theWayOfZenExpanded.ts",
   "the-way-out-a-mindbody-approach-to-healing-chronic-pain": "./books/theWayOutAMindbodyApproachToHealingChronicPainExpanded.ts",
   "the-way-to-nibbana": "./books/theWayToNibbanaExpanded.ts",
@@ -4552,6 +4562,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Philosophy",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "atomic-attraction-the-psychology-of-attraction",
+    "title": "Atomic Attraction: The Psychology of Attraction",
+    "author": "Christopher Canwell",
+    "category": "Dating",
+    "subcategory": "Attraction & Confidence",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 130,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "de6587ef",
+    "onePageSummary": {
+      "elevatorPitch": "Romantic attraction is not random magic\\u2014it is a predictable feedback loop driven by human psychology, subtle biology, and behavioral restraint. Atomic Attraction pulls back the curtain on the invisible signals that spark desire and shows why doing less, with more self-respect, often achieves far more.",
+      "coreThesis": "Attraction operates like a sensitive biological and psychological system governed by self-respect, pacing, and visible competence. You cannot negotiate genuine desire into existence\\u2014you cultivate it by building real value and refusing to over-invest before interest is mutual.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Atomic Attraction: The Psychology of Attraction"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -11505,6 +11553,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "double-your-dating-what-every-man-should-know-about-how-to-be-successful-with-women",
+    "title": "Double Your Dating: What Every Man Should Know About How to Be Successful with Women",
+    "author": "David DeAngelo",
+    "category": "Dating",
+    "subcategory": "Attraction & Confidence",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2001,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "0b6f8422",
+    "onePageSummary": {
+      "elevatorPitch": "Attraction works less like a job interview and more like a thermostat\\u2014you can't argue someone into feeling warm toward you, you have to change the temperature in the room. Double Your Dating decodes the hidden feedback loops behind chemistry, confidence, and playful tension.",
+      "coreThesis": "Attraction is a subconscious emotional response triggered by confidence, emotional independence, and playful tension\\u2014never by logical persuasion or people-pleasing.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Double Your Dating: What Every Man Should Know About How to Be Successful with Women"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "doubt-is-their-product",
     "title": "Doubt Is Their Product",
     "author": "David Michaels",
@@ -16516,6 +16602,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "how-to-make-people-like-you-in-90-seconds-or-less",
+    "title": "How to Make People Like You in 90 Seconds or Less",
+    "author": "Nicholas Boothman",
+    "category": "Dating",
+    "subcategory": "Approaching & First Impressions",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2000,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "a72c429c",
+    "onePageSummary": {
+      "elevatorPitch": "First impressions are not magic; they are a split-second biological feedback loop you can understand and steer. Within ninety seconds, your attitude, body language, voice, and questions tell another person's brain whether to lean in or lock the door.",
+      "coreThesis": "People decide whether they like and trust you in roughly ninety seconds by reading subconscious signals of attitude, alignment, and safety. When you align your body, voice, and curiosity with another person's natural rhythm, connection becomes a predictable outcome rather than luck.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "How to Make People Like You in 90 Seconds or Less"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "how-to-manage-your-home-without-losing-your-mind",
     "title": "How to Manage Your Home Without Losing Your Mind",
     "author": "Dana K. White",
@@ -16744,6 +16868,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "how-to-start-a-conversation-and-make-friends",
+    "title": "How to Start a Conversation and Make Friends",
+    "author": "Don Gabor",
+    "category": "Dating",
+    "subcategory": "Approaching & First Impressions",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 1983,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "1cd1fb7f",
+    "onePageSummary": {
+      "elevatorPitch": "Most people treat charisma like a rare genetic gift, when it is actually a predictable system of small signals, timing, and feedback loops. Don Gabor pulls back the curtain on how strangers instantly decide you are safe to talk to\\u2014and how to turn fleeting small talk into lasting human connection.",
+      "coreThesis": "Likability is not a fixed personality trait; it is a learnable feedback loop powered by open body language, genuine curiosity, and active listening.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "How to Start a Conversation and Make Friends"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "how-to-take-smart-notes",
     "title": "How to Take Smart Notes",
     "author": "S\\u00f6nke Ahrens",
@@ -16815,6 +16977,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Communication",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "how-to-talk-to-anyone-92-little-tricks-for-big-success-in-relationships",
+    "title": "How to Talk to Anyone: 92 Little Tricks for Big Success in Relationships",
+    "author": "Leil Lowndes",
+    "category": "Dating",
+    "subcategory": "Approaching & First Impressions",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2003,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "211c7366",
+    "onePageSummary": {
+      "elevatorPitch": "Every human interaction runs on invisible feedback loops. This book unpacks 92 tiny, testable behavioral tweaks that quietly flip those loops in your favor\\u2014turning awkward small talk into effortless chemistry.",
+      "coreThesis": "Social ease is not an innate personality trait; it is the compound result of small, learnable micro-behaviors that lower friction and make other people feel genuinely valued. When you adjust the tiny signals you send, you reshape the entire emotional feedback loop of an interaction.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "How to Talk to Anyone: 92 Little Tricks for Big Success in Relationships"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -16929,6 +17129,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "how-to-win-friends-and-influence-people",
+    "title": "How to Win Friends and Influence People",
+    "author": "Dale Carnegie",
+    "category": "Dating",
+    "subcategory": "Approaching & First Impressions",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 150,
+    "publishedYear": 1936,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "d34eb6bf",
+    "onePageSummary": {
+      "elevatorPitch": "Human behavior runs on predictable emotional physics, not raw logic. This timeless field guide reveals the hidden levers of warmth, curiosity, and dignity that turn awkward first impressions into effortless trust and magnetic connection.",
+      "coreThesis": "People rarely change their minds or open up through pressure or clever arguments. They respond to feeling genuinely seen, appreciated, and aligned with their own desires.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "How to Win Friends and Influence People"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -23690,6 +23928,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "models-attract-women-through-honesty",
+    "title": "Models: Attract Women Through Honesty",
+    "author": "Mark Manson",
+    "category": "Dating",
+    "subcategory": "Attraction & Confidence",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 75,
+    "publishedYear": 2011,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "9494fff4",
+    "onePageSummary": {
+      "elevatorPitch": "What if every clever dating trick actually broadcasts insecurity? Models pulls back the curtain on human attraction and reveals a counterintuitive truth: raw honesty and zero neediness are the strongest social magnets on Earth.",
+      "coreThesis": "True attraction is not created by disguising yourself to please everyone, but by removing neediness and expressing your honest self clearly. When you accept vulnerability and let rejection filter out mismatches, compatibility happens naturally.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Models: Attract Women Through Honesty"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -36488,6 +36764,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-art-of-witty-banter-be-clever-quick-magnetic",
+    "title": "The Art of Witty Banter: Be Clever, Quick, & Magnetic",
+    "author": "Patrick King",
+    "category": "Dating",
+    "subcategory": "Approaching & First Impressions",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2018,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "d233a6df",
+    "onePageSummary": {
+      "elevatorPitch": "Charm is not a genetic superpower reserved for natural comedians; it is a hidden conversational physics system anyone can learn. This book breaks down the exact feedback loops, pattern breaks, and playful mechanics that turn stiff small talk into magnetic banter.",
+      "coreThesis": "Witty banter is not about being the funniest person in the room; it is a trainable system of listening for hooks, breaking predictable patterns, and keeping playful momentum alive. When you shift from performing lines to responding with curiosity and light tension, connection happens naturally.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Art of Witty Banter: Be Clever, Quick, & Magnetic"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-art-of-work",
     "title": "The Art of Work",
     "author": "Jeff Goins",
@@ -41608,6 +41922,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-game-penetrating-the-secret-society-of-pickup-artists",
+    "title": "The Game: Penetrating the Secret Society of Pickup Artists",
+    "author": "Neil Strauss",
+    "category": "Dating",
+    "subcategory": "Attraction & Confidence",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2005,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "b50ca9e1",
+    "onePageSummary": {
+      "elevatorPitch": "An investigative journalist steps into an underground lab where shy men reverse-engineer human attraction like a field science\\u2014only to discover that memorizing the mechanics can make you a stranger to yourself.",
+      "coreThesis": "Social confidence and attraction follow observable human patterns that anyone can practice like a skill\\u2014but scripts are only training wheels, not a substitute for genuine connection.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Game: Penetrating the Secret Society of Pickup Artists"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -50265,6 +50617,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-way-of-the-superior-man",
+    "title": "The Way of the Superior Man",
+    "author": "David Deida",
+    "category": "Dating",
+    "subcategory": "Attraction & Confidence",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 255,
+    "publishedYear": 1997,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "b513d5ad",
+    "onePageSummary": {
+      "elevatorPitch": "Ever wondered why two smart, caring people can suddenly talk past each other like mismatched radios? David Deida maps the hidden feedback loops of attraction, emotional polarity, and personal purpose\\u2014revealing why steady direction and open presence spark more trust than trying to please everyone.",
+      "coreThesis": "Lasting attraction and inner peace grow when you stop waiting for life to settle down, anchor yourself in honest purpose, and meet emotional intensity with calm, open presence.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Way of the Superior Man"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
