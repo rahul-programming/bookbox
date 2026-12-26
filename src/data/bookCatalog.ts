@@ -333,6 +333,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "for-the-benefit-of-many": "./books/forTheBenefitOfManyExpanded.ts",
   "forgive-for-good": "./books/forgiveForGoodExpanded.ts",
   "four-thousand-weeks-time-management-for-mortals": "./books/fourThousandWeeksTimeManagementForMortalsExpanded.ts",
+  "four-words-that-will-change-your-life-a-storyteller-s-secret-to-captivating-audiences": "./books/fourWordsThatWillChangeYourLifeAStorytellerSSecretToCaptivatingAudiencesExpanded.ts",
   "freedom-in-exile-the-autobiography-of-the-dalai-lama": "./books/freedomInExileTheAutobiographyOfTheDalaiLamaExpanded.ts",
   "freeing-the-natural-voice": "./books/freeingTheNaturalVoiceExpanded.ts",
   "friend-of-a-friend-understanding-the-hidden-networks-that-ca": "./books/friendOfAFriendUnderstandingTheHiddenNetworksThatCaExpanded.ts",
@@ -404,6 +405,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "how-to-start-a-business-analyst-career": "./books/howToStartABusinessAnalystCareerExpanded.ts",
   "how-to-take-smart-notes": "./books/howToTakeSmartNotesExpanded.ts",
   "how-to-talk-so-kids-will-listen-listen-so-kids-will-talk": "./books/howToTalkSoKidsWillListenListenSoKidsWillTalkExpanded.ts",
+  "how-to-tell-a-story-the-essential-guide-to-memorable-storytelling-from-the-moth": "./books/howToTellAStoryTheEssentialGuideToMemorableStorytellingFromTheMothExpanded.ts",
   "how-to-think-like-a-roman-emperor-the-stoic-philosophy-of-ma": "./books/howToThinkLikeARomanEmperorTheStoicPhilosophyOfMaExpanded.ts",
   "how-to-win-any-argument": "./books/howToWinAnyArgumentExpanded.ts",
   "humble-inquiry-the-gentle-art-of-asking-instead-of-telling": "./books/humbleInquiryTheGentleArtOfAskingInsteadOfTellingExpanded.ts",
@@ -624,6 +626,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "on-the-path-an-anthology-of-suttas-on-the-noble-eightfold-path": "./books/onThePathAnAnthologyOfSuttasOnTheNobleEightfoldPathExpanded.ts",
   "on-the-path-to-freedom": "./books/onThePathToFreedomExpanded.ts",
   "on-the-shortness-of-life": "./books/onTheShortnessOfLifeExpanded.ts",
+  "on-writing-a-memoir-of-the-craft": "./books/onWritingAMemoirOfTheCraftExpanded.ts",
   "on-writing-well-the-classic-guide-to-writing-nonfiction": "./books/onWritingWellTheClassicGuideToWritingNonfictionExpanded.ts",
   "one-dharma-the-emerging-western-buddhism": "./books/oneDharmaTheEmergingWesternBuddhismExpanded.ts",
   "one-small-step-can-change-your-life-the-kaizen-way": "./books/oneSmallStepCanChangeYourLifeTheKaizenWayExpanded.ts",
@@ -833,6 +836,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "stop-caretaking-the-borderline-or-narcissist": "./books/stopCaretakingTheBorderlineOrNarcissistExpanded.ts",
   "stop-reading-the-news-a-manifesto-for-a-happier-calmer-and-w": "./books/stopReadingTheNewsAManifestoForAHappierCalmerAndWExpanded.ts",
   "stop-walking-on-eggshells": "./books/stopWalkingOnEggshellsExpanded.ts",
+  "stories-for-work-the-essential-guide-to-business-storytelling": "./books/storiesForWorkTheEssentialGuideToBusinessStorytellingExpanded.ts",
   "stories-of-the-dhammapada": "./books/storiesOfTheDhammapadaExpanded.ts",
   "stories-that-stick": "./books/storiesThatStickExpanded.ts",
   "story-genius-how-to-use-brain-science-to-go-beyond-outlining-and-write-a-riveting-novel": "./books/storyGeniusHowToUseBrainScienceToGoBeyondOutliningAndWriteARivetingNovelExpanded.ts",
@@ -871,6 +875,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "team-topologies-organizing-business-and-technology-teams-for-fast-flow": "./books/teamTopologiesOrganizingBusinessAndTechnologyTeamsForFastFlowExpanded.ts",
   "tech-powered-sales-achieve-superhuman-sales-skills": "./books/techPoweredSalesAchieveSuperhumanSalesSkillsExpanded.ts",
   "ted-talks-the-official-ted-guide-to-public-speaking": "./books/tedTalksTheOfficialTedGuideToPublicSpeakingExpanded.ts",
+  "tell-to-win-connect-persuade-and-triumph-with-the-hidden-power-of-story": "./books/tellToWinConnectPersuadeAndTriumphWithTheHiddenPowerOfStoryExpanded.ts",
   "telling-lies-clues-to-deceit-in-the-marketplace-politics-and": "./books/tellingLiesCluesToDeceitInTheMarketplacePoliticsAndExpanded.ts",
   "ten-arguments-for-deleting-your-social-media-accounts-right-": "./books/tenArgumentsForDeletingYourSocialMediaAccountsRightExpanded.ts",
   "thank-you-for-arguing": "./books/thankYouForArguingExpanded.ts",
@@ -908,6 +913,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-art-of-happiness-at-work": "./books/theArtOfHappinessAtWorkExpanded.ts",
   "the-art-of-happiness-in-a-troubled-world": "./books/theArtOfHappinessInATroubledWorldExpanded.ts",
   "the-art-of-living-vipassana-meditation": "./books/theArtOfLivingVipassanaMeditationExpanded.ts",
+  "the-art-of-memoir": "./books/theArtOfMemoirExpanded.ts",
   "the-art-of-note-taking": "./books/theArtOfNoteTakingExpanded.ts",
   "the-art-of-persuasion": "./books/theArtOfPersuasionExpanded.ts",
   "the-art-of-quick-thinking": "./books/theArtOfQuickThinkingExpanded.ts",
@@ -1104,6 +1110,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-karma-of-questions-essays-on-the-buddhist-path": "./books/theKarmaOfQuestionsEssaysOnTheBuddhistPathExpanded.ts",
   "the-key-to-liberation": "./books/theKeyToLiberationExpanded.ts",
   "the-lazy-genius-way-embrace-what-matters-ditch-what-doesn-t-": "./books/theLazyGeniusWayEmbraceWhatMattersDitchWhatDoesnTExpanded.ts",
+  "the-leader-s-guide-to-storytelling-mastering-the-art-and-discipline-of-business-narrative": "./books/theLeaderSGuideToStorytellingMasteringTheArtAndDisciplineOfBusinessNarrativeExpanded.ts",
   "the-lean-product-playbook-how-to-innovate-with-minimum-viabl": "./books/theLeanProductPlaybookHowToInnovateWithMinimumViablExpanded.ts",
   "the-lean-startup-how-today-s-entrepreneurs-use-continuous-in": "./books/theLeanStartupHowTodaySEntrepreneursUseContinuousInExpanded.ts",
   "the-life-changing-magic-of-tidying-up-the-japanese-art-of-de": "./books/theLifeChangingMagicOfTidyingUpTheJapaneseArtOfDeExpanded.ts",
@@ -1135,6 +1142,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-model-thinker": "./books/theModelThinkerExpanded.ts",
   "the-moral-animal": "./books/theMoralAnimalExpanded.ts",
   "the-more-of-less-finding-the-life-you-want-under-everything-": "./books/theMoreOfLessFindingTheLifeYouWantUnderEverythingExpanded.ts",
+  "the-moth-presents-all-these-wonders": "./books/theMothPresentsAllTheseWondersExpanded.ts",
   "the-myth-of-sisyphus": "./books/theMythOfSisyphusExpanded.ts",
   "the-mythical-man-month-essays-on-software-engineering": "./books/theMythicalManMonthEssaysOnSoftwareEngineeringExpanded.ts",
   "the-narcissist-you-know": "./books/theNarcissistYouKnowExpanded.ts",
@@ -1239,6 +1247,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-state-of-affairs-rethinking-infidelity": "./books/theStateOfAffairsRethinkingInfidelityExpanded.ts",
   "the-state-of-mind-called-beautiful": "./books/theStateOfMindCalledBeautifulExpanded.ts",
   "the-status-game-on-social-position-and-how-we-use-it": "./books/theStatusGameOnSocialPositionAndHowWeUseItExpanded.ts",
+  "the-story-factor-inspiration-influence-and-persuasion-through-the-art-of-storytelling": "./books/theStoryFactorInspirationInfluenceAndPersuasionThroughTheArtOfStorytellingExpanded.ts",
   "the-storyteller-s-secret": "./books/theStorytellerSSecretExpanded.ts",
   "the-storytelling-animal-how-stories-make-us-human": "./books/theStorytellingAnimalHowStoriesMakeUsHumanExpanded.ts",
   "the-stranger": "./books/theStrangerExpanded.ts",
@@ -1382,6 +1391,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "who-is-my-self-a-guide-to-buddhist-meditation": "./books/whoIsMySelfAGuideToBuddhistMeditationExpanded.ts",
   "who-moved-my-cheese": "./books/whoMovedMyCheeseExpanded.ts",
   "who-s-pulling-your-strings": "./books/whoSPullingYourStringsExpanded.ts",
+  "whoever-tells-the-best-story-wins-how-to-use-your-own-stories-to-communicate-with-power-and-impact": "./books/whoeverTellsTheBestStoryWinsHowToUseYourOwnStoriesToCommunicateWithPowerAndImpactExpanded.ts",
   "why-we-get-sick": "./books/whyWeGetSickExpanded.ts",
   "why-we-sleep-unlocking-the-power-of-sleep-and-dreams": "./books/whyWeSleepUnlockingThePowerOfSleepAndDreamsExpanded.ts",
   "will-i-ever-be-good-enough-healing-the-daughters-of-narcissi": "./books/willIEverBeGoodEnoughHealingTheDaughtersOfNarcissiExpanded.ts",
@@ -14076,6 +14086,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "four-words-that-will-change-your-life-a-storyteller-s-secret-to-captivating-audiences",
+    "title": "Four Words That Will Change Your Life: A Storyteller's Secret to Captivating Audiences",
+    "author": "Michael Hauge",
+    "category": "Creativity & Expression",
+    "subcategory": "Public Speaking & Keynotes",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "1ec5770a",
+    "onePageSummary": {
+      "elevatorPitch": "Human brains are not wired to memorize bullet points; they are wired to track change, tension, and transformation. This book reveals the hidden psychological switches behind unforgettable storytelling so any speaker can hold a room effortlessly.",
+      "coreThesis": "People do not act on information alone; they act when a story makes them feel an unresolved tension and see a believable path to change.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Four Words That Will Change Your Life: A Storyteller's Secret to Captivating Audiences"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "freedom-in-exile-the-autobiography-of-the-dalai-lama",
     "title": "Freedom in Exile: The Autobiography of the Dalai Lama",
     "author": "Dalai Lama",
@@ -16767,6 +16815,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Communication",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "how-to-tell-a-story-the-essential-guide-to-memorable-storytelling-from-the-moth",
+    "title": "How to Tell a Story: The Essential Guide to Memorable Storytelling from The Moth",
+    "author": "Meg Bowles et al.",
+    "category": "Creativity & Expression",
+    "subcategory": "Public Speaking & Keynotes",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2022,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "cafc3880",
+    "onePageSummary": {
+      "elevatorPitch": "Great storytelling is not magic reserved for born performers\\u2014it is an observable human system with clear moving parts. This guide from The Moth pulls back the curtain on how true stories hijack attention, trigger empathy, and turn ordinary moments into unforgettable experiences.",
+      "coreThesis": "A memorable story is simply a true moment where something changes inside you, shaped with clear stakes and told honestly enough for listeners to feel it in their own bones.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "How to Tell a Story: The Essential Guide to Memorable Storytelling from The Moth"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
       "Strategy",
       "Mental Models"
     ]
@@ -25127,6 +25213,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "on-writing-a-memoir-of-the-craft",
+    "title": "On Writing: A Memoir of the Craft",
+    "author": "Stephen King",
+    "category": "Creativity & Expression",
+    "subcategory": "Writing & Storytelling",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2000,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "015966c4",
+    "onePageSummary": {
+      "elevatorPitch": "Writing isn't mystical magic\\u2014it is a form of real-world telepathy powered by simple tools, daily habits, and ruthless subtraction. Stephen King pulls back the curtain on his own messy life and desk routine to show how any curious adult can turn raw thoughts into living, breathing stories.",
+      "coreThesis": "Good writing is disciplined telepathy: if you read widely, write daily, keep your tools simple, and cut every unnecessary word, your exact thoughts will land vividly inside another person's mind.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "On Writing: A Memoir of the Craft"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "on-writing-well-the-classic-guide-to-writing-nonfiction",
     "title": "On Writing Well: The Classic Guide to Writing Nonfiction",
     "author": "William Zinsser",
@@ -33060,6 +33184,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "stories-for-work-the-essential-guide-to-business-storytelling",
+    "title": "Stories for Work: The Essential Guide to Business Storytelling",
+    "author": "Gabrielle Dolan",
+    "category": "Sales & Persuasion",
+    "subcategory": "Storytelling in Sales",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 75,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "9046ddd0",
+    "onePageSummary": {
+      "elevatorPitch": "Data tells people what to think, while stories quietly flip the switches in their brain that make them actually care and act. Gabrielle Dolan shows you the hidden wiring behind persuasive business stories\\u2014and hands you a simple toolkit to turn everyday moments into your sharpest communication edge.",
+      "coreThesis": "People make decisions with emotion first and justify them with logic second, so facts alone rarely move anyone to act. Pairing your message with a short, true, well-structured story activates the brain's natural meaning-making system and turns information into lasting influence.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Stories for Work: The Essential Guide to Business Storytelling"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "stories-of-the-dhammapada",
     "title": "Stories of the Dhammapada",
     "author": "K. Sri Dhammananda",
@@ -34502,6 +34664,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "tell-to-win-connect-persuade-and-triumph-with-the-hidden-power-of-story",
+    "title": "Tell to Win: Connect, Persuade, and Triumph with the Hidden Power of Story",
+    "author": "Peter Guber",
+    "category": "Sales & Persuasion",
+    "subcategory": "Storytelling in Sales",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2011,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "004e2e52",
+    "onePageSummary": {
+      "elevatorPitch": "Facts inform, spreadsheets defend, and bullet points put decision-makers to sleep. Peter Guber shows how a sharp, purposeful story moves wallets, votes, and skeptical rooms when logic alone hits a wall.",
+      "coreThesis": "In high-stakes environments, the leader who tells the most authentic, emotionally resonant, and action-aligned story wins the resources, loyalty, and trust. Persuasion is not about dumping more facts; it is about making the listener feel the stakes and see their own win inside your narrative.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Tell to Win: Connect, Persuade, and Triumph with the Hidden Power of Story"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "telling-lies-clues-to-deceit-in-the-marketplace-politics-and",
     "title": "Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage",
     "author": "Paul Ekman",
@@ -35903,6 +36103,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-art-of-memoir",
+    "title": "The Art of Memoir",
+    "author": "Mary Karr",
+    "category": "Creativity & Expression",
+    "subcategory": "Writing & Storytelling",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 120,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "d97d764c",
+    "onePageSummary": {
+      "elevatorPitch": "Memory is a notoriously unreliable narrator, yet somehow it powers our most gripping true stories. In The Art of Memoir, Mary Karr pops the hood on how personal storytelling actually works\\u2014revealing the hidden mechanics of voice, honesty, and sensory detail that turn messy lived experience into unforgettable prose.",
+      "coreThesis": "A memoir works only when the writer honors the truth contract with the reader, using an unmistakable voice and sharp sensory detail to expose their own inner conflict rather than polish their image.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Art of Memoir"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
       "Strategy",
       "Mental Models"
     ]
@@ -43350,6 +43588,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-leader-s-guide-to-storytelling-mastering-the-art-and-discipline-of-business-narrative",
+    "title": "The Leader's Guide to Storytelling: Mastering the Art and Discipline of Business Narrative",
+    "author": "Stephen Denning",
+    "category": "Sales & Persuasion",
+    "subcategory": "Storytelling in Sales",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2005,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "96352024",
+    "onePageSummary": {
+      "elevatorPitch": "Data tells people what happened, but it rarely moves them to act. Stephen Denning reveals the hidden narrative wiring behind human persuasion\\u2014showing how the right tiny story can bypass skepticism, ignite action, and align an entire room in under two minutes.",
+      "coreThesis": "Every leadership and sales challenge triggers a different psychological resistance, and solving it requires matching the exact narrative pattern to the exact job. When a story is crisp, true, and left just open enough for listeners to fill in their own context, it bypasses defensiveness and sparks self-generated action.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Leader's Guide to Storytelling: Mastering the Art and Discipline of Business Narrative"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-lean-product-playbook-how-to-innovate-with-minimum-viabl",
     "title": "The Lean Product Playbook: How to Innovate with Minimum Viable Products and Rapid Customer Feedback",
     "author": "Dan Olsen",
@@ -44521,6 +44797,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Productivity",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-moth-presents-all-these-wonders",
+    "title": "The Moth Presents: All These Wonders",
+    "author": "Catherine Burns (Ed.)",
+    "category": "Creativity & Expression",
+    "subcategory": "Public Speaking & Keynotes",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "8533a63a",
+    "onePageSummary": {
+      "elevatorPitch": "Forty-five true, unscripted stories reveal the hidden psychology of stepping into the unknown. It is a live-action field guide to how human brains actually handle fear, shock, awe, and connection when the script gets torn up.",
+      "coreThesis": "The moments that terrify or disorient us most are also the exact engines that unlock human wonder and connection. When we tell those stories honestly, without polishing away the mess, we turn private confusion into shared clarity.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Moth Presents: All These Wonders"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Creativity & Expression",
       "Strategy",
       "Mental Models"
     ]
@@ -48470,6 +48784,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Leadership & Career",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-story-factor-inspiration-influence-and-persuasion-through-the-art-of-storytelling",
+    "title": "The Story Factor: Inspiration, Influence, and Persuasion Through the Art of Storytelling",
+    "author": "Annette Simmons",
+    "category": "Sales & Persuasion",
+    "subcategory": "Storytelling in Sales",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2001,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "ba39bf8e",
+    "onePageSummary": {
+      "elevatorPitch": "Facts can win an argument, yet still leave people completely unmoved. Annette Simmons reveals the hidden psychology of why a well-told story slips past human defenses and turns skepticism into genuine commitment.",
+      "coreThesis": "People do not act on information alone; they act on meaning. A story gives facts a human pulse, allowing listeners to experience a truth firsthand rather than be talked into it.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Story Factor: Inspiration, Influence, and Persuasion Through the Art of Storytelling"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Sales & Persuasion",
       "Strategy",
       "Mental Models"
     ]
@@ -53891,6 +54243,44 @@ export const BOOK_CATALOG: Book[] = [
     "mindMap": {
       "id": "root",
       "label": "Who's Pulling Your Strings?"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "whoever-tells-the-best-story-wins-how-to-use-your-own-stories-to-communicate-with-power-and-impact",
+    "title": "Whoever Tells the Best Story Wins: How to Use Your Own Stories to Communicate with Power and Impact",
+    "author": "Annette Simmons",
+    "category": "Sales & Persuasion",
+    "subcategory": "Storytelling in Sales",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2007,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "bbefe091",
+    "onePageSummary": {
+      "elevatorPitch": "Facts inform, spreadsheets defend, and pitches trigger resistance\\u2014only a well-aimed story gets past a skeptical buyer's guard and changes how they decide. Annette Simmons maps the six exact stories that build trust, kill objections, and move people to act without pushing.",
+      "coreThesis": "In any high-stakes room, people rarely buy the best data; they buy the most believable meaning. Control the story frame with honesty and precision, and you control how people weigh risk, trust, and action.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Whoever Tells the Best Story Wins: How to Use Your Own Stories to Communicate with Power and Impact"
     },
     "reflectionExercises": [],
     "actionItems": [],
