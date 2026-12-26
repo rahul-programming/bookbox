@@ -4,6 +4,7 @@ export const CATEGORIES: Category[] = [
   'Productivity',
   'Psychology',
   'Communication',
+  'Dating',
   'Leadership & Career',
   'Business & Strategy',
   'Project Management & Agile',
@@ -53,6 +54,18 @@ export const CATEGORY_SUBCATEGORIES: Record<Category, string[]> = {
     'Conflict Resolution',
     'Remote & Digital Communication',
     'Social Skills & Charisma'
+  ],
+  'Dating': [
+    'Attraction & Confidence',
+    'Approaching & First Impressions',
+    'Jokes, Banter & Flirting',
+    'Stories & Conversation Starters',
+    'Date Games & Playful Activities',
+    'Texting & Online Dating',
+    'Body Language & Social Calibration',
+    'Dating Psychology & Mindset',
+    'Building Connection & Chemistry',
+    'Modern Dating & Relationships'
   ],
   'Leadership & Career': [
     'Team Leadership',

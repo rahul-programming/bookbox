@@ -19,6 +19,12 @@ VALID_TAXONOMY = {
         'Active Listening & Empathy', 'Boundaries & Assertiveness', 'Parenting & Family', 'Conflict Resolution',
         'Remote & Digital Communication', 'Social Skills & Charisma'
     ],
+    'Dating': [
+        'Attraction & Confidence', 'Approaching & First Impressions', 'Jokes, Banter & Flirting',
+        'Stories & Conversation Starters', 'Date Games & Playful Activities', 'Texting & Online Dating',
+        'Body Language & Social Calibration', 'Dating Psychology & Mindset', 'Building Connection & Chemistry',
+        'Modern Dating & Relationships'
+    ],
     'Leadership & Career': [
         'Team Leadership', 'Management & Operations', 'Company Culture', 'Career Growth & Promotion',
         'Executive Presence', 'Hiring & Talent Development', 'Workplace Politics', 'Personal Brand & Reputation',
@@ -408,6 +414,68 @@ def classify_book(book_meta):
             return ('Project Management & Agile', 'Governance, Quality & Value Delivery')
         else:
             return ('Project Management & Agile', 'Project Management & Delivery')
+
+    # Dim 25: Introversion, Quiet Strength & Social Energy Mastery
+    elif did == 25:
+        valid_psych_subs = VALID_TAXONOMY['Psychology']
+        valid_comm_subs = VALID_TAXONOMY['Communication']
+        valid_growth_subs = VALID_TAXONOMY['Personal Growth']
+        if clean_sub in valid_psych_subs:
+            return ('Psychology', clean_sub)
+        if clean_sub in valid_comm_subs:
+            return ('Communication', clean_sub)
+        if clean_sub in valid_growth_subs:
+            return ('Personal Growth', clean_sub)
+        if any(k in sub_l or k in title_l for k in ['network', 'talk', 'social', 'charisma', 'conversation', 'relationship']):
+            return ('Communication', 'Social Skills & Charisma')
+        elif any(k in sub_l or k in title_l for k in ['leader', 'work', 'career', 'edge']):
+            return ('Leadership & Career', 'Executive Presence')
+        elif any(k in sub_l or k in title_l for k in ['sensitive', 'anxiety', 'shy', 'social anxiety']):
+            return ('Psychology', 'Anxiety & Stress Relief')
+        elif any(k in sub_l or k in title_l for k in ['solitude', 'alone', 'silence', 'still']):
+            return ('Personal Growth', 'Authenticity & Self-Worth')
+        else:
+            return ('Psychology', 'Personality & Shadow Work')
+
+    # Dim 26: Storytelling, Narrative Craft & Persuasive Stories
+    elif did == 26:
+        valid_creativity_subs = VALID_TAXONOMY['Creativity & Expression']
+        if clean_sub in valid_creativity_subs:
+            return ('Creativity & Expression', clean_sub)
+        if any(k in sub_l or k in title_l for k in ['business', 'brand', 'sell', 'sales', 'data', 'pitch']):
+            return ('Sales & Persuasion', 'Storytelling in Sales')
+        elif any(k in sub_l or k in title_l for k in ['speak', 'ted', 'keynote', 'stage', 'present']):
+            return ('Creativity & Expression', 'Public Speaking & Keynotes')
+        else:
+            return ('Creativity & Expression', 'Writing & Storytelling')
+
+    # Dim 27: Dating, Attraction, Banter & Modern Romance
+    elif did == 27:
+        valid_dating_subs = VALID_TAXONOMY['Dating']
+        if clean_sub in valid_dating_subs:
+            return ('Dating', clean_sub)
+        if sub in valid_dating_subs:
+            return ('Dating', sub)
+        if any(k in sub_l or k in title_l for k in ['game', 'date idea', 'activity', 'play', 'question', 'truth', 'icebreaker']):
+            return ('Dating', 'Date Games & Playful Activities')
+        elif any(k in sub_l or k in title_l for k in ['joke', 'humor', 'wit', 'banter', 'flirt', 'funny', 'tease', 'comedy']):
+            return ('Dating', 'Jokes, Banter & Flirting')
+        elif any(k in sub_l or k in title_l for k in ['story', 'stories', 'conversation', 'talk', 'small talk', 'chat']):
+            return ('Dating', 'Stories & Conversation Starters')
+        elif any(k in sub_l or k in title_l for k in ['text', 'app', 'online', 'tinder', 'hinge', 'bumble', 'message', 'profile']):
+            return ('Dating', 'Texting & Online Dating')
+        elif any(k in sub_l or k in title_l for k in ['body language', 'non-verbal', 'nonverbal', 'cue', 'signal', 'eye contact']):
+            return ('Dating', 'Body Language & Social Calibration')
+        elif any(k in sub_l or k in title_l for k in ['approach', 'first impression', 'opener', 'cold approach', 'meet']):
+            return ('Dating', 'Approaching & First Impressions')
+        elif any(k in sub_l or k in title_l for k in ['psychology', 'evolution', 'mate', 'brain', 'attachment', 'mindset', 'science']):
+            return ('Dating', 'Dating Psychology & Mindset')
+        elif any(k in sub_l or k in title_l for k in ['chemistry', 'connection', 'intimacy', 'spark', 'emotional']):
+            return ('Dating', 'Building Connection & Chemistry')
+        elif any(k in sub_l or k in title_l for k in ['modern', 'relationship', 'love', 'partner', 'couple']):
+            return ('Dating', 'Modern Dating & Relationships')
+        else:
+            return ('Dating', 'Attraction & Confidence')
 
     return ('Personal Growth', 'Mindset & Growth')
 

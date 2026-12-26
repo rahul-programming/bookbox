@@ -2,6 +2,7 @@ export type Category =
   | 'Productivity'
   | 'Psychology'
   | 'Communication'
+  | 'Dating'
   | 'Leadership & Career'
   | 'Business & Strategy'
   | 'Project Management & Agile'
