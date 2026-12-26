@@ -387,6 +387,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "how-big-things-get-done": "./books/howBigThingsGetDoneExpanded.ts",
   "how-not-to-be-wrong-the-power-of-mathematical-thinking": "./books/howNotToBeWrongThePowerOfMathematicalThinkingExpanded.ts",
   "how-to-be-a-stoic": "./books/howToBeAStoicExpanded.ts",
+  "how-to-be-yourself-quiet-your-inner-critic-and-rise-above-social-anxiety": "./books/howToBeYourselfQuietYourInnerCriticAndRiseAboveSocialAnxietyExpanded.ts",
   "how-to-break-up-with-your-phone": "./books/howToBreakUpWithYourPhoneExpanded.ts",
   "how-to-change-your-mind-what-the-new-science-of-psychedelics": "./books/howToChangeYourMindWhatTheNewScienceOfPsychedelicsExpanded.ts",
   "how-to-decide": "./books/howToDecideExpanded.ts",
@@ -433,6 +434,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "interbeing-fourteen-precepts-of-engaged-buddhism": "./books/interbeingFourteenPreceptsOfEngagedBuddhismExpanded.ts",
   "into-the-stream-a-study-guide-on-the-first-stage-of-awakening": "./books/intoTheStreamAStudyGuideOnTheFirstStageOfAwakeningExpanded.ts",
   "introduction-to-logic": "./books/introductionToLogicExpanded.ts",
+  "introvert-power-why-your-inner-life-is-your-hidden-strength": "./books/introvertPowerWhyYourInnerLifeIsYourHiddenStrengthExpanded.ts",
   "intuitive-awareness-living-in-the-unconditioned": "./books/intuitiveAwarenessLivingInTheUnconditionedExpanded.ts",
   "investigating-the-dhamma-a-collection-of-essays": "./books/investigatingTheDhammaACollectionOfEssaysExpanded.ts",
   "invisible-influence-the-hidden-forces-that-shape-behavior": "./books/invisibleInfluenceTheHiddenForcesThatShapeBehaviorExpanded.ts",
@@ -629,6 +631,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "outlive-the-science-and-art-of-longevity": "./books/outliveTheScienceAndArtOfLongevityExpanded.ts",
   "overcoming-destructive-anger": "./books/overcomingDestructiveAngerExpanded.ts",
   "overcoming-gravity": "./books/overcomingGravityExpanded.ts",
+  "overcoming-social-anxiety-and-shyness": "./books/overcomingSocialAnxietyAndShynessExpanded.ts",
   "overwhelmed-work-love-and-play-when-no-one-has-the-time": "./books/overwhelmedWorkLoveAndPlayWhenNoOneHasTheTimeExpanded.ts",
   "owning-your-own-shadow": "./books/owningYourOwnShadowExpanded.ts",
   "pali-buddhist-review-anthologies": "./books/paliBuddhistReviewAnthologiesExpanded.ts",
@@ -751,6 +754,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "sell-with-a-story-how-to-capture-attention-build-trust-and-c": "./books/sellWithAStoryHowToCaptureAttentionBuildTrustAndCExpanded.ts",
   "selling-to-the-c-suite-what-every-executive-wants-you-to-kno": "./books/sellingToTheCSuiteWhatEveryExecutiveWantsYouToKnoExpanded.ts",
   "selves-and-not-self-buddhist-epistemology": "./books/selvesAndNotSelfBuddhistEpistemologyExpanded.ts",
+  "sensitive-the-hidden-power-of-the-highly-sensitive-person-in-a-loud-fast-too-much-world": "./books/sensitiveTheHiddenPowerOfTheHighlySensitivePersonInALoudFastTooMuchWorldExpanded.ts",
   "set-boundaries-find-peace-a-guide-to-reclaiming-yourself": "./books/setBoundariesFindPeaceAGuideToReclaimingYourselfExpanded.ts",
   "set-for-life-dominate-life-money-and-the-american-dream": "./books/setForLifeDominateLifeMoneyAndTheAmericanDreamExpanded.ts",
   "set-your-voice-free": "./books/setYourVoiceFreeExpanded.ts",
@@ -761,6 +765,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "shop-class-as-soulcraft-an-inquiry-into-the-value-of-work": "./books/shopClassAsSoulcraftAnInquiryIntoTheValueOfWorkExpanded.ts",
   "show-your-work-10-ways-to-share-your-creativity-and-get-disc": "./books/showYourWork10WaysToShareYourCreativityAndGetDiscExpanded.ts",
   "show-your-work": "./books/showYourWorkExpanded.ts",
+  "shyness-what-it-is-what-to-do-about-it": "./books/shynessWhatItIsWhatToDoAboutItExpanded.ts",
   "siblings-without-rivalry": "./books/siblingsWithoutRivalryExpanded.ts",
   "signals-how-everyday-signs-reveal-your-unspoken-thoughts": "./books/signalsHowEverydaySignsRevealYourUnspokenThoughtsExpanded.ts",
   "silence-the-power-of-quiet-in-a-world-full-of-noise": "./books/silenceThePowerOfQuietInAWorldFullOfNoiseExpanded.ts",
@@ -791,6 +796,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "solution-selling-creating-buyers-in-difficult-markets": "./books/solutionSellingCreatingBuyersInDifficultMarketsExpanded.ts",
   "solving-the-procrastination-puzzle": "./books/solvingTheProcrastinationPuzzleExpanded.ts",
   "somatics-reawakening-the-mind-s-control-of-movement": "./books/somaticsReawakeningTheMindSControlOfMovementExpanded.ts",
+  "sorry-i-m-late-i-didn-t-want-to-come-one-introvert-s-year-of-saying-yes": "./books/sorryIMLateIDidnTWantToComeOneIntrovertSYearOfSayingYesExpanded.ts",
   "soulful-simplicity-how-living-with-less-can-lead-to-so-much-": "./books/soulfulSimplicityHowLivingWithLessCanLeadToSoMuchExpanded.ts",
   "sources-of-power": "./books/sourcesOfPowerExpanded.ts",
   "spark-joy-an-illustrated-master-class-on-the-art-of-organizi": "./books/sparkJoyAnIllustratedMasterClassOnTheArtOfOrganiziExpanded.ts",
@@ -1056,6 +1062,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-heritage-of-the-sangha": "./books/theHeritageOfTheSanghaExpanded.ts",
   "the-hidden-dimension": "./books/theHiddenDimensionExpanded.ts",
   "the-high-velocity-sales-organization": "./books/theHighVelocitySalesOrganizationExpanded.ts",
+  "the-highly-sensitive-person-how-to-thrive-when-the-world-overwhelms-you": "./books/theHighlySensitivePersonHowToThriveWhenTheWorldOverwhelmsYouExpanded.ts",
   "the-humorous-approach": "./books/theHumorousApproachExpanded.ts",
   "the-image-a-guide-to-pseudo-events-in-america": "./books/theImageAGuideToPseudoEventsInAmericaExpanded.ts",
   "the-influence-agenda-aligning-stakeholders-in-times-of-change": "./books/theInfluenceAgendaAligningStakeholdersInTimesOfChangeExpanded.ts",
@@ -1148,6 +1155,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-power-of-body-language": "./books/thePowerOfBodyLanguageExpanded.ts",
   "the-power-of-full-engagement": "./books/thePowerOfFullEngagementExpanded.ts",
   "the-power-of-habit": "./books/thePowerOfHabitExpanded.ts",
+  "the-power-of-introverts-in-the-workplace-quiet-confidence": "./books/thePowerOfIntrovertsInTheWorkplaceQuietConfidenceExpanded.ts",
   "the-power-of-mindfulness": "./books/thePowerOfMindfulnessExpanded.ts",
   "the-power-of-mindfulness-in-daily-living": "./books/thePowerOfMindfulnessInDailyLivingExpanded.ts",
   "the-power-of-now-a-guide-to-spiritual-enlightenment": "./books/thePowerOfNowAGuideToSpiritualEnlightenmentExpanded.ts",
@@ -1182,6 +1190,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-scrum-guide": "./books/theScrumGuideExpanded.ts",
   "the-second-mountain-the-quest-for-a-moral-life": "./books/theSecondMountainTheQuestForAMoralLifeExpanded.ts",
   "the-secret-language-of-money": "./books/theSecretLanguageOfMoneyExpanded.ts",
+  "the-secret-lives-of-introverts-inside-our-hidden-world": "./books/theSecretLivesOfIntrovertsInsideOurHiddenWorldExpanded.ts",
   "the-selfish-gene": "./books/theSelfishGeneExpanded.ts",
   "the-seven-basic-plots-why-we-tell-stories": "./books/theSevenBasicPlotsWhyWeTellStoriesExpanded.ts",
   "the-seven-factors-of-enlightenment-bojjhanga": "./books/theSevenFactorsOfEnlightenmentBojjhangaExpanded.ts",
@@ -1200,6 +1209,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-sleep-solution": "./books/theSleepSolutionExpanded.ts",
   "the-social-animal": "./books/theSocialAnimalExpanded.ts",
   "the-socratic-method-of-psychotherapy": "./books/theSocraticMethodOfPsychotherapyExpanded.ts",
+  "the-solution-to-social-anxiety-break-free-from-the-shyness-that-holds-you-back": "./books/theSolutionToSocialAnxietyBreakFreeFromTheShynessThatHoldsYouBackExpanded.ts",
   "the-soul-of-money-transforming-your-relationship-with-wealth": "./books/theSoulOfMoneyTransformingYourRelationshipWithWealthExpanded.ts",
   "the-soulful-art-of-persuasion": "./books/theSoulfulArtOfPersuasionExpanded.ts",
   "the-sound-of-silence-selected-teachings": "./books/theSoundOfSilenceSelectedTeachingsExpanded.ts",
@@ -16097,6 +16107,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "how-to-be-yourself-quiet-your-inner-critic-and-rise-above-social-anxiety",
+    "title": "How to Be Yourself: Quiet Your Inner Critic and Rise Above Social Anxiety",
+    "author": "Ellen Hendriksen",
+    "category": "Psychology",
+    "subcategory": "Anxiety & Stress Relief",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2018,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "ae36d721",
+    "onePageSummary": {
+      "elevatorPitch": "What if your social anxiety isn't a broken part of your personality, but an overeager smoke alarm doing its job too well? Ellen Hendriksen lifts the hood on the hidden feedback loops behind awkwardness and shows you how to quiet the noise so the real you can finally breathe.",
+      "coreThesis": "Social anxiety is not a personal defect; it is a trainable feedback loop fueled by avoidance and over-monitoring. When you drop your safety behaviors and face small challenges with curiosity, your brain learns you are already enough as you are.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "How to Be Yourself: Quiet Your Inner Critic and Rise Above Social Anxiety"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "how-to-break-up-with-your-phone",
     "title": "How to Break Up with Your Phone",
     "author": "Catherine Price",
@@ -17831,6 +17879,44 @@ export const BOOK_CATALOG: Book[] = [
     "mindMap": {
       "id": "root",
       "label": "Introduction to Logic"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "introvert-power-why-your-inner-life-is-your-hidden-strength",
+    "title": "Introvert Power: Why Your Inner Life Is Your Hidden Strength",
+    "author": "Laurie Helgoe",
+    "category": "Psychology",
+    "subcategory": "Personality & Shadow Work",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 100,
+    "publishedYear": 2008,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "c8479e32",
+    "onePageSummary": {
+      "elevatorPitch": "Introversion is not a social handicap to fix\\u2014it is a high-efficiency operating system built for deep focus, clear judgment, and long-term leverage. Stop wasting energy mimicking the loudest person in the room and start playing the board you actually own.",
+      "coreThesis": "Your inner life is not an escape from reality\\u2014it is your primary strategic asset. When you protect solitude as fiercely as you protect your calendar, you think clearer, act with greater precision, and stop bleeding energy on performative noise.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Introvert Power: Why Your Inner Life Is Your Hidden Strength"
     },
     "reflectionExercises": [],
     "actionItems": [],
@@ -25287,6 +25373,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "overcoming-social-anxiety-and-shyness",
+    "title": "Overcoming Social Anxiety and Shyness",
+    "author": "Gillian Butler",
+    "category": "Psychology",
+    "subcategory": "Anxiety & Stress Relief",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 70,
+    "publishedYear": 1999,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "967edc7c",
+    "onePageSummary": {
+      "elevatorPitch": "What if your social anxiety isn't a personality flaw, but an overprotective smoke alarm that goes off every time you toast bread? Gillian Butler pulls back the hood on the hidden feedback loops that keep shyness locked in place\\u2014and hands you a practical toolkit to rewire them.",
+      "coreThesis": "Social anxiety is not a fixed trait; it is a self-reinforcing feedback loop of catastrophic assumptions, inward attention, and avoidance habits. When you drop the safety crutches and test your predictions in real life, your brain discovers that everyday social moments are far safer than it feared.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Overcoming Social Anxiety and Shyness"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "overwhelmed-work-love-and-play-when-no-one-has-the-time",
     "title": "Overwhelmed: Work, Love, and Play When No One Has the Time",
     "author": "Brigid Schulte",
@@ -29918,6 +30042,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "sensitive-the-hidden-power-of-the-highly-sensitive-person-in-a-loud-fast-too-much-world",
+    "title": "Sensitive: The Hidden Power of the Highly Sensitive Person in a Loud, Fast, Too-Much World",
+    "author": "Jenn Granneman & Andre Solo",
+    "category": "Psychology",
+    "subcategory": "Anxiety & Stress Relief",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2023,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "ccf07f53",
+    "onePageSummary": {
+      "elevatorPitch": "Roughly one in three people runs a high-resolution nervous system in a low-resolution world. Stop treating that wiring like a defect and start deploying it like an asymmetric edge.",
+      "coreThesis": "Sensitivity is a biological multiplier: it magnifies the damage of bad environments and the upside of good ones. Master your inputs and terrain, and your quiet wiring becomes a decisive strategic advantage.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Sensitive: The Hidden Power of the Highly Sensitive Person in a Loud, Fast, Too-Much World"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "set-boundaries-find-peace-a-guide-to-reclaiming-yourself",
     "title": "Set Boundaries, Find Peace: A Guide to Reclaiming Yourself",
     "author": "Nedra Glover Tawwab",
@@ -30284,6 +30446,44 @@ export const BOOK_CATALOG: Book[] = [
     "mindMap": {
       "id": "root",
       "label": "Show Your Work!"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "shyness-what-it-is-what-to-do-about-it",
+    "title": "Shyness: What It Is, What to Do About It",
+    "author": "Philip G. Zimbardo",
+    "category": "Psychology",
+    "subcategory": "Anxiety & Stress Relief",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 1977,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "b25bf8ef",
+    "onePageSummary": {
+      "elevatorPitch": "What looks like quiet personality is often an overprotective alarm system stuck in the 'on' position. Philip Zimbardo opens the hood on shyness to show how this hidden feedback loop works\\u2014and how any adult can rewire it using simple, everyday experiments.",
+      "coreThesis": "Shyness is not a fixed identity; it is a self-reinforcing loop of physical tension, harsh self-monitoring, and avoidance. Once you see the gears turning, you can dismantle the loop through small, repeatable real-world experiments.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Shyness: What It Is, What to Do About It"
     },
     "reflectionExercises": [],
     "actionItems": [],
@@ -31430,6 +31630,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Finance",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "sorry-i-m-late-i-didn-t-want-to-come-one-introvert-s-year-of-saying-yes",
+    "title": "Sorry I'm Late, I Didn't Want to Come: One Introvert's Year of Saying Yes",
+    "author": "Jessica Pan",
+    "category": "Personal Growth",
+    "subcategory": "Self-Confidence & Courage",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 80,
+    "publishedYear": 2019,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "6f822fb4",
+    "onePageSummary": {
+      "elevatorPitch": "What happens when a deeply private introvert treats extroversion like a year-long science experiment instead of a fixed personality trait? She steps out of her comfort zone\\u2014into stranger chats, improv classes, solo travel, and stand-up comedy\\u2014and uncovers the hidden mechanics of human connection.",
+      "coreThesis": "Introversion is not a prison sentence, and social courage is a trainable skill rather than an inborn trait. When you run small, honest experiments with discomfort, you break the avoidance loop and discover that people are far more welcoming than your anxious brain predicts.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Sorry I'm Late, I Didn't Want to Come: One Introvert's Year of Saying Yes"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Personal Growth",
       "Strategy",
       "Mental Models"
     ]
@@ -41496,6 +41734,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-highly-sensitive-person-how-to-thrive-when-the-world-overwhelms-you",
+    "title": "The Highly Sensitive Person: How to Thrive When the World Overwhelms You",
+    "author": "Elaine N. Aron",
+    "category": "Psychology",
+    "subcategory": "Anxiety & Stress Relief",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 1996,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "770f3a81",
+    "onePageSummary": {
+      "elevatorPitch": "Roughly one in five people walks through life with a high-definition nervous system that picks up subtleties everyone else misses. Once you understand the wiring behind the overwhelm, sensitivity stops feeling like a flaw and starts working like an upgrade.",
+      "coreThesis": "High sensitivity is a normal, biological variation in how deeply the brain processes information. Thriving comes not from muting your senses, but from aligning your environment, pace, and habits with how your nervous system is actually built.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Highly Sensitive Person: How to Thrive When the World Overwhelms You"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-humorous-approach",
     "title": "The Humorous Approach",
     "author": "Various texts on conversational humor, comedic timing, and irony.",
@@ -44989,6 +45265,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-power-of-introverts-in-the-workplace-quiet-confidence",
+    "title": "The Power of Introverts in the Workplace: Quiet Confidence",
+    "author": "L. E. R. Press",
+    "category": "Leadership & Career",
+    "subcategory": "Executive Presence",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2023,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "9ce67f44",
+    "onePageSummary": {
+      "elevatorPitch": "Workplaces often mistake volume for value. This book shows introverts how to stop mimicking extroverts, weaponize deep preparation, and command rooms with fewer words and higher leverage.",
+      "coreThesis": "Confidence at work comes from clear thinking and disciplined energy management, not from speaking the most. When you trade noise for leverage, your silence becomes an asset.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Power of Introverts in the Workplace: Quiet Confidence"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Leadership & Career",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-power-of-mindfulness",
     "title": "The Power of Mindfulness",
     "author": "Nyanaponika Thera",
@@ -46280,6 +46594,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-secret-lives-of-introverts-inside-our-hidden-world",
+    "title": "The Secret Lives of Introverts: Inside Our Hidden World",
+    "author": "Jenn Granneman",
+    "category": "Psychology",
+    "subcategory": "Personality & Shadow Work",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2017,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "5085b773",
+    "onePageSummary": {
+      "elevatorPitch": "Introversion is not shyness, brokenness, or a dislike of people\\u2014it is a fascinating nervous system wired to process the world deeply. This book pulls back the curtain on the hidden biology of quiet minds and shows how to turn sensitivity into a lasting advantage.",
+      "coreThesis": "Introversion is a distinct biological operating system built for deep processing and steady energy, not a social deficit to be fixed. When you align your daily habits with your natural wiring, quietness becomes one of your greatest strengths.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Secret Lives of Introverts: Inside Our Hidden World"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-selfish-gene",
     "title": "The Selfish Gene",
     "author": "Richard Dawkins",
@@ -46950,6 +47302,44 @@ export const BOOK_CATALOG: Book[] = [
     "mindMap": {
       "id": "root",
       "label": "The Socratic Method of Psychotherapy"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-solution-to-social-anxiety-break-free-from-the-shyness-that-holds-you-back",
+    "title": "The Solution to Social Anxiety: Break Free from the Shyness That Holds You Back",
+    "author": "Aziz Gazipura",
+    "category": "Psychology",
+    "subcategory": "Anxiety & Stress Relief",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2013,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "0b287aa9",
+    "onePageSummary": {
+      "elevatorPitch": "What if shyness is not who you are, but a hyperactive home alarm system screaming at the mailman? This book exposes the hidden feedback loops behind social anxiety and hands you the blueprint to recalibrate your brain for calm, genuine confidence.",
+      "coreThesis": "Social anxiety is a self-reinforcing loop driven by self-rejection and the hidden belief that you are not enough. You dismantle it by accepting your whole self and taking repeated, bold action that teaches your brain social discomfort is safe.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Solution to Social Anxiety: Break Free from the Shyness That Holds You Back"
     },
     "reflectionExercises": [],
     "actionItems": [],
