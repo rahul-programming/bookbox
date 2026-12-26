@@ -106,6 +106,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "being-logical-a-guide-to-good-thinking": "./books/beingLogicalAGuideToGoodThinkingExpanded.ts",
   "being-nobody-going-nowhere-meditations-on-the-path": "./books/beingNobodyGoingNowhereMeditationsOnThePathExpanded.ts",
   "better-presentations-a-guide-for-scholars-researchers-and-wo": "./books/betterPresentationsAGuideForScholarsResearchersAndWoExpanded.ts",
+  "better-small-talk-talk-to-anyone-avoid-awkwardness-generate-deep-conversations-and-make-real-friends": "./books/betterSmallTalkTalkToAnyoneAvoidAwkwardnessGenerateDeepConversationsAndMakeRealFriendsExpanded.ts",
   "better-than-before": "./books/betterThanBeforeExpanded.ts",
   "beyond-all-directions-essays-on-nirvana": "./books/beyondAllDirectionsEssaysOnNirvanaExpanded.ts",
   "beyond-culture": "./books/beyondCultureExpanded.ts",
@@ -171,6 +172,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "coaching-agile-teams": "./books/coachingAgileTeamsExpanded.ts",
   "cognitive-psychology-mind-and-brain": "./books/cognitivePsychologyMindAndBrainExpanded.ts",
   "combo-prospecting-the-powerful-one-two-punch-that-fills-your": "./books/comboProspectingThePowerfulOneTwoPunchThatFillsYourExpanded.ts",
+  "comedy-writing-secrets-the-best-selling-guide-to-writing-funny-and-getting-paid-for-it": "./books/comedyWritingSecretsTheBestSellingGuideToWritingFunnyAndGettingPaidForItExpanded.ts",
   "common-stocks-and-uncommon-profits": "./books/commonStocksAndUncommonProfitsExpanded.ts",
   "company-of-one-why-staying-small-is-the-next-big-thing-for-b": "./books/companyOfOneWhyStayingSmallIsTheNextBigThingForBExpanded.ts",
   "compassion-and-emptiness-in-early-buddhist-meditation": "./books/compassionAndEmptinessInEarlyBuddhistMeditationExpanded.ts",
@@ -208,6 +210,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "dana-the-practice-of-giving": "./books/danaThePracticeOfGivingExpanded.ts",
   "dangerous-personalities": "./books/dangerousPersonalitiesExpanded.ts",
   "daring-greatly": "./books/daringGreatlyExpanded.ts",
+  "dating-sucks-but-you-don-t-the-modern-guy-s-guide-to-total-confidence-romantic-connection-and-finding-the-right-partner": "./books/datingSucksButYouDonTTheModernGuySGuideToTotalConfidenceRomanticConnectionAndFindingTheRightPartnerExpanded.ts",
   "daughters-and-sons-buddhist-wisdom-on-parenting": "./books/daughtersAndSonsBuddhistWisdomOnParentingExpanded.ts",
   "dbt-skills-training-handouts-and-worksheets": "./books/dbtSkillsTrainingHandoutsAndWorksheetsExpanded.ts",
   "dealstorming-the-secret-weapon-that-solves-your-toughest-sal": "./books/dealstormingTheSecretWeaponThatSolvesYourToughestSalExpanded.ts",
@@ -260,6 +263,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "distinction-a-social-critique-of-the-judgement-of-taste": "./books/distinctionASocialCritiqueOfTheJudgementOfTasteExpanded.ts",
   "do-the-work": "./books/doTheWorkExpanded.ts",
   "do-the-work-overcome-resistance-and-get-out-of-your-own-way": "./books/doTheWorkOvercomeResistanceAndGetOutOfYourOwnWayExpanded.ts",
+  "do-you-talk-funny-7-comedy-habits-to-become-a-better-and-funnier-public-speaker": "./books/doYouTalkFunny7ComedyHabitsToBecomeABetterAndFunnierPublicSpeakerExpanded.ts",
   "doing-agile-right-transformation-without-chaos": "./books/doingAgileRightTransformationWithoutChaosExpanded.ts",
   "don-t-hold-back-monastic-reflections-on-practice": "./books/donTHoldBackMonasticReflectionsOnPracticeExpanded.ts",
   "don-t-look-at-the-mind-with-contempt": "./books/donTLookAtTheMindWithContemptExpanded.ts",
@@ -327,6 +331,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "finding-your-voice": "./books/findingYourVoiceExpanded.ts",
   "flash-of-lightning-in-the-dark-of-night": "./books/flashOfLightningInTheDarkOfNightExpanded.ts",
   "flip-the-script-getting-people-to-think-your-idea-is-their-i": "./books/flipTheScriptGettingPeopleToThinkYourIdeaIsTheirIExpanded.ts",
+  "flirting-101-how-to-charm-your-way-to-love-friendship-and-success": "./books/flirting101HowToCharmYourWayToLoveFriendshipAndSuccessExpanded.ts",
   "flow-the-psychology-of-optimal-experience": "./books/flowThePsychologyOfOptimalExperienceExpanded.ts",
   "focused-and-fearless-meditator-s-guide-to-deep-joy-and-calm": "./books/focusedAndFearlessMeditatorSGuideToDeepJoyAndCalmExpanded.ts",
   "following-in-the-buddha-s-footsteps": "./books/followingInTheBuddhaSFootstepsExpanded.ts",
@@ -426,6 +431,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "ikigai-the-japanese-secret-to-a-long-and-happy-life": "./books/ikigaiTheJapaneseSecretToALongAndHappyLifeExpanded.ts",
   "impact-mapping-making-a-big-impact-with-software-products-and-projects": "./books/impactMappingMakingABigImpactWithSoftwareProductsAndProjectsExpanded.ts",
   "improv-wisdom-don-t-prepare-just-show-up": "./books/improvWisdomDonTPrepareJustShowUpExpanded.ts",
+  "improve-your-social-skills": "./books/improveYourSocialSkillsExpanded.ts",
   "in-defense-of-food": "./books/inDefenseOfFoodExpanded.ts",
   "in-praise-of-great-compassion": "./books/inPraiseOfGreatCompassionExpanded.ts",
   "in-sheep-s-clothing-understanding-and-dealing-with-manipulat": "./books/inSheepSClothingUnderstandingAndDealingWithManipulatExpanded.ts",
@@ -836,6 +842,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "status-anxiety": "./books/statusAnxietyExpanded.ts",
   "steal-like-an-artist-10-things-nobody-told-you-about-being-c": "./books/stealLikeAnArtist10ThingsNobodyToldYouAboutBeingCExpanded.ts",
   "steal-the-show-from-speeches-to-job-interviews-to-deal-closi": "./books/stealTheShowFromSpeechesToJobInterviewsToDealClosiExpanded.ts",
+  "step-by-step-to-stand-up-comedy": "./books/stepByStepToStandUpComedyExpanded.ts",
   "stick-with-it": "./books/stickWithItExpanded.ts",
   "stillness-flowing-the-life-and-teachings-of-ajahn-chah": "./books/stillnessFlowingTheLifeAndTeachingsOfAjahnChahExpanded.ts",
   "stoicism-and-the-art-of-happiness": "./books/stoicismAndTheArtOfHappinessExpanded.ts",
@@ -1052,6 +1059,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-fast-forward-mba-in-project-management": "./books/theFastForwardMbaInProjectManagementExpanded.ts",
   "the-fearless-organization-creating-psychological-safety-in-t": "./books/theFearlessOrganizationCreatingPsychologicalSafetyInTExpanded.ts",
   "the-fifth-discipline": "./books/theFifthDisciplineExpanded.ts",
+  "the-fine-art-of-small-talk-how-to-start-a-conversation-keep-it-going-build-networking-skills": "./books/theFineArtOfSmallTalkHowToStartAConversationKeepItGoingBuildNetworkingSkillsExpanded.ts",
   "the-fire-sermon-adittapariyaya-sutta": "./books/theFireSermonAdittapariyayaSuttaExpanded.ts",
   "the-first-90-days-proven-strategies-for-getting-up-to-speed-": "./books/theFirst90DaysProvenStrategiesForGettingUpToSpeedExpanded.ts",
   "the-five-mental-hindrances-and-their-conquest": "./books/theFiveMentalHindrancesAndTheirConquestExpanded.ts",
@@ -1131,6 +1139,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-long-discourses-of-the-buddha-digha-nikaya": "./books/theLongDiscoursesOfTheBuddhaDighaNikayaExpanded.ts",
   "the-look-the-secret-language-of-the-eyes": "./books/theLookTheSecretLanguageOfTheEyesExpanded.ts",
   "the-lost-art-of-closing-winning-10-commitments-that-drive-sa": "./books/theLostArtOfClosingWinning10CommitmentsThatDriveSaExpanded.ts",
+  "the-lost-art-of-listening-how-learning-to-listen-can-improve-relationships": "./books/theLostArtOfListeningHowLearningToListenCanImproveRelationshipsExpanded.ts",
   "the-lucifer-effect-understanding-how-good-people-turn-evil": "./books/theLuciferEffectUnderstandingHowGoodPeopleTurnEvilExpanded.ts",
   "the-manuals-of-dhamma-collected-works": "./books/theManualsOfDhammaCollectedWorksExpanded.ts",
   "the-mechanism-of-the-five-aggregates": "./books/theMechanismOfTheFiveAggregatesExpanded.ts",
@@ -1346,6 +1355,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "trillion-dollar-coach-the-leadership-playbook-of-silicon-val": "./books/trillionDollarCoachTheLeadershipPlaybookOfSiliconValExpanded.ts",
   "true-love-a-practice-for-awakening-the-heart": "./books/trueLoveAPracticeForAwakeningTheHeartExpanded.ts",
   "true-refuge-finding-peace-and-freedom-in-your-own-awakened-m": "./books/trueRefugeFindingPeaceAndFreedomInYourOwnAwakenedMExpanded.ts",
+  "truth-in-comedy-the-manual-for-improvisation": "./books/truthInComedyTheManualForImprovisationExpanded.ts",
   "tug-of-vow-monastic-training-in-the-forest-tradition": "./books/tugOfVowMonasticTrainingInTheForestTraditionExpanded.ts",
   "turn-the-ship-around-a-true-story-of-turning-followers-into-": "./books/turnTheShipAroundATrueStoryOfTurningFollowersIntoExpanded.ts",
   "turning-pro-tap-your-inner-power-and-create-your-life-s-work": "./books/turningProTapYourInnerPowerAndCreateYourLifeSWorkExpanded.ts",
@@ -5478,6 +5488,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "better-small-talk-talk-to-anyone-avoid-awkwardness-generate-deep-conversations-and-make-real-friends",
+    "title": "Better Small Talk: Talk to Anyone, Avoid Awkwardness, Generate Deep Conversations, and Make Real Friends",
+    "author": "Patrick King",
+    "category": "Dating",
+    "subcategory": "Stories & Conversation Starters",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2020,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "04ceb603",
+    "onePageSummary": {
+      "elevatorPitch": "Small talk is not pointless chatter\\u2014it is the hidden social handshake that decides who becomes a stranger and who becomes a friend. This book unpacks the exact psychology behind effortless conversations so you can skip the awkward pauses and spark real connection anywhere.",
+      "coreThesis": "Small talk is the essential trust-building bridge to deep connection, not its opposite. Anyone can turn brief, everyday exchanges into memorable conversations by following simple patterns of curiosity, active listening, and conversational threading.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Better Small Talk: Talk to Anyone, Avoid Awkwardness, Generate Deep Conversations, and Make Real Friends"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "better-than-before",
     "title": "Better Than Before",
     "author": "Gretchen Rubin",
@@ -7946,6 +7994,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "comedy-writing-secrets-the-best-selling-guide-to-writing-funny-and-getting-paid-for-it",
+    "title": "Comedy Writing Secrets: The Best-Selling Guide to Writing Funny and Getting Paid for It",
+    "author": "Mel Helitzer & Mark Shatz",
+    "category": "Dating",
+    "subcategory": "Jokes, Banter & Flirting",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 90,
+    "publishedYear": 2005,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "0c02aa36",
+    "onePageSummary": {
+      "elevatorPitch": "Comedy isn't a mysterious lightning bolt gifted to a lucky few\\u2014it is an observable psychological circuit. Mel Helitzer and Mark Shatz hand you the blueprint for how expectation, tension, and surprise snap together to spark an instant laugh.",
+      "coreThesis": "Laughter is the audible spark that happens when the brain's prediction collides with a believable, safe surprise. Anyone can reliably create that spark by combining emotional truth, sharp exaggeration, and disciplined editing.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Comedy Writing Secrets: The Best-Selling Guide to Writing Funny and Getting Paid for It"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "common-stocks-and-uncommon-profits",
     "title": "Common Stocks and Uncommon Profits",
     "author": "Philip A. Fisher",
@@ -9346,6 +9432,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Productivity",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "dating-sucks-but-you-don-t-the-modern-guy-s-guide-to-total-confidence-romantic-connection-and-finding-the-right-partner",
+    "title": "Dating Sucks, but You Don't: The Modern Guy's Guide to Total Confidence, Romantic Connection, and Finding the Right Partner",
+    "author": "Connell Barrett",
+    "category": "Dating",
+    "subcategory": "Jokes, Banter & Flirting",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2021,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "d73a1835",
+    "onePageSummary": {
+      "elevatorPitch": "What if modern dating isn't broken\\u2014you're just running an outdated feedback loop? This book swaps awkward pickup scripts for a sharp, psychology-backed system that turns your real personality into natural magnetic charm.",
+      "coreThesis": "Attraction thrives when genuine kindness is paired with playful polarity, clear intent, and strong self-respect. You don't need to become someone else to succeed in dating\\u2014you just need to stop hiding the best, boldest version of yourself.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Dating Sucks, but You Don't: The Modern Guy's Guide to Total Confidence, Romantic Connection, and Finding the Right Partner"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -11320,6 +11444,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "do-you-talk-funny-7-comedy-habits-to-become-a-better-and-funnier-public-speaker",
+    "title": "Do You Talk Funny?: 7 Comedy Habits to Become a Better (and Funnier) Public Speaker",
+    "author": "David Nihill",
+    "category": "Dating",
+    "subcategory": "Jokes, Banter & Flirting",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2016,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "9be3cf9a",
+    "onePageSummary": {
+      "elevatorPitch": "Being funny is not a rare genetic gift reserved for natural extroverts. It is a practical, repeatable seven-habit system that anyone can train to command a room, connect faster, and keep people hanging on every word.",
+      "coreThesis": "Humor is a learnable system of simple daily habits, not an inborn personality trait. When you capture real life, structure it for surprise, and refine it through feedback, you become a sharper, warmer, and more memorable speaker.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Do You Talk Funny?: 7 Comedy Habits to Become a Better (and Funnier) Public Speaker"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -13864,6 +14026,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "flirting-101-how-to-charm-your-way-to-love-friendship-and-success",
+    "title": "Flirting 101: How to Charm Your Way to Love, Friendship, and Success",
+    "author": "Andrew G. Marshall",
+    "category": "Dating",
+    "subcategory": "Jokes, Banter & Flirting",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2011,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "b253a3ef",
+    "onePageSummary": {
+      "elevatorPitch": "Flirting is not a scripted trick to win someone over\\u2014it is a hidden feedback loop of attention, warmth, and curiosity. Once you see the simple mechanics behind it, connecting with anyone feels lighter, sharper, and far more natural.",
+      "coreThesis": "Flirting is simply making another person feel seen, appreciated, and energized in your presence. When you drop the pressure to impress and focus on genuine curiosity, charm becomes a natural byproduct of good listening and small, well-timed signals.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Flirting 101: How to Charm Your Way to Love, Friendship, and Success"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -17623,6 +17823,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Creativity & Expression",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "improve-your-social-skills",
+    "title": "Improve Your Social Skills",
+    "author": "Daniel Wendler",
+    "category": "Dating",
+    "subcategory": "Stories & Conversation Starters",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2014,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "43d02ec3",
+    "onePageSummary": {
+      "elevatorPitch": "Most people treat charisma like lightning\\u2014either it strikes you at birth or it doesn't. Daniel Wendler pulls back the curtain and reveals that human connection actually runs on simple, observable mechanics anyone can learn, test, and enjoy.",
+      "coreThesis": "Social skills are not fixed personality traits handed out at birth; they are observable, learnable systems of attention, warmth, and reciprocity. When you replace self-consciousness with genuine curiosity, connection stops feeling like a performance and starts flowing naturally.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Improve Your Social Skills"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -33194,6 +33432,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "step-by-step-to-stand-up-comedy",
+    "title": "Step by Step to Stand-Up Comedy",
+    "author": "Greg Dean",
+    "category": "Dating",
+    "subcategory": "Jokes, Banter & Flirting",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2000,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "3fec5825",
+    "onePageSummary": {
+      "elevatorPitch": "Laughter is not a mysterious lightning bolt reserved for a lucky few\\u2014it is a discoverable system of human perception. This book lifts the hood on how jokes actually work, turning everyday wit and magnetic banter into a learnable craft.",
+      "coreThesis": "Comedy is a learnable system driven by shattered expectations: when you clearly guide a listener's assumption and then reveal a surprising second meaning, laughter follows naturally.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Step by Step to Stand-Up Comedy"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "stick-with-it",
     "title": "Stick with It",
     "author": "Sean Young",
@@ -41396,6 +41672,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-fine-art-of-small-talk-how-to-start-a-conversation-keep-it-going-build-networking-skills",
+    "title": "The Fine Art of Small Talk: How to Start a Conversation, Keep It Going, Build Networking Skills",
+    "author": "Debra Fine",
+    "category": "Dating",
+    "subcategory": "Stories & Conversation Starters",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 65,
+    "publishedYear": 2005,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "be416047",
+    "onePageSummary": {
+      "elevatorPitch": "Small talk is not empty chatter\\u2014it is the invisible ignition system that starts every meaningful friendship, career break, and romantic spark. Debra Fine pulls back the curtain on the simple, repeatable mechanics that turn awkward silences into effortless human connection.",
+      "coreThesis": "Small talk is a learnable system of warmth, curiosity, and attention that transforms strangers into allies\\u2014not by being the most fascinating person in the room, but by making others feel genuinely seen and heard.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Fine Art of Small Talk: How to Start a Conversation, Keep It Going, Build Networking Skills"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-fire-sermon-adittapariyaya-sutta",
     "title": "The Fire Sermon: Adittapariyaya Sutta",
     "author": "BPS Wheel Series",
@@ -44390,6 +44704,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-lost-art-of-listening-how-learning-to-listen-can-improve-relationships",
+    "title": "The Lost Art of Listening: How Learning to Listen Can Improve Relationships",
+    "author": "Michael P. Nichols",
+    "category": "Dating",
+    "subcategory": "Stories & Conversation Starters",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 65,
+    "publishedYear": 1995,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "42a7785d",
+    "onePageSummary": {
+      "elevatorPitch": "Most people think they are good listeners\\u2014until you watch a real conversation closely. Michael P. Nichols reveals the hidden psychology that makes us interrupt, assume, and defend, and shows how mastering one quiet habit can transform almost every relationship you have.",
+      "coreThesis": "True listening means temporarily suspending your own agenda and assumptions so you can accurately understand another person\\u2019s experience. When people genuinely feel heard, defensiveness drops, trust builds, and real connection becomes possible.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Lost Art of Listening: How Learning to Listen Can Improve Relationships"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -52552,6 +52904,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "truth-in-comedy-the-manual-for-improvisation",
+    "title": "Truth in Comedy: The Manual for Improvisation",
+    "author": "Charna Halpern, Del Close & Kim Johnson",
+    "category": "Dating",
+    "subcategory": "Jokes, Banter & Flirting",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 1994,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "10cfb635",
+    "onePageSummary": {
+      "elevatorPitch": "Stop trying to be clever and start paying attention. This book reveals the hidden mechanics behind effortless humor, magnetic banter, and the kind of electric chemistry that makes people feel instantly understood.",
+      "coreThesis": "The funniest, most magnetic moments never come from forcing jokes. They come from listening closely, accepting the reality of the moment, and heightening the honest patterns hiding in plain sight.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Truth in Comedy: The Manual for Improvisation"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
