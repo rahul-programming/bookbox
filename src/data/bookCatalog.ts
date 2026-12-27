@@ -1,11 +1,14 @@
 import { Book, StashBoard, IdeaCard } from '../types';
 
 export const BOOK_LOADER_MAP: Record<string, string> = {
+  "1001-conversation-starters-for-any-occasion": "./books/1001ConversationStartersForAnyOccasionExpanded.ts",
   "100m-leads-how-to-get-strangers-to-want-to-buy-your-stuff": "./books/100mLeadsHowToGetStrangersToWantToBuyYourStuffExpanded.ts",
   "100m-offers-how-to-make-offers-so-good-people-feel-stupid-sa": "./books/100mOffersHowToMakeOffersSoGoodPeopleFeelStupidSaExpanded.ts",
   "10-days-to-faster-reading": "./books/10DaysToFasterReadingExpanded.ts",
   "168-hours-you-have-more-time-than-you-think": "./books/168HoursYouHaveMoreTimeThanYouThinkExpanded.ts",
+  "36-questions-that-lead-to-love-conversations-for-deeper-connection": "./books/36QuestionsThatLeadToLoveConversationsForDeeperConnectionExpanded.ts",
   "3-d-negotiation-powerful-tools-to-change-the-game-in-your-mo": "./books/3DNegotiationPowerfulToolsToChangeTheGameInYourMoExpanded.ts",
+  "52-dates-unique-and-romantic-date-ideas-for-a-year-of-adventure": "./books/52DatesUniqueAndRomanticDateIdeasForAYearOfAdventureExpanded.ts",
   "a-chariot-to-nibbana-stages-of-awakening": "./books/aChariotToNibbanaStagesOfAwakeningExpanded.ts",
   "a-comparative-study-of-the-majjhima-nikaya-volume-1": "./books/aComparativeStudyOfTheMajjhimaNikayaVolume1Expanded.ts",
   "a-comparative-study-of-the-majjhima-nikaya-volume-2": "./books/aComparativeStudyOfTheMajjhimaNikayaVolume2Expanded.ts",
@@ -406,6 +409,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "how-to-live-without-fear-and-worry": "./books/howToLiveWithoutFearAndWorryExpanded.ts",
   "how-to-make-people-like-you-in-90-seconds-or-less": "./books/howToMakePeopleLikeYouIn90SecondsOrLessExpanded.ts",
   "how-to-manage-your-home-without-losing-your-mind": "./books/howToManageYourHomeWithoutLosingYourMindExpanded.ts",
+  "how-to-not-die-alone-the-surprising-science-that-will-help-you-find-love": "./books/howToNotDieAloneTheSurprisingScienceThatWillHelpYouFindLoveExpanded.ts",
   "how-to-practice-the-way-to-a-meaningful-life": "./books/howToPracticeTheWayToAMeaningfulLifeExpanded.ts",
   "how-to-read-a-book": "./books/howToReadABookExpanded.ts",
   "how-to-see-yourself-as-you-really-are": "./books/howToSeeYourselfAsYouReallyAreExpanded.ts",
@@ -517,6 +521,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "lost-art-of-listening-how-learning-to-listen-can-improve-rel": "./books/lostArtOfListeningHowLearningToListenCanImproveRelExpanded.ts",
   "lost-connections-uncovering-the-real-causes-of-depression": "./books/lostConnectionsUncoveringTheRealCausesOfDepressionExpanded.ts",
   "louder-than-words-take-your-career-from-average-to-exception": "./books/louderThanWordsTakeYourCareerFromAverageToExceptionExpanded.ts",
+  "love-at-first-like-straight-talk-on-online-dating": "./books/loveAtFirstLikeStraightTalkOnOnlineDatingExpanded.ts",
   "love-sense-the-revolutionary-new-science-of-romantic-relatio": "./books/loveSenseTheRevolutionaryNewScienceOfRomanticRelatioExpanded.ts",
   "loving-kindness-in-plain-english": "./books/lovingKindnessInPlainEnglishExpanded.ts",
   "lovingkindness-the-revolutionary-art-of-happiness": "./books/lovingkindnessTheRevolutionaryArtOfHappinessExpanded.ts",
@@ -599,6 +604,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "misbehaving-the-making-of-behavioral-economics": "./books/misbehavingTheMakingOfBehavioralEconomicsExpanded.ts",
   "mistakes-were-made-but-not-by-me": "./books/mistakesWereMadeButNotByMeExpanded.ts",
   "models-attract-women-through-honesty": "./books/modelsAttractWomenThroughHonestyExpanded.ts",
+  "modern-romance-an-investigation": "./books/modernRomanceAnInvestigationExpanded.ts",
   "mom-s-house-dad-s-house-a-complete-guide-for-parents-who-are": "./books/momSHouseDadSHouseACompleteGuideForParentsWhoAreExpanded.ts",
   "monetizing-innovation": "./books/monetizingInnovationExpanded.ts",
   "moonwalking-with-einstein": "./books/moonwalkingWithEinsteinExpanded.ts",
@@ -676,6 +682,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "pivot-the-only-move-that-matters-is-your-next-one": "./books/pivotTheOnlyMoveThatMattersIsYourNextOneExpanded.ts",
   "plato-s-republic-selected-dialogues": "./books/platoSRepublicSelectedDialoguesExpanded.ts",
   "play-bigger-how-pirates-dreamers-and-innovators-create-and-d": "./books/playBiggerHowPiratesDreamersAndInnovatorsCreateAndDExpanded.ts",
+  "play-how-it-shapes-the-brain-opens-the-imagination-and-invigorates-the-soul": "./books/playHowItShapesTheBrainOpensTheImaginationAndInvigoratesTheSoulExpanded.ts",
   "playing-with-fire-financial-independence-retire-early": "./books/playingWithFireFinancialIndependenceRetireEarlyExpanded.ts",
   "poor-charlie-s-almanack": "./books/poorCharlieSAlmanackExpanded.ts",
   "positioning-the-battle-for-your-mind": "./books/positioningTheBattleForYourMindExpanded.ts",
@@ -993,6 +1000,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-consolations-of-philosophy": "./books/theConsolationsOfPhilosophyExpanded.ts",
   "the-copywriter-s-handbook": "./books/theCopywriterSHandbookExpanded.ts",
   "the-cosmic-game-explorations-of-the-frontiers-of-human-consc": "./books/theCosmicGameExplorationsOfTheFrontiersOfHumanConscExpanded.ts",
+  "the-couple-s-activity-book-70-interactive-games-to-strengthen-your-relationship": "./books/theCoupleSActivityBook70InteractiveGamesToStrengthenYourRelationshipExpanded.ts",
   "the-courage-to-be-disliked": "./books/theCourageToBeDislikedExpanded.ts",
   "the-covert-passive-aggressive-narcissist": "./books/theCovertPassiveAggressiveNarcissistExpanded.ts",
   "the-craft-of-scientific-presentations": "./books/theCraftOfScientificPresentationsExpanded.ts",
@@ -1133,6 +1141,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-life-changing-magic-of-tidying-up-the-japanese-art-of-de": "./books/theLifeChangingMagicOfTidyingUpTheJapaneseArtOfDeExpanded.ts",
   "the-life-of-sariputta": "./books/theLifeOfSariputtaExpanded.ts",
   "the-life-you-can-save-acting-now-to-end-world-poverty": "./books/theLifeYouCanSaveActingNowToEndWorldPovertyExpanded.ts",
+  "the-like-switch-an-ex-fbi-agent-s-guide-to-influencing-attracting-and-winning-people-over": "./books/theLikeSwitchAnExFbiAgentSGuideToInfluencingAttractingAndWinningPeopleOverExpanded.ts",
   "the-little-book-of-common-sense-investing": "./books/theLittleBookOfCommonSenseInvestingExpanded.ts",
   "the-little-book-of-talent": "./books/theLittleBookOfTalentExpanded.ts",
   "the-logic-of-scientific-discovery": "./books/theLogicOfScientificDiscoveryExpanded.ts",
@@ -1145,6 +1154,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-mechanism-of-the-five-aggregates": "./books/theMechanismOfTheFiveAggregatesExpanded.ts",
   "the-mega-deal-secrets-to-winning-multi-million-dollar-contra": "./books/theMegaDealSecretsToWinningMultiMillionDollarContraExpanded.ts",
   "the-memory-book": "./books/theMemoryBookExpanded.ts",
+  "the-message-game-a-guide-to-dating-at-the-touch-of-a-button": "./books/theMessageGameAGuideToDatingAtTheTouchOfAButtonExpanded.ts",
   "the-message-of-the-buddha": "./books/theMessageOfTheBuddhaExpanded.ts",
   "the-middle-length-discourses-of-the-buddha-majjhima-nikaya": "./books/theMiddleLengthDiscoursesOfTheBuddhaMajjhimaNikayaExpanded.ts",
   "the-middle-way-faith-grounded-in-reason": "./books/theMiddleWayFaithGroundedInReasonExpanded.ts",
@@ -1502,6 +1512,44 @@ export const SEED_BOARDS: StashBoard[] = [
 
 export const BOOK_CATALOG: Book[] = [
   {
+    "id": "1001-conversation-starters-for-any-occasion",
+    "title": "1001 Conversation Starters for Any Occasion",
+    "author": "Gary Poole",
+    "category": "Dating",
+    "subcategory": "Date Games & Playful Activities",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2003,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "18827713",
+    "onePageSummary": {
+      "elevatorPitch": "Small talk is not broken because people are boring; it is broken because most questions run on autopilot. This book gives you 1,001 carefully graded prompts that work like a dimmer switch for human connection, moving smoothly from effortless banter to unforgettable honesty.",
+      "coreThesis": "Connection is a staged system, not a lucky accident. When you ask the right question at the right depth, you unlock curiosity, lower social friction, and turn ordinary moments into memorable conversations.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "1001 Conversation Starters for Any Occasion"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "100m-leads-how-to-get-strangers-to-want-to-buy-your-stuff",
     "title": "$100M Leads: How to Get Strangers to Want to Buy Your Stuff",
     "author": "Alex Hormozi",
@@ -1654,6 +1702,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "36-questions-that-lead-to-love-conversations-for-deeper-connection",
+    "title": "36 Questions That Lead to Love: Conversations for Deeper Connection",
+    "author": "Arthur Aron (Concept Companion)",
+    "category": "Dating",
+    "subcategory": "Date Games & Playful Activities",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 1997,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "4f5874f4",
+    "onePageSummary": {
+      "elevatorPitch": "Two strangers sit down, trade thirty-six carefully ordered questions, and stare into each other's eyes for four minutes. What sounds like a parlor trick is actually a remarkably reliable blueprint for turning polite small talk into real human closeness.",
+      "coreThesis": "Deep connection is not an accident of chemistry; it is a repeatable system built on gradual, mutual honesty. When two people take turns lowering their guard at the exact same pace, closeness follows naturally.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "36 Questions That Lead to Love: Conversations for Deeper Connection"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "3-d-negotiation-powerful-tools-to-change-the-game-in-your-mo",
     "title": "3-D Negotiation: Powerful Tools to Change the Game in Your Most Important Deals",
     "author": "David A. Lax & James K. Sebenius",
@@ -1687,6 +1773,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Philosophy",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "52-dates-unique-and-romantic-date-ideas-for-a-year-of-adventure",
+    "title": "52 Dates: Unique and Romantic Date Ideas for a Year of Adventure",
+    "author": "Sarah M. Clark",
+    "category": "Dating",
+    "subcategory": "Date Games & Playful Activities",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 260,
+    "publishedYear": 2020,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "a7708223",
+    "onePageSummary": {
+      "elevatorPitch": "Romance rarely fades because people stop caring; it fades because routine puts the brain on autopilot. This book turns the calendar into a 52-week system of small, varied experiments that keep curiosity and connection alive all year.",
+      "coreThesis": "Lasting attraction depends on rhythm and novelty, not big budgets or rare escapes. One intentional, varied date each week prevents emotional autopilot and compounds shared memories over time.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "52 Dates: Unique and Romantic Date Ideas for a Year of Adventure"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -16878,6 +17002,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "how-to-not-die-alone-the-surprising-science-that-will-help-you-find-love",
+    "title": "How to Not Die Alone: The Surprising Science That Will Help You Find Love",
+    "author": "Logan Ury",
+    "category": "Dating",
+    "subcategory": "Texting & Online Dating",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 90,
+    "publishedYear": 2021,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "eef286ba",
+    "onePageSummary": {
+      "elevatorPitch": "Finding love is not a cosmic accident\\u2014it is a series of small, predictable human decisions. Using behavioral science, Logan Ury shows you the hidden cognitive traps keeping you single and hands you a practical map to build a lasting partnership.",
+      "coreThesis": "Lasting love does not happen by magic or sheer luck; it happens when you recognize your hidden dating habits and make intentional, science-backed decisions at every stage of a relationship.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "How to Not Die Alone: The Surprising Science That Will Help You Find Love"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "how-to-practice-the-way-to-a-meaningful-life",
     "title": "How to Practice: The Way to a Meaningful Life",
     "author": "Dalai Lama",
@@ -21095,6 +21257,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "love-at-first-like-straight-talk-on-online-dating",
+    "title": "Love at First Like: Straight Talk on Online Dating",
+    "author": "Julie Spira",
+    "category": "Dating",
+    "subcategory": "Texting & Online Dating",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2019,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "331908b3",
+    "onePageSummary": {
+      "elevatorPitch": "Online dating looks like chaotic luck, but underneath the swipes runs a surprisingly clear system of signals, feedback loops, and human psychology. This straight-talk guide reveals how to tune your digital signal, read early patterns, and turn brief online sparks into real-world chemistry.",
+      "coreThesis": "Online dating is not a test of your worth; it is a signaling and filtering system. When you send clear, authentic signals and respond to real patterns instead of fantasy, finding genuine connection becomes simpler and far less exhausting.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Love at First Like: Straight Talk on Online Dating"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "love-sense-the-revolutionary-new-science-of-romantic-relatio",
     "title": "Love Sense: The Revolutionary New Science of Romantic Relationships",
     "author": "Sue Johnson",
@@ -24209,6 +24409,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "modern-romance-an-investigation",
+    "title": "Modern Romance: An Investigation",
+    "author": "Aziz Ansari & Eric Klinenberg",
+    "category": "Dating",
+    "subcategory": "Texting & Online Dating",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "ded6db8c",
+    "onePageSummary": {
+      "elevatorPitch": "Finding love used to happen on your block; today it happens in a crowded global marketplace inside your pocket. This book strips away the illusion of endless options and shows how human impatience, fear of missing out, and digital noise quietly sabotage real connection.",
+      "coreThesis": "Modern technology gave us far more romantic options, but our brains are not wired for an infinite marketplace. Real intimacy still depends on old-fashioned discipline: clear communication, realistic expectations, and the courage to commit to one imperfect person.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Modern Romance: An Investigation"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "mom-s-house-dad-s-house-a-complete-guide-for-parents-who-are",
     "title": "Mom\\u2019s House, Dad\\u2019s House: A Complete Guide for Parents Who Are Separated, Divorced, or Remarried",
     "author": "Isolina Ricci",
@@ -27128,6 +27366,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Leadership & Career",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "play-how-it-shapes-the-brain-opens-the-imagination-and-invigorates-the-soul",
+    "title": "Play: How It Shapes the Brain, Opens the Imagination, and Invigorates the Soul",
+    "author": "Stuart Brown",
+    "category": "Dating",
+    "subcategory": "Date Games & Playful Activities",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2009,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "cd49b9da",
+    "onePageSummary": {
+      "elevatorPitch": "Play is not a frivolous break from real life\\u2014it is your brain's built-in maintenance and innovation engine. When you strip it out of your adult routine, your thinking stiffens, your stress climbs, and your relationships quietly lose their spark.",
+      "coreThesis": "Play is a biologically wired state of flexible, low-stakes exploration that keeps the adult brain adaptable, emotionally resilient, and socially magnetic. Without it, both personal vitality and human connection slowly calcify.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Play: How It Shapes the Brain, Opens the Imagination, and Invigorates the Soul"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -39165,6 +39441,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-couple-s-activity-book-70-interactive-games-to-strengthen-your-relationship",
+    "title": "The Couple's Activity Book: 70 Interactive Games to Strengthen Your Relationship",
+    "author": "Caitlin Thom",
+    "category": "Dating",
+    "subcategory": "Date Games & Playful Activities",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2020,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "68550e52",
+    "onePageSummary": {
+      "elevatorPitch": "Think of this book as a laboratory manual for everyday romance, turning awkward silences and autopilot evenings into tiny experiments in curiosity and connection. With 70 quick, structured activities, it reveals how small shifts in novelty and play can quietly rewire a relationship's daily feedback loops.",
+      "coreThesis": "Strong relationships do not survive on grand occasional gestures alone; they thrive on frequent, low-pressure moments of novelty and curiosity that keep two people discovering each other in real time.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Couple's Activity Book: 70 Interactive Games to Strengthen Your Relationship"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-courage-to-be-disliked",
     "title": "The Courage to Be Disliked",
     "author": "Ichiro Kishimi & Fumitake Koga",
@@ -44482,6 +44796,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-like-switch-an-ex-fbi-agent-s-guide-to-influencing-attracting-and-winning-people-over",
+    "title": "The Like Switch: An Ex-FBI Agent's Guide to Influencing, Attracting, and Winning People Over",
+    "author": "Jack Schafer & Marvin Karlins",
+    "category": "Dating",
+    "subcategory": "Stories & Conversation Starters",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "42a78388",
+    "onePageSummary": {
+      "elevatorPitch": "Flip the hidden switches in the human brain that turn cautious strangers into warm allies, loyal friends, and genuine admirers\\u2014using field-tested psychology from a former FBI behavioral analyst.",
+      "coreThesis": "Likability is not a mysterious personality trait; it is a repeatable biological system driven by safety signals, proximity, and making other people feel good about themselves.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Like Switch: An Ex-FBI Agent's Guide to Influencing, Attracting, and Winning People Over"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-little-book-of-common-sense-investing",
     "title": "The Little Book of Common Sense Investing",
     "author": "John C. Bogle",
@@ -44932,6 +45284,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-message-game-a-guide-to-dating-at-the-touch-of-a-button",
+    "title": "The Message Game: A Guide to Dating at the Touch of a Button",
+    "author": "Ice White",
+    "category": "Dating",
+    "subcategory": "Texting & Online Dating",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2020,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "05ad4f18",
+    "onePageSummary": {
+      "elevatorPitch": "Texting is not a guessing game\\u2014it is a predictable system of attention, timing, and signal clarity. This book pulls back the curtain on why some messages ignite real-world chemistry while others quietly vanish into silence.",
+      "coreThesis": "Digital messaging works best as a low-friction bridge to real-world connection, not as a substitute for a relationship. When you optimize for clarity, brevity, and calm pacing, you replace anxious over-effort with natural momentum.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Message Game: A Guide to Dating at the Touch of a Button"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
