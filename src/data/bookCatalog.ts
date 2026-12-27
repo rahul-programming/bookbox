@@ -175,6 +175,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "coaching-agile-teams": "./books/coachingAgileTeamsExpanded.ts",
   "cognitive-psychology-mind-and-brain": "./books/cognitivePsychologyMindAndBrainExpanded.ts",
   "combo-prospecting-the-powerful-one-two-punch-that-fills-your": "./books/comboProspectingThePowerfulOneTwoPunchThatFillsYourExpanded.ts",
+  "come-as-you-are-the-surprising-new-science-that-will-transform-your-sex-life": "./books/comeAsYouAreTheSurprisingNewScienceThatWillTransformYourSexLifeExpanded.ts",
   "comedy-writing-secrets-the-best-selling-guide-to-writing-funny-and-getting-paid-for-it": "./books/comedyWritingSecretsTheBestSellingGuideToWritingFunnyAndGettingPaidForItExpanded.ts",
   "common-stocks-and-uncommon-profits": "./books/commonStocksAndUncommonProfitsExpanded.ts",
   "company-of-one-why-staying-small-is-the-next-big-thing-for-b": "./books/companyOfOneWhyStayingSmallIsTheNextBigThingForBExpanded.ts",
@@ -561,6 +562,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "mastering-the-requirements-process-getting-requirements-right": "./books/masteringTheRequirementsProcessGettingRequirementsRightExpanded.ts",
   "mastery": "./books/masteryExpanded.ts",
   "mastery-the-keys-to-success-and-long-term-fulfillment": "./books/masteryTheKeysToSuccessAndLongTermFulfillmentExpanded.ts",
+  "mate-become-the-man-women-want": "./books/mateBecomeTheManWomenWantExpanded.ts",
   "mating-in-captivity-unlocking-erotic-intelligence": "./books/matingInCaptivityUnlockingEroticIntelligenceExpanded.ts",
   "measure-what-matters-how-google-bono-and-the-gates-foundatio": "./books/measureWhatMattersHowGoogleBonoAndTheGatesFoundatioExpanded.ts",
   "meditation-instructions-for-intensive-practice": "./books/meditationInstructionsForIntensivePracticeExpanded.ts",
@@ -724,6 +726,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "radical-compassion": "./books/radicalCompassionExpanded.ts",
   "range-why-generalists-triumph-in-a-specialized-world": "./books/rangeWhyGeneralistsTriumphInASpecializedWorldExpanded.ts",
   "rational-recovery": "./books/rationalRecoveryExpanded.ts",
+  "read-people-like-a-book": "./books/readPeopleLikeABookExpanded.ts",
   "reading-the-buddha-s-discourses-in-pali": "./books/readingTheBuddhaSDiscoursesInPaliExpanded.ts",
   "real-happiness-the-power-of-meditation": "./books/realHappinessThePowerOfMeditationExpanded.ts",
   "realizing-the-profound-view": "./books/realizingTheProfoundViewExpanded.ts",
@@ -899,6 +902,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "tell-to-win-connect-persuade-and-triumph-with-the-hidden-power-of-story": "./books/tellToWinConnectPersuadeAndTriumphWithTheHiddenPowerOfStoryExpanded.ts",
   "telling-lies-clues-to-deceit-in-the-marketplace-politics-and": "./books/tellingLiesCluesToDeceitInTheMarketplacePoliticsAndExpanded.ts",
   "ten-arguments-for-deleting-your-social-media-accounts-right-": "./books/tenArgumentsForDeletingYourSocialMediaAccountsRightExpanded.ts",
+  "texting-for-attraction-how-to-build-tension-and-set-up-dates-over-text": "./books/textingForAttractionHowToBuildTensionAndSetUpDatesOverTextExpanded.ts",
   "thank-you-for-arguing": "./books/thankYouForArguingExpanded.ts",
   "thank-you-for-arguing-what-aristotle-lincoln-and-homer-simps": "./books/thankYouForArguingWhatAristotleLincolnAndHomerSimpsExpanded.ts",
   "thanks-for-the-feedback-the-science-and-art-of-receiving-fee": "./books/thanksForTheFeedbackTheScienceAndArtOfReceivingFeeExpanded.ts",
@@ -917,6 +921,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-all-embracing-net-of-views-brahmajala-sutta": "./books/theAllEmbracingNetOfViewsBrahmajalaSuttaExpanded.ts",
   "the-almanack-of-naval-ravikant-a-guide-to-wealth-and-happine": "./books/theAlmanackOfNavalRavikantAGuideToWealthAndHappineExpanded.ts",
   "the-anapanasati-sutta-full-translation-and-notes": "./books/theAnapanasatiSuttaFullTranslationAndNotesExpanded.ts",
+  "the-anatomy-of-love-a-natural-history-of-mating-marriage-and-why-we-stray": "./books/theAnatomyOfLoveANaturalHistoryOfMatingMarriageAndWhyWeStrayExpanded.ts",
   "the-anatomy-of-story-22-steps-to-becoming-a-master-storyteller": "./books/theAnatomyOfStory22StepsToBecomingAMasterStorytellerExpanded.ts",
   "the-anxiety-and-phobia-workbook": "./books/theAnxietyAndPhobiaWorkbookExpanded.ts",
   "the-anxious-generation-how-the-great-rewiring-of-childhood-i": "./books/theAnxiousGenerationHowTheGreatRewiringOfChildhoodIExpanded.ts",
@@ -1032,6 +1037,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-dhammapada-verses-and-stories": "./books/theDhammapadaVersesAndStoriesExpanded.ts",
   "the-dhammapada-with-the-story-of-the-buddha": "./books/theDhammapadaWithTheStoryOfTheBuddhaExpanded.ts",
   "the-diamond-that-cuts-through-illusion": "./books/theDiamondThatCutsThroughIllusionExpanded.ts",
+  "the-dictionary-of-body-language-a-field-guide-to-human-behavior": "./books/theDictionaryOfBodyLanguageAFieldGuideToHumanBehaviorExpanded.ts",
   "the-dip-a-little-book-that-teaches-you-when-to-quit": "./books/theDipALittleBookThatTeachesYouWhenToQuitExpanded.ts",
   "the-direct-path-a-user-guide": "./books/theDirectPathAUserGuideExpanded.ts",
   "the-discourse-on-right-view-sammaditthi-sutta": "./books/theDiscourseOnRightViewSammaditthiSuttaExpanded.ts",
@@ -1373,6 +1379,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "ultralearning": "./books/ultralearningExpanded.ts",
   "uml-for-the-it-business-analyst": "./books/umlForTheItBusinessAnalystExpanded.ts",
   "unconditional-love-and-the-abhidhamma": "./books/unconditionalLoveAndTheAbhidhammaExpanded.ts",
+  "undercover-sex-signals-a-pickup-guide-for-guys": "./books/undercoverSexSignalsAPickupGuideForGuysExpanded.ts",
   "unexpected-freedom-dhamma-reflections": "./books/unexpectedFreedomDhammaReflectionsExpanded.ts",
   "unlearn-your-pain": "./books/unlearnYourPainExpanded.ts",
   "unleash-the-power-of-storytelling": "./books/unleashThePowerOfStorytellingExpanded.ts",
@@ -1422,7 +1429,9 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "who-moved-my-cheese": "./books/whoMovedMyCheeseExpanded.ts",
   "who-s-pulling-your-strings": "./books/whoSPullingYourStringsExpanded.ts",
   "whoever-tells-the-best-story-wins-how-to-use-your-own-stories-to-communicate-with-power-and-impact": "./books/whoeverTellsTheBestStoryWinsHowToUseYourOwnStoriesToCommunicateWithPowerAndImpactExpanded.ts",
+  "why-him-why-her-how-to-find-and-keep-lasting-love": "./books/whyHimWhyHerHowToFindAndKeepLastingLoveExpanded.ts",
   "why-we-get-sick": "./books/whyWeGetSickExpanded.ts",
+  "why-we-love-the-nature-and-chemistry-of-romantic-love": "./books/whyWeLoveTheNatureAndChemistryOfRomanticLoveExpanded.ts",
   "why-we-sleep-unlocking-the-power-of-sleep-and-dreams": "./books/whyWeSleepUnlockingThePowerOfSleepAndDreamsExpanded.ts",
   "will-i-ever-be-good-enough-healing-the-daughters-of-narcissi": "./books/willIEverBeGoodEnoughHealingTheDaughtersOfNarcissiExpanded.ts",
   "willpower-doesn-t-work": "./books/willpowerDoesnTWorkExpanded.ts",
@@ -1440,6 +1449,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "with-good-reason-an-introduction-to-informal-fallacies": "./books/withGoodReasonAnIntroductionToInformalFallaciesExpanded.ts",
   "without-and-within-questions-and-answers-on-theravada-buddhism": "./books/withoutAndWithinQuestionsAndAnswersOnTheravadaBuddhismExpanded.ts",
   "without-conscience-the-disturbing-world-of-the-psychopaths-a": "./books/withoutConscienceTheDisturbingWorldOfThePsychopathsAExpanded.ts",
+  "without-saying-a-word-master-the-science-of-body-language-and-maximize-your-success": "./books/withoutSayingAWordMasterTheScienceOfBodyLanguageAndMaximizeYourSuccessExpanded.ts",
   "words-can-change-your-brain": "./books/wordsCanChangeYourBrainExpanded.ts",
   "words-of-dhamma-practical-meditative-advice": "./books/wordsOfDhammaPracticalMeditativeAdviceExpanded.ts",
   "words-of-truth-a-buddhist-prayer-for-peace": "./books/wordsOfTruthABuddhistPrayerForPeaceExpanded.ts",
@@ -8113,6 +8123,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "come-as-you-are-the-surprising-new-science-that-will-transform-your-sex-life",
+    "title": "Come As You Are: The Surprising New Science That Will Transform Your Sex Life",
+    "author": "Emily Nagoski",
+    "category": "Dating",
+    "subcategory": "Dating Psychology & Mindset",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "363f4097",
+    "onePageSummary": {
+      "elevatorPitch": "You are not broken\\u2014your body is just running on a brilliant, finely tuned set of gas and brake pedals that most people were never taught to drive. Once you spot the hidden wiring behind desire, stress, and pleasure, everything clicks into place.",
+      "coreThesis": "All the parts you need are already there and working normally; the secret to a thriving intimate life is not forcing yourself to fit a narrow template, but creating a context that turns off the brakes and lets your natural wiring respond.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Come As You Are: The Surprising New Science That Will Transform Your Sex Life"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -22776,6 +22824,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "mate-become-the-man-women-want",
+    "title": "Mate: Become the Man Women Want",
+    "author": "Tucker Max & Geoffrey Miller",
+    "category": "Dating",
+    "subcategory": "Dating Psychology & Mindset",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2015,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "03a3810a",
+    "onePageSummary": {
+      "elevatorPitch": "Most dating advice teaches you how to paint over a cracked wall. Mate uses evolutionary biology to show you how to build a sturdy house\\u2014and let the right people notice it naturally.",
+      "coreThesis": "Attraction is not a trick you perform on someone; it is the natural result of building genuine, observable value and putting yourself where the right people can recognize it.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Mate: Become the Man Women Want"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "mating-in-captivity-unlocking-erotic-intelligence",
     "title": "Mating in Captivity: Unlocking Erotic Intelligence",
     "author": "Esther Perel",
@@ -28960,6 +29046,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Productivity",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "read-people-like-a-book",
+    "title": "Read People Like a Book",
+    "author": "Patrick King",
+    "category": "Dating",
+    "subcategory": "Body Language & Social Calibration",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2020,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "e7c7c494",
+    "onePageSummary": {
+      "elevatorPitch": "Every human interaction is a live broadcast of hidden signals\\u2014most people only hear the audio while missing the entire video feed. This book hands you the decoder ring for reading motivations, body language, voice, and truth beneath everyday conversation.",
+      "coreThesis": "People constantly broadcast their true intentions, feelings, and fears through patterns of motivation, body language, voice, and word choice. When you compare those signals against a person's normal baseline\\u2014and look for clusters rather than single clues\\u2014human behavior becomes remarkably readable.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Read People Like a Book"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -35606,6 +35730,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "texting-for-attraction-how-to-build-tension-and-set-up-dates-over-text",
+    "title": "Texting for Attraction: How to Build Tension and Set Up Dates Over Text",
+    "author": "Bobby Rio",
+    "category": "Dating",
+    "subcategory": "Texting & Online Dating",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2012,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "dcf85d77",
+    "onePageSummary": {
+      "elevatorPitch": "Most text conversations don't die from a lack of interest\\u2014they starve in a predictable loop of dull questions. This book reveals the hidden psychological mechanics that turn flat, forgettable messages into lively exchanges that naturally lead to real-world dates.",
+      "coreThesis": "Texting is not a substitute for a relationship; it is a momentum bridge. When you combine emotional sparks, specific personal callbacks, and crisp timing, a few simple messages accomplish what hours of small talk never can.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Texting for Attraction: How to Build Tension and Set Up Dates Over Text"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "thank-you-for-arguing",
     "title": "Thank You for Arguing",
     "author": "Jay Heinrichs",
@@ -36285,6 +36447,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-anatomy-of-love-a-natural-history-of-mating-marriage-and-why-we-stray",
+    "title": "The Anatomy of Love: A Natural History of Mating, Marriage, and Why We Stray",
+    "author": "Helen Fisher",
+    "category": "Dating",
+    "subcategory": "Dating Psychology & Mindset",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 80,
+    "publishedYear": 1992,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "983531fc",
+    "onePageSummary": {
+      "elevatorPitch": "Love is not a modern invention or a lucky accident\\u2014it is an ancient river carving its way through every human heart. Helen Fisher reveals why we fall, why we cling, why we drift, and how we can love with clearer eyes and gentler hands.",
+      "coreThesis": "Human beings are built to crave both deep, lasting attachment and the thrilling pull of novelty. When we understand the natural seasons of desire, we stop mistaking our longing for a flaw and start tending our relationships with wisdom.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Anatomy of Love: A Natural History of Mating, Marriage, and Why We Stray"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -40652,6 +40852,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Spirituality",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-dictionary-of-body-language-a-field-guide-to-human-behavior",
+    "title": "The Dictionary of Body Language: A Field Guide to Human Behavior",
+    "author": "Joe Navarro",
+    "category": "Dating",
+    "subcategory": "Body Language & Social Calibration",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 75,
+    "publishedYear": 2018,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "aeaf76c7",
+    "onePageSummary": {
+      "elevatorPitch": "Humans broadcast their true comfort, curiosity, and stress through hundreds of tiny physical signals every minute. This head-to-toe field guide turns those silent movements into a clear, readable map.",
+      "coreThesis": "The body constantly reports comfort and discomfort in real time, and noticing those shifts gives you honest, actionable feedback that words alone often hide.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Dictionary of Body Language: A Field Guide to Human Behavior"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -53602,6 +53840,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "undercover-sex-signals-a-pickup-guide-for-guys",
+    "title": "Undercover Sex Signals: A Pickup Guide for Guys",
+    "author": "Leil Lowndes",
+    "category": "Dating",
+    "subcategory": "Body Language & Social Calibration",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 60,
+    "publishedYear": 2001,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "2d4da8ba",
+    "onePageSummary": {
+      "elevatorPitch": "What if romance isn't a guessing game at all, but a silent radio broadcast happening right across the room? Leil Lowndes decodes the hidden biology of female body language so you can stop missing obvious green lights and start reading attraction like a seasoned naturalist.",
+      "coreThesis": "Attraction is rarely invisible; it is broadcast constantly through clusters of subtle, instinctual body-language cues that invite an approach without risking direct rejection. When you learn to read the pattern in real time, social confidence becomes a matter of observation rather than bravado.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Undercover Sex Signals: A Pickup Guide for Guys"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "unexpected-freedom-dhamma-reflections",
     "title": "Unexpected Freedom: Dhamma Reflections",
     "author": "Ajahn Munindo",
@@ -55464,6 +55740,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "why-him-why-her-how-to-find-and-keep-lasting-love",
+    "title": "Why Him? Why Her?: How to Find and Keep Lasting Love",
+    "author": "Helen Fisher",
+    "category": "Dating",
+    "subcategory": "Dating Psychology & Mindset",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 55,
+    "publishedYear": 2009,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "b74b95c1",
+    "onePageSummary": {
+      "elevatorPitch": "Romantic chemistry isn't magic or blind luck\\u2014it's a hidden conversation between four brain chemicals. Once you learn the dialect your mind speaks, you stop guessing why you click with certain people and start building love that actually lasts.",
+      "coreThesis": "We don't fall in love randomly; our brain chemistry quietly sorts people into complementary patterns. Knowing your own chemical blend\\u2014and your partner's\\u2014turns confusing relationship friction into a practical roadmap for lasting connection.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Why Him? Why Her?: How to Find and Keep Lasting Love"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "why-we-get-sick",
     "title": "Why We Get Sick",
     "author": "Benjamin Bikman",
@@ -55497,6 +55811,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Finance",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "why-we-love-the-nature-and-chemistry-of-romantic-love",
+    "title": "Why We Love: The Nature and Chemistry of Romantic Love",
+    "author": "Helen Fisher",
+    "category": "Dating",
+    "subcategory": "Dating Psychology & Mindset",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2004,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "0fa84d50",
+    "onePageSummary": {
+      "elevatorPitch": "Romantic love isn't a poetic accident or a temporary mood\\u2014it is a hardwired survival drive as powerful as hunger or thirst. Using real brain scans, Helen Fisher cracks open the hidden chemistry that makes you obsess over someone, fight to keep them, and ache when they leave.",
+      "coreThesis": "Romantic love is a deeply evolved, dopamine-driven brain system\\u2014not just an emotion\\u2014designed to focus our mating energy on one partner and keep human pairs together.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Why We Love: The Nature and Chemistry of Romantic Love"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -56143,6 +56495,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Psychology",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "without-saying-a-word-master-the-science-of-body-language-and-maximize-your-success",
+    "title": "Without Saying a Word: Master the Science of Body Language and Maximize Your Success",
+    "author": "Kasia Wezowski & Patryk Wezowski",
+    "category": "Dating",
+    "subcategory": "Body Language & Social Calibration",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2018,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "d0bf0424",
+    "onePageSummary": {
+      "elevatorPitch": "People can edit their words on the fly, yet their nervous system broadcasts the unedited transcript through posture, gaze, and split-second facial flashes. This book hands you a practical field guide to reading\\u2014and projecting\\u2014the silent signals running every human interaction.",
+      "coreThesis": "Body language is a reliable, real-time feedback system when you stop chasing single gestures and start reading baselines, clusters, and context together. Once you align your own silent signals with genuine confidence and warmth, you influence every room before you say a word.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Without Saying a Word: Master the Science of Body Language and Maximize Your Success"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
