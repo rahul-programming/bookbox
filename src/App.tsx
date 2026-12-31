@@ -528,7 +528,13 @@ export function App() {
   }, [books, progressMap]);
 
   const completedCount = React.useMemo(() => {
-    return books.filter(b => progressMap[b.id]?.isCompleted).length;
+    return books.filter(b => {
+      const p = progressMap[b.id];
+      if (!p) return false;
+      const totalBlinks = b.totalChapters || b.blinks?.length || 0;
+      const completedBlinks = p.completedBlinkIds?.length ?? 0;
+      return p.isCompleted || (totalBlinks > 0 && completedBlinks === totalBlinks);
+    }).length;
   }, [books, progressMap]);
 
   if (!isReady) {

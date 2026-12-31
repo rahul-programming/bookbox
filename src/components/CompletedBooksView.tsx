@@ -27,7 +27,13 @@ export const CompletedBooksView: React.FC<CompletedBooksViewProps> = ({
 
   const completedBooks = React.useMemo(() => {
     return books
-      .filter(b => progressMap[b.id]?.isCompleted)
+      .filter(b => {
+        const p = progressMap[b.id];
+        if (!p) return false;
+        const totalBlinks = b.totalChapters || b.blinks?.length || 0;
+        const completedBlinks = p.completedBlinkIds?.length ?? 0;
+        return p.isCompleted || (totalBlinks > 0 && completedBlinks === totalBlinks);
+      })
       .sort((a, b) => (progressMap[b.id]?.lastReadTimestamp || 0) - (progressMap[a.id]?.lastReadTimestamp || 0));
   }, [books, progressMap]);
 
