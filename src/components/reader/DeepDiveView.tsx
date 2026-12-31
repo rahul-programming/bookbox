@@ -95,7 +95,7 @@ export const DeepDiveView: React.FC<DeepDiveViewProps> = ({
       
       {/* Sidebar Table of Contents */}
       <aside className="lg:col-span-1 space-y-4">
-        <div className="sticky top-24 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 p-4 shadow-xs">
+        <div className="lg:sticky lg:top-24 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 p-4 shadow-xs">
           <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">
             <ListOrdered className="w-4 h-4 text-blue-500" />
             <span>Field Guide</span>

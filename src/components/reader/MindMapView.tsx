@@ -1146,7 +1146,7 @@ export const MindMapView: React.FC<MindMapViewProps> = ({ book, onStartAudio, fo
         {/* Selected Node Detailed Inspector - Hidden in Fullscreen */}
         {!isFullscreen && (
           <div className="lg:col-span-1">
-            <div className="sticky top-20 p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 shadow-xs space-y-4">
+            <div className="lg:sticky lg:top-20 p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 shadow-xs space-y-4">
               
               <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-700/60">
                 <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">

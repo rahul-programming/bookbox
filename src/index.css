@@ -46,9 +46,15 @@ html, body {
   max-width: 100%;
   width: 100%;
   position: relative;
-  scroll-padding-top: 130px;
+  scroll-padding-top: 16px;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+}
+
+@media (min-width: 768px) {
+  html, body {
+    scroll-padding-top: 130px;
+  }
 }
 
 body {
