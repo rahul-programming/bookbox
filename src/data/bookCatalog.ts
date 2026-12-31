@@ -161,6 +161,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "business-analysis": "./books/businessAnalysisExpanded.ts",
   "business-analysis-for-practitioners-a-practice-guide": "./books/businessAnalysisForPractitionersAPracticeGuideExpanded.ts",
   "business-analysis-techniques-99-essential-tools-for-success": "./books/businessAnalysisTechniques99EssentialToolsForSuccessExpanded.ts",
+  "calling-in-the-one-7-weeks-to-attract-the-love-of-your-life": "./books/callingInTheOne7WeeksToAttractTheLoveOfYourLifeExpanded.ts",
   "can-t-hurt-me-master-your-mind-and-defy-the-odds": "./books/canTHurtMeMasterYourMindAndDefyTheOddsExpanded.ts",
   "captivate-the-science-of-succeeding-with-people": "./books/captivateTheScienceOfSucceedingWithPeopleExpanded.ts",
   "central-conception-of-buddhism-and-meaning-of-dharma": "./books/centralConceptionOfBuddhismAndMeaningOfDharmaExpanded.ts",
@@ -402,6 +403,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "how-big-things-get-done": "./books/howBigThingsGetDoneExpanded.ts",
   "how-not-to-be-wrong-the-power-of-mathematical-thinking": "./books/howNotToBeWrongThePowerOfMathematicalThinkingExpanded.ts",
   "how-to-be-a-stoic": "./books/howToBeAStoicExpanded.ts",
+  "how-to-be-an-adult-in-relationships-the-five-keys-to-mindful-loving": "./books/howToBeAnAdultInRelationshipsTheFiveKeysToMindfulLovingExpanded.ts",
   "how-to-be-yourself-quiet-your-inner-critic-and-rise-above-social-anxiety": "./books/howToBeYourselfQuietYourInnerCriticAndRiseAboveSocialAnxietyExpanded.ts",
   "how-to-break-up-with-your-phone": "./books/howToBreakUpWithYourPhoneExpanded.ts",
   "how-to-change-your-mind-what-the-new-science-of-psychedelics": "./books/howToChangeYourMindWhatTheNewScienceOfPsychedelicsExpanded.ts",
@@ -523,6 +525,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "lost-connections-uncovering-the-real-causes-of-depression": "./books/lostConnectionsUncoveringTheRealCausesOfDepressionExpanded.ts",
   "louder-than-words-take-your-career-from-average-to-exception": "./books/louderThanWordsTakeYourCareerFromAverageToExceptionExpanded.ts",
   "love-at-first-like-straight-talk-on-online-dating": "./books/loveAtFirstLikeStraightTalkOnOnlineDatingExpanded.ts",
+  "love-is-not-enough-smart-solutions-for-couples": "./books/loveIsNotEnoughSmartSolutionsForCouplesExpanded.ts",
   "love-sense-the-revolutionary-new-science-of-romantic-relatio": "./books/loveSenseTheRevolutionaryNewScienceOfRomanticRelatioExpanded.ts",
   "loving-kindness-in-plain-english": "./books/lovingKindnessInPlainEnglishExpanded.ts",
   "lovingkindness-the-revolutionary-art-of-happiness": "./books/lovingkindnessTheRevolutionaryArtOfHappinessExpanded.ts",
@@ -939,6 +942,7 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-art-of-happiness-at-work": "./books/theArtOfHappinessAtWorkExpanded.ts",
   "the-art-of-happiness-in-a-troubled-world": "./books/theArtOfHappinessInATroubledWorldExpanded.ts",
   "the-art-of-living-vipassana-meditation": "./books/theArtOfLivingVipassanaMeditationExpanded.ts",
+  "the-art-of-loving": "./books/theArtOfLovingExpanded.ts",
   "the-art-of-memoir": "./books/theArtOfMemoirExpanded.ts",
   "the-art-of-note-taking": "./books/theArtOfNoteTakingExpanded.ts",
   "the-art-of-persuasion": "./books/theArtOfPersuasionExpanded.ts",
@@ -1242,9 +1246,11 @@ export const BOOK_LOADER_MAP: Record<string, string> = {
   "the-righteous-mind-why-good-people-are-divided-by-politics-a": "./books/theRighteousMindWhyGoodPeopleAreDividedByPoliticsAExpanded.ts",
   "the-road-to-inner-freedom": "./books/theRoadToInnerFreedomExpanded.ts",
   "the-roots-of-good-and-evil": "./books/theRootsOfGoodAndEvilExpanded.ts",
+  "the-rules-of-love-a-personal-code-for-happier-more-fulfilling-relationships": "./books/theRulesOfLoveAPersonalCodeForHappierMoreFulfillingRelationshipsExpanded.ts",
   "the-saas-sales-method-sales-as-a-science": "./books/theSaasSalesMethodSalesAsAScienceExpanded.ts",
   "the-sales-acceleration-formula-using-data-technology-and-inb": "./books/theSalesAccelerationFormulaUsingDataTechnologyAndInbExpanded.ts",
   "the-sandler-rules-49-timeless-selling-principles": "./books/theSandlerRules49TimelessSellingPrinciplesExpanded.ts",
+  "the-science-of-happily-ever-after-what-really-matters-in-the-quest-for-enduring-love": "./books/theScienceOfHappilyEverAfterWhatReallyMattersInTheQuestForEnduringLoveExpanded.ts",
   "the-science-of-storytelling-why-stories-make-us-human-and-how-to-tell-them-better": "./books/theScienceOfStorytellingWhyStoriesMakeUsHumanAndHowToTellThemBetterExpanded.ts",
   "the-scout-mindset": "./books/theScoutMindsetExpanded.ts",
   "the-scrum-guide": "./books/theScrumGuideExpanded.ts",
@@ -7592,6 +7598,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Project Management & Agile",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "calling-in-the-one-7-weeks-to-attract-the-love-of-your-life",
+    "title": "Calling in 'The One': 7 Weeks to Attract the Love of Your Life",
+    "author": "Katherine Woodward Thomas",
+    "category": "Dating",
+    "subcategory": "Building Connection & Chemistry",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2004,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "a456aeb0",
+    "onePageSummary": {
+      "elevatorPitch": "What if finding the right partner works less like a lottery ticket and more like preparing the soil of an ecosystem? This 7-week program reveals the hidden psychological feedback loops that keep people stuck in the same dating cycles\\u2014and shows how to reset the system from the inside out.",
+      "coreThesis": "You do not attract what you simply wish for; you attract what your deepest beliefs, habits, and daily patterns are built to receive. When you systematically clear the past and upgrade your inner operating system, healthy love becomes a natural fit rather than a lucky accident.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Calling in 'The One': 7 Weeks to Attract the Love of Your Life"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
@@ -16747,6 +16791,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "how-to-be-an-adult-in-relationships-the-five-keys-to-mindful-loving",
+    "title": "How to Be an Adult in Relationships: The Five Keys to Mindful Loving",
+    "author": "David Richo",
+    "category": "Dating",
+    "subcategory": "Building Connection & Chemistry",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 2002,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "4b136557",
+    "onePageSummary": {
+      "elevatorPitch": "Most people think chemistry is magic, but David Richo shows it runs on hidden emotional wiring. Discover the five simple daily nutrients that turn unpredictable sparks into steady, resilient love.",
+      "coreThesis": "Adult love thrives when we stop trying to fix old emotional shortages through our partners and instead practice five daily habits\\u2014Attention, Acceptance, Appreciation, Affection, and Allowing\\u2014with clear eyes and open honesty.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "How to Be an Adult in Relationships: The Five Keys to Mindful Loving"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "how-to-be-yourself-quiet-your-inner-critic-and-rise-above-social-anxiety",
     "title": "How to Be Yourself: Quiet Your Inner Critic and Rise Above Social Anxiety",
     "author": "Ellen Hendriksen",
@@ -21330,6 +21412,44 @@ export const BOOK_CATALOG: Book[] = [
     "mindMap": {
       "id": "root",
       "label": "Love at First Like: Straight Talk on Online Dating"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "love-is-not-enough-smart-solutions-for-couples",
+    "title": "Love Is Not Enough: Smart Solutions for Couples",
+    "author": "Aaron T. Beck",
+    "category": "Dating",
+    "subcategory": "Building Connection & Chemistry",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 85,
+    "publishedYear": 1988,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "aa2b459b",
+    "onePageSummary": {
+      "elevatorPitch": "Two smart, loving people can still drive their relationship off the road if they trust every automatic story their minds invent. Aaron T. Beck pulls back the hood on couples' fights to show the hidden mental wiring behind everyday misunderstandings\\u2014and gives you simple tools to rewire it.",
+      "coreThesis": "Strong feelings cannot protect a relationship from faulty interpretations. Lasting closeness depends on spotting cognitive distortions early, checking assumptions out loud, and treating recurring friction as a solvable system problem.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "Love Is Not Enough: Smart Solutions for Couples"
     },
     "reflectionExercises": [],
     "actionItems": [],
@@ -37136,6 +37256,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-art-of-loving",
+    "title": "The Art of Loving",
+    "author": "Erich Fromm",
+    "category": "Dating",
+    "subcategory": "Building Connection & Chemistry",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 45,
+    "publishedYear": 1956,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "d260e5c7",
+    "onePageSummary": {
+      "elevatorPitch": "What if romance fails not because you picked the wrong person, but because nobody ever taught you how love actually works? Erich Fromm flips the script on dating, revealing love as a trainable skill governed by hidden psychological mechanics\\u2014not a lucky lightning strike.",
+      "coreThesis": "Love is not a feeling you stumble into or a prize you earn; it is an active skill of care, responsibility, respect, and knowledge that anyone can build through steady daily practice.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Art of Loving"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-art-of-memoir",
     "title": "The Art of Memoir",
     "author": "Mary Karr",
@@ -48641,6 +48799,44 @@ export const BOOK_CATALOG: Book[] = [
     ]
   },
   {
+    "id": "the-rules-of-love-a-personal-code-for-happier-more-fulfilling-relationships",
+    "title": "The Rules of Love: A Personal Code for Happier, More Fulfilling Relationships",
+    "author": "Richard Templar",
+    "category": "Dating",
+    "subcategory": "Modern Dating & Relationships",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 500,
+    "publishedYear": 2008,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "6ab63d60",
+    "onePageSummary": {
+      "elevatorPitch": "Think of relationships like a thriving ecosystem rather than a lucky accident: small, repeatable daily habits quietly shape whether connection compounds or decays. Richard Templar distills 100 crisp, observable rules that turn the messy mechanics of love, family, and friendship into a practical personal code.",
+      "coreThesis": "Lasting love is not built by rare grand gestures or finding a flawless person, but by running a steady, generous set of everyday habits that create trust and keep small frictions from compounding.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Rules of Love: A Personal Code for Happier, More Fulfilling Relationships"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
     "id": "the-saas-sales-method-sales-as-a-science",
     "title": "The SaaS Sales Method: Sales as a Science",
     "author": "Jacco van der Kooij & Fernando Pizarro",
@@ -48750,6 +48946,44 @@ export const BOOK_CATALOG: Book[] = [
     "performancePieces": [],
     "tags": [
       "Sales & Persuasion",
+      "Strategy",
+      "Mental Models"
+    ]
+  },
+  {
+    "id": "the-science-of-happily-ever-after-what-really-matters-in-the-quest-for-enduring-love",
+    "title": "The Science of Happily Ever After: What Really Matters in the Quest for Enduring Love",
+    "author": "Ty Tashiro",
+    "category": "Dating",
+    "subcategory": "Building Connection & Chemistry",
+    "bookFormat": "standard",
+    "coverColor": "from-slate-900 to-indigo-950",
+    "coverEmoji": "\ud83d\udcd6",
+    "coverImageUrl": "",
+    "readingTimeMinutes": 50,
+    "publishedYear": 2014,
+    "totalChapters": 10,
+    "isLoaded": false,
+    "contentVersion": "c6535bae",
+    "onePageSummary": {
+      "elevatorPitch": "What if finding lasting love isn't a mystery of fate, but a fascinating math and psychology problem hidden in plain sight? Ty Tashiro pulls back the curtain on decades of relationship research to show that you only get about three core wishes in a partner\\u2014and picking the right three changes everything.",
+      "coreThesis": "Lasting love depends less on finding a mythical soulmate and more on using your limited dating wishes wisely\\u2014prioritizing traits that reliably predict long-term happiness over traits that only dazzle early on.",
+      "keyPillars": [],
+      "strengths": [],
+      "blindSpotsAndCounterarguments": []
+    },
+    "blinks": [],
+    "mindMap": {
+      "id": "root",
+      "label": "The Science of Happily Ever After: What Really Matters in the Quest for Enduring Love"
+    },
+    "reflectionExercises": [],
+    "actionItems": [],
+    "stories": [],
+    "ideaCards": [],
+    "performancePieces": [],
+    "tags": [
+      "Dating",
       "Strategy",
       "Mental Models"
     ]
