@@ -16,6 +16,7 @@ import { NavigationTabs, MainTab } from './components/NavigationTabs';
 import { LibraryView } from './components/LibraryView';
 import { FavoritesView } from './components/FavoritesView';
 import { CurrentlyReadingView } from './components/CurrentlyReadingView';
+import { CompletedBooksView } from './components/CompletedBooksView';
 import { IdeaFeedView } from './components/IdeaFeedView';
 import { StashBoardsView } from './components/StashBoardsView';
 import { HabitGrowthView } from './components/HabitGrowthView';
@@ -526,6 +527,10 @@ export function App() {
     }).length;
   }, [books, progressMap]);
 
+  const completedCount = React.useMemo(() => {
+    return books.filter(b => progressMap[b.id]?.isCompleted).length;
+  }, [books, progressMap]);
+
   if (!isReady) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-50 dark:bg-slate-900 text-slate-500 font-medium text-sm">
@@ -584,6 +589,7 @@ export function App() {
             stashedCount={stashedCount}
             favoritesCount={favoritesCount}
             readingCount={readingCount}
+            completedCount={completedCount}
           />
 
           {/* Active Tab Screen */}
@@ -612,6 +618,17 @@ export function App() {
 
             {activeTab === 'reading' && (
               <CurrentlyReadingView
+                books={books}
+                progressMap={progressMap}
+                onSelectBook={handleSelectBook}
+                onToggleFavorite={handleToggleFavorite}
+                onToggleCurrentlyReading={handleToggleCurrentlyReading}
+                onBrowseLibrary={() => handleTabChange('library')}
+              />
+            )}
+
+            {activeTab === 'completed' && (
+              <CompletedBooksView
                 books={books}
                 progressMap={progressMap}
                 onSelectBook={handleSelectBook}

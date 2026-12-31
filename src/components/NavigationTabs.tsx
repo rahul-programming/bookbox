@@ -1,7 +1,7 @@
 import React from 'react';
-import { BookMarked, Heart, BookOpen, Lightbulb, FolderKanban, Award } from 'lucide-react';
+import { BookMarked, Heart, BookOpen, CheckCircle2, Lightbulb, FolderKanban, Award } from 'lucide-react';
 
-export type MainTab = 'library' | 'favorites' | 'reading' | 'ideas' | 'stashes' | 'growth';
+export type MainTab = 'library' | 'favorites' | 'reading' | 'completed' | 'ideas' | 'stashes' | 'growth';
 
 interface NavigationTabsProps {
   activeTab: MainTab;
@@ -9,6 +9,7 @@ interface NavigationTabsProps {
   stashedCount?: number;
   favoritesCount?: number;
   readingCount?: number;
+  completedCount?: number;
 }
 
 export const NavigationTabs: React.FC<NavigationTabsProps> = ({
@@ -16,7 +17,8 @@ export const NavigationTabs: React.FC<NavigationTabsProps> = ({
   onTabChange,
   stashedCount = 0,
   favoritesCount = 0,
-  readingCount = 0
+  readingCount = 0,
+  completedCount = 0
 }) => {
   const tabs = [
     {
@@ -38,6 +40,13 @@ export const NavigationTabs: React.FC<NavigationTabsProps> = ({
       sublabel: 'In Progress',
       icon: BookOpen,
       badge: readingCount > 0 ? readingCount : undefined
+    },
+    {
+      id: 'completed' as MainTab,
+      label: 'Completed',
+      sublabel: 'Finished Books',
+      icon: CheckCircle2,
+      badge: completedCount > 0 ? completedCount : undefined
     },
     {
       id: 'ideas' as MainTab,
