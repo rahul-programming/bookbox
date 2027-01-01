@@ -40,6 +40,16 @@ export const DeepDiveView: React.FC<DeepDiveViewProps> = ({
   });
   const [exerciseAnswers, setExerciseAnswers] = useState<Record<string, string>>({});
   const [savedStatus, setSavedStatus] = useState<Record<string, boolean>>({});
+  const [isFieldGuideOpen, setIsFieldGuideOpen] = useState(true);
+
+  const activeSectionLabel =
+    activeSection === 'one-page'
+      ? '1-Page Fast Track'
+      : activeSection === 'chapters'
+      ? `Chapters (${book.blinks.length})`
+      : activeSection === 'stories'
+      ? `Real-World Stories (${book.stories?.length || 0})`
+      : `Action Lab (${book.reflectionExercises.length})`;
 
   useEffect(() => {
     // Load user's saved reflection answers from Dexie
@@ -93,15 +103,37 @@ export const DeepDiveView: React.FC<DeepDiveViewProps> = ({
   return (
     <div className="max-w-5xl mx-auto pt-6 sm:pt-8 pb-20 grid grid-cols-1 lg:grid-cols-4 gap-8 w-full max-w-full overflow-x-hidden">
       
-      {/* Sidebar Table of Contents */}
-      <aside className="lg:col-span-1 space-y-4">
-        <div className="lg:sticky lg:top-24 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 p-4 shadow-xs">
-          <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">
-            <ListOrdered className="w-4 h-4 text-blue-500" />
-            <span>Field Guide</span>
-          </div>
+      {/* Sidebar Table of Contents (collapsible) */}
+      <aside className={`${isFieldGuideOpen ? 'lg:col-span-1' : 'lg:col-span-4'} space-y-4`}>
+        <div className="lg:sticky lg:top-24 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 p-3.5 sm:p-4 shadow-xs">
+          <button
+            type="button"
+            onClick={() => setIsFieldGuideOpen(prev => !prev)}
+            className="w-full flex items-center justify-between gap-2 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 cursor-pointer"
+            aria-expanded={isFieldGuideOpen}
+            aria-label={isFieldGuideOpen ? 'Hide Field Guide' : 'Show Field Guide'}
+          >
+            <div className="flex items-center space-x-2 min-w-0">
+              <ListOrdered className="w-4 h-4 text-blue-500 shrink-0" />
+              <span>Field Guide</span>
+              {!isFieldGuideOpen && (
+                <span className="normal-case font-medium text-slate-600 dark:text-slate-300 truncate">
+                  · {activeSectionLabel}
+                </span>
+              )}
+            </div>
+            <span className="inline-flex items-center space-x-1 text-[11px] font-semibold normal-case text-blue-600 dark:text-blue-400 shrink-0">
+              <span>{isFieldGuideOpen ? 'Hide' : 'Show'}</span>
+              {isFieldGuideOpen ? (
+                <ChevronDown className="w-4 h-4" />
+              ) : (
+                <ChevronRight className="w-4 h-4" />
+              )}
+            </span>
+          </button>
 
-          <nav className="space-y-1">
+          {isFieldGuideOpen && (
+          <nav className="space-y-1 mt-3">
             <button
               onClick={() => setActiveSection('one-page')}
               className={`w-full flex items-center space-x-2.5 px-3 py-2 rounded-xl text-xs font-medium transition text-left ${
@@ -150,11 +182,12 @@ export const DeepDiveView: React.FC<DeepDiveViewProps> = ({
               <span>Action Lab ({book.reflectionExercises.length})</span>
             </button>
           </nav>
+          )}
         </div>
       </aside>
 
       {/* Main Content Area */}
-      <main className="lg:col-span-3 space-y-6 sm:space-y-8 min-w-0 break-words">
+      <main className={`${isFieldGuideOpen ? 'lg:col-span-3' : 'lg:col-span-4'} space-y-6 sm:space-y-8 min-w-0 break-words`}>
         
         {/* Section 1: The Expanded 1-Page Summary */}
         {activeSection === 'one-page' && (
