@@ -196,7 +196,8 @@ export const IdeaCardsView: React.FC<IdeaCardsViewProps> = ({
               className="h-[390px] sm:h-[410px] perspective-1000"
             >
               <div 
-                className={`relative w-full h-full transition-transform duration-500 transform-style-3d rounded-2xl shadow-sm border bg-white dark:bg-slate-800/90 ${
+                onClick={() => toggleFlip(idea.id)}
+                className={`relative w-full h-full transition-transform duration-500 transform-style-3d rounded-2xl shadow-sm border bg-white dark:bg-slate-800/90 cursor-pointer ${
                   isCardAudioActive 
                     ? 'ring-2 ring-blue-500 border-blue-400 dark:border-blue-500 shadow-lg' 
                     : 'border-slate-200/80 dark:border-slate-700/80'
@@ -283,7 +284,10 @@ export const IdeaCardsView: React.FC<IdeaCardsViewProps> = ({
                     </div>
 
                     <button
-                      onClick={() => toggleFlip(idea.id)}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        toggleFlip(idea.id);
+                      }}
                       className="flex items-center space-x-1 text-xs font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-700 transition cursor-pointer"
                     >
                       <span>Details</span>
@@ -309,7 +313,10 @@ export const IdeaCardsView: React.FC<IdeaCardsViewProps> = ({
                         <Volume2 className="w-3.5 h-3.5" />
                       </button>
                       <button
-                        onClick={() => toggleFlip(idea.id)}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          toggleFlip(idea.id);
+                        }}
                         className="p-1.5 rounded-lg border border-purple-200 dark:border-purple-800 hover:bg-purple-100 dark:hover:bg-purple-950 text-purple-600 dark:text-purple-400 transition cursor-pointer"
                         title="Back to Card"
                       >
@@ -351,7 +358,10 @@ export const IdeaCardsView: React.FC<IdeaCardsViewProps> = ({
                     </span>
 
                     <button
-                      onClick={() => toggleFlip(idea.id)}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        toggleFlip(idea.id);
+                      }}
                       className="flex items-center space-x-1 text-xs font-semibold text-purple-600 dark:text-purple-400 hover:text-purple-700 transition cursor-pointer"
                     >
                       <RotateCw className="w-3.5 h-3.5" />

@@ -151,7 +151,8 @@ export const IdeaFeedView: React.FC<IdeaFeedViewProps> = ({ onSelectBook, onOpen
             return (
               <div key={idea.id} className="h-[390px] sm:h-[410px] perspective-1000">
                 <div
-                  className={`relative w-full h-full transition-transform duration-500 transform-style-3d rounded-2xl shadow-xs hover:shadow-md border border-slate-200/80 dark:border-slate-700/80 bg-white dark:bg-slate-800 ${
+                  onClick={() => toggleFlip(idea.id)}
+                  className={`relative w-full h-full transition-transform duration-500 transform-style-3d rounded-2xl shadow-xs hover:shadow-md border border-slate-200/80 dark:border-slate-700/80 bg-white dark:bg-slate-800 cursor-pointer ${
                     isFlipped ? 'rotate-y-180' : ''
                   }`}
                 >
@@ -223,7 +224,10 @@ export const IdeaFeedView: React.FC<IdeaFeedViewProps> = ({ onSelectBook, onOpen
                     {/* Bottom: Book Link & Flip button */}
                     <div className="pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between shrink-0">
                       <button
-                        onClick={() => handleOpenBook(idea.bookId)}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          handleOpenBook(idea.bookId);
+                        }}
                         className="flex items-center space-x-1 text-[11px] font-semibold text-slate-500 dark:text-slate-400 hover:text-blue-600 transition truncate max-w-[65%] cursor-pointer"
                       >
                         <BookOpen className="w-3 h-3 shrink-0" />
@@ -231,7 +235,10 @@ export const IdeaFeedView: React.FC<IdeaFeedViewProps> = ({ onSelectBook, onOpen
                       </button>
 
                       <button
-                        onClick={() => toggleFlip(idea.id)}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          toggleFlip(idea.id);
+                        }}
                         className="flex items-center space-x-1 text-xs font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-700 transition cursor-pointer"
                       >
                         <span>Details</span>
@@ -248,7 +255,10 @@ export const IdeaFeedView: React.FC<IdeaFeedViewProps> = ({ onSelectBook, onOpen
                         Action Heuristic & Source
                       </span>
                       <button
-                        onClick={() => toggleFlip(idea.id)}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          toggleFlip(idea.id);
+                        }}
                         className="p-1.5 rounded-lg border border-purple-200 dark:border-purple-800 hover:bg-purple-100 dark:hover:bg-purple-950 text-purple-600 dark:text-purple-400 transition cursor-pointer"
                         title="Back to Card"
                       >
@@ -285,7 +295,10 @@ export const IdeaFeedView: React.FC<IdeaFeedViewProps> = ({ onSelectBook, onOpen
                     {/* Bottom Footer */}
                     <div className="pt-2 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between shrink-0">
                       <button
-                        onClick={() => onOpenStashModal(idea)}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onOpenStashModal(idea);
+                        }}
                         className="flex items-center space-x-1 text-xs font-semibold text-amber-600 dark:text-amber-400 cursor-pointer"
                       >
                         <Bookmark className="w-3.5 h-3.5" />
@@ -293,7 +306,10 @@ export const IdeaFeedView: React.FC<IdeaFeedViewProps> = ({ onSelectBook, onOpen
                       </button>
 
                       <button
-                        onClick={() => toggleFlip(idea.id)}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          toggleFlip(idea.id);
+                        }}
                         className="flex items-center space-x-1 text-xs font-semibold text-purple-600 dark:text-purple-400 hover:text-purple-700 transition cursor-pointer"
                       >
                         <RotateCw className="w-3.5 h-3.5" />
