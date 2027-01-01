@@ -357,7 +357,16 @@ export function App() {
 
   // Load theme and initialize database
   useEffect(() => {
-    const savedTheme = (localStorage.getItem('bookbox_theme') as ThemeMode) || 'light';
+    const rawSavedTheme = localStorage.getItem('bookbox_theme');
+    const savedTheme: ThemeMode =
+      rawSavedTheme === 'sepia'
+        ? 'paper'
+        : rawSavedTheme === 'dark' || rawSavedTheme === 'paper' || rawSavedTheme === 'light'
+        ? rawSavedTheme
+        : 'light';
+    if (rawSavedTheme === 'sepia') {
+      localStorage.setItem('bookbox_theme', 'paper');
+    }
     setTheme(savedTheme);
     applyThemeClass(savedTheme);
 
@@ -448,9 +457,9 @@ export function App() {
 
   const applyThemeClass = (newTheme: ThemeMode) => {
     const root = document.documentElement;
-    root.classList.remove('dark', 'sepia');
+    root.classList.remove('dark', 'sepia', 'paper');
     if (newTheme === 'dark') root.classList.add('dark');
-    if (newTheme === 'sepia') root.classList.add('sepia');
+    if (newTheme === 'paper') root.classList.add('paper');
   };
 
   const handleThemeChange = (newTheme: ThemeMode) => {

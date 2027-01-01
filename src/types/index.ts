@@ -19,7 +19,7 @@ export type BookFormat = 'standard' | 'stories' | 'jokes';
 
 export type ReaderViewMode = 'blinks' | 'deepdive' | 'actionable' | 'cards' | 'mindmap' | 'performance';
 
-export type ThemeMode = 'light' | 'dark' | 'sepia';
+export type ThemeMode = 'light' | 'dark' | 'paper';
 
 export interface MindMapNode {
   id: string;

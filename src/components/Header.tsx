@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Flame, Clock, Moon, Sun, Coffee, Download, Plus, BookOpen, User, LogIn, LogOut, ChevronDown } from 'lucide-react';
+import { Flame, Clock, Moon, Sun, ScrollText, Download, Plus, BookOpen, User, LogIn, LogOut, ChevronDown } from 'lucide-react';
 import { ThemeMode, UserHabitProfile, UserAccount } from '../types';
 
 interface HeaderProps {
@@ -45,7 +45,7 @@ export const Header: React.FC<HeaderProps> = ({
   }, []);
   const cycleTheme = () => {
     if (theme === 'light') onThemeChange('dark');
-    else if (theme === 'dark') onThemeChange('sepia');
+    else if (theme === 'dark') onThemeChange('paper');
     else onThemeChange('light');
   };
 
@@ -155,7 +155,7 @@ export const Header: React.FC<HeaderProps> = ({
           >
             {theme === 'light' && <Sun className="w-4 h-4 text-amber-500" />}
             {theme === 'dark' && <Moon className="w-4 h-4 text-blue-400" />}
-            {theme === 'sepia' && <Coffee className="w-4 h-4 text-amber-700" />}
+            {theme === 'paper' && <ScrollText className="w-4 h-4 text-[#7c3f1d]" />}
           </button>
 
           {/* Import Book Button */}
