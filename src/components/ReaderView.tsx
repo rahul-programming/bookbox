@@ -60,6 +60,7 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
   const [completedActionIds, setCompletedActionIds] = useState<string[]>([]);
   const [isFavorite, setIsFavorite] = useState(false);
   const [isCurrentlyReading, setIsCurrentlyReading] = useState(true);
+  const [isBookCompleted, setIsBookCompleted] = useState(false);
   const [isAudioActive, setIsAudioActive] = useState(false);
   const [highlightRange, setHighlightRange] = useState({ start: -1, length: 0 });
   const [audioTrack, setAudioTrack] = useState<{ headline: string; text: string }>({
@@ -111,6 +112,11 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
         setCompletedActionIds(existing.completedActionIds || []);
         setIsFavorite(!!existing.isFavorite);
         setIsCurrentlyReading(existing.isCurrentlyReading ?? true);
+        const totalItems = isPerformanceBook
+          ? (book.performancePieces?.length || 0)
+          : (book.totalChapters || book.blinks?.length || 0);
+        const doneCount = existing.completedBlinkIds?.length ?? 0;
+        setIsBookCompleted(Boolean(existing.isCompleted || (totalItems > 0 && doneCount === totalItems)));
       } else {
         const boundedIndex = Math.min(initialBlinkIndex || 0, maxIdx);
         setCurrentBlinkIndex(boundedIndex);
@@ -126,6 +132,7 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
           isCurrentlyReading: true
         });
         setIsCurrentlyReading(true);
+        setIsBookCompleted(false);
       }
     };
     loadProgress();
@@ -261,14 +268,19 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
   };
 
   const handleCompleteBook = async () => {
-    confetti({
-      particleCount: 100,
-      spread: 70,
-      origin: { y: 0.6 }
-    });
+    const nextCompleted = !isBookCompleted;
+    setIsBookCompleted(nextCompleted);
+
+    if (nextCompleted) {
+      confetti({
+        particleCount: 100,
+        spread: 70,
+        origin: { y: 0.6 }
+      });
+    }
 
     await saveUserProgress(book.id, {
-      isCompleted: true,
+      isCompleted: nextCompleted,
       lastReadTimestamp: Date.now()
     });
 
@@ -276,8 +288,12 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
     const uid = getActiveUserId();
     const profile = await getUserProfile(uid);
     if (profile) {
-      profile.totalBooksCompleted += 1;
-      profile.todayMinutesRead += 15;
+      if (nextCompleted) {
+        profile.totalBooksCompleted += 1;
+        profile.todayMinutesRead += 15;
+      } else {
+        profile.totalBooksCompleted = Math.max(0, profile.totalBooksCompleted - 1);
+      }
       await saveUserProfile(profile, uid);
     }
 
@@ -462,11 +478,17 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
 
             <button
               onClick={handleCompleteBook}
-              className="hidden md:flex items-center space-x-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800 hover:bg-emerald-100 text-xs font-semibold transition"
-              title="Mark as Completed"
+              className={`flex items-center space-x-1.5 p-1.5 sm:px-3 sm:py-1.5 rounded-lg border text-xs font-semibold transition cursor-pointer ${
+                isBookCompleted
+                  ? 'bg-emerald-600 text-white border-emerald-600 hover:bg-emerald-700 shadow-xs'
+                  : 'bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-emerald-50 hover:text-emerald-700 hover:border-emerald-300 dark:hover:bg-emerald-950/40 dark:hover:text-emerald-400'
+              }`}
+              title={isBookCompleted ? 'Completed (Click to mark incomplete)' : 'Mark as Completed'}
+              aria-label={isBookCompleted ? 'Completed' : 'Mark as Completed'}
+              aria-pressed={isBookCompleted}
             >
               <CheckCircle2 className="w-3.5 h-3.5" />
-              <span>Complete</span>
+              <span className="hidden sm:inline">{isBookCompleted ? 'Completed' : 'Complete'}</span>
             </button>
           </div>
 
