@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { Minimize2 } from 'lucide-react';
 import { Book, UserProgress, UserHabitProfile, ThemeMode, IdeaCard, UserAccount, ReaderViewMode } from './types';
 import { 
   db, 
@@ -68,6 +69,47 @@ export function App() {
   const [isBackupOpen, setIsBackupOpen] = useState(false);
   const [activeStashIdea, setActiveStashIdea] = useState<IdeaCard | null>(null);
   const [homeResetTrigger, setHomeResetTrigger] = useState(0);
+  const [isFullscreen, setIsFullscreen] = useState(false);
+
+  const handleToggleFullscreen = async () => {
+    const next = !isFullscreen;
+    setIsFullscreen(next);
+    try {
+      if (next) {
+        if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+          await document.documentElement.requestFullscreen();
+        }
+      } else {
+        if (document.fullscreenElement && document.exitFullscreen) {
+          await document.exitFullscreen();
+        }
+      }
+    } catch {
+      // Fallback CSS fullscreen still works on browsers without Fullscreen API (e.g. iOS Safari)
+    }
+  };
+
+  useEffect(() => {
+    const onFullscreenChange = () => {
+      if (!document.fullscreenElement) {
+        setIsFullscreen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && isFullscreen && !activeStashIdeaRef.current && !isBackupOpenRef.current && !isAuthOpenRef.current) {
+        setIsFullscreen(false);
+        if (document.fullscreenElement && document.exitFullscreen) {
+          document.exitFullscreen().catch(() => {});
+        }
+      }
+    };
+    document.addEventListener('fullscreenchange', onFullscreenChange);
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('fullscreenchange', onFullscreenChange);
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [isFullscreen]);
 
   // Sync refs to avoid stale closures in window popstate & unload event listeners
   const selectedBookRef = useRef(selectedBook);
@@ -560,21 +602,39 @@ export function App() {
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100 transition-colors font-sans antialiased flex flex-col w-full max-w-full">
       
-      {/* Top Application Header */}
-      <Header
-        profile={profile}
-        currentUser={currentUser}
-        onOpenAuth={handleOpenAuth}
-        onLogout={handleLogout}
-        theme={theme}
-        onThemeChange={handleThemeChange}
-        onOpenBackup={handleOpenBackup}
-        onOpenImportBook={handleOpenBackup}
-        fontSizeIndex={fontSizeIndex}
-        onIncreaseFontSize={handleIncreaseFontSize}
-        onDecreaseFontSize={handleDecreaseFontSize}
-        onGoHome={handleGoHome}
-      />
+      {/* Top Application Header (hidden in Fullscreen Mode) */}
+      {!isFullscreen && (
+        <Header
+          profile={profile}
+          currentUser={currentUser}
+          onOpenAuth={handleOpenAuth}
+          onLogout={handleLogout}
+          theme={theme}
+          onThemeChange={handleThemeChange}
+          onOpenBackup={handleOpenBackup}
+          onOpenImportBook={handleOpenBackup}
+          fontSizeIndex={fontSizeIndex}
+          onIncreaseFontSize={handleIncreaseFontSize}
+          onDecreaseFontSize={handleDecreaseFontSize}
+          onGoHome={handleGoHome}
+          isFullscreen={isFullscreen}
+          onToggleFullscreen={handleToggleFullscreen}
+        />
+      )}
+
+      {/* Floating Exit Fullscreen Button (visible across all tabs & reader views when fullscreen is active) */}
+      {isFullscreen && (
+        <button
+          type="button"
+          onClick={handleToggleFullscreen}
+          className="fixed top-3 right-3 z-[70] flex items-center space-x-1.5 px-3 py-2 rounded-full bg-slate-900/80 dark:bg-slate-800/90 hover:bg-slate-900 text-white text-xs font-semibold shadow-lg backdrop-blur-md border border-white/15 transition cursor-pointer"
+          title="Exit Fullscreen (Esc)"
+          aria-label="Exit Fullscreen"
+        >
+          <Minimize2 className="w-3.5 h-3.5" />
+          <span>Exit Fullscreen</span>
+        </button>
+      )}
 
       {/* Main Content: If a book is selected, open Unified ReaderView; otherwise show Tabs & Dashboard */}
       {selectedBook ? (
@@ -593,19 +653,22 @@ export function App() {
             initialBlinkIndex={initialReaderBlinkIndex}
             onViewModeChange={handleReaderViewModeChange}
             onBlinkIndexChange={handleReaderBlinkIndexChange}
+            isAppFullscreen={isFullscreen}
           />
         </ErrorBoundary>
       ) : (
         <>
-          {/* Main Navigation Tabs */}
-          <NavigationTabs
-            activeTab={activeTab}
-            onTabChange={handleTabChange}
-            stashedCount={stashedCount}
-            favoritesCount={favoritesCount}
-            readingCount={readingCount}
-            completedCount={completedCount}
-          />
+          {/* Main Navigation Tabs (hidden in Fullscreen Mode) */}
+          {!isFullscreen && (
+            <NavigationTabs
+              activeTab={activeTab}
+              onTabChange={handleTabChange}
+              stashedCount={stashedCount}
+              favoritesCount={favoritesCount}
+              readingCount={readingCount}
+              completedCount={completedCount}
+            />
+          )}
 
           {/* Active Tab Screen */}
           <main className="flex-1 w-full max-w-full overflow-x-clip">

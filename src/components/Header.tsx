@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Flame, Clock, Moon, Sun, ScrollText, Download, Plus, BookOpen, User, LogIn, LogOut, ChevronDown } from 'lucide-react';
+import { Flame, Clock, Moon, Sun, ScrollText, Download, Plus, BookOpen, User, LogIn, LogOut, ChevronDown, Maximize2, Minimize2 } from 'lucide-react';
 import { ThemeMode, UserHabitProfile, UserAccount } from '../types';
 
 interface HeaderProps {
@@ -15,6 +15,8 @@ interface HeaderProps {
   onIncreaseFontSize: () => void;
   onDecreaseFontSize: () => void;
   onGoHome?: () => void;
+  isFullscreen?: boolean;
+  onToggleFullscreen?: () => void;
 }
 
 export const Header: React.FC<HeaderProps> = ({
@@ -29,7 +31,9 @@ export const Header: React.FC<HeaderProps> = ({
   fontSizeIndex,
   onIncreaseFontSize,
   onDecreaseFontSize,
-  onGoHome
+  onGoHome,
+  isFullscreen = false,
+  onToggleFullscreen
 }) => {
   const [isUserMenuOpen, setIsUserMenuOpen] = useState(false);
   const userMenuRef = useRef<HTMLDivElement>(null);
@@ -150,13 +154,30 @@ export const Header: React.FC<HeaderProps> = ({
           {/* Theme Toggle Button */}
           <button
             onClick={cycleTheme}
-            className="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+            className="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer"
             title={`Current theme: ${theme}. Click to switch.`}
           >
             {theme === 'light' && <Sun className="w-4 h-4 text-amber-500" />}
             {theme === 'dark' && <Moon className="w-4 h-4 text-blue-400" />}
             {theme === 'paper' && <ScrollText className="w-4 h-4 text-[#7c3f1d]" />}
           </button>
+
+          {/* Fullscreen Mode Toggle (works across all tabs and reader views) */}
+          {onToggleFullscreen && (
+            <button
+              type="button"
+              onClick={onToggleFullscreen}
+              className="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer"
+              title={isFullscreen ? 'Exit Fullscreen (Esc)' : 'Enter Fullscreen Mode'}
+              aria-label={isFullscreen ? 'Exit Fullscreen' : 'Enter Fullscreen Mode'}
+            >
+              {isFullscreen ? (
+                <Minimize2 className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+              ) : (
+                <Maximize2 className="w-4 h-4" />
+              )}
+            </button>
+          )}
 
           {/* Import Book Button */}
           <button

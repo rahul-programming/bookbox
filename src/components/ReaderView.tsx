@@ -42,6 +42,7 @@ interface ReaderViewProps {
   initialBlinkIndex?: number;
   onViewModeChange?: (mode: ReaderViewMode) => void;
   onBlinkIndexChange?: (index: number) => void;
+  isAppFullscreen?: boolean;
 }
 
 export const ReaderView: React.FC<ReaderViewProps> = ({
@@ -53,7 +54,8 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
   initialViewMode = 'blinks',
   initialBlinkIndex = 0,
   onViewModeChange,
-  onBlinkIndexChange
+  onBlinkIndexChange,
+  isAppFullscreen = false
 }) => {
   const [viewMode, setViewMode] = useState<ReaderViewMode>(initialViewMode);
   const [currentBlinkIndex, setCurrentBlinkIndex] = useState(initialBlinkIndex);
@@ -334,7 +336,8 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
   return (
     <div className="flex-1 pb-32 w-full max-w-full overflow-x-clip">
       
-      {/* Reader Sub-Header (scrolls away on mobile, sticky on desktop) */}
+      {/* Reader Sub-Header (scrolls away on mobile, sticky on desktop; hidden in app fullscreen) */}
+      {!isAppFullscreen && (
       <div className="relative md:sticky md:top-16 z-30 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 shadow-xs transition-colors w-full max-w-full">
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-2 sm:gap-4 w-full min-w-0 overflow-x-auto no-scrollbar">
           
@@ -494,6 +497,7 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
 
         </div>
       </div>
+      )}
 
       {/* Main View Container with generous top breathing room */}
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 w-full max-w-full min-w-0 pt-6 sm:pt-8">
