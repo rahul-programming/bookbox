@@ -41,6 +41,18 @@
     --warn-bg: #f6e7c6;
     --paper-shadow: 0 2px 10px rgba(42, 31, 18, 0.07);
     --reader-font: "Charter", "Iowan Old Style", "Georgia", serif;
+
+    /* Re-theme Tailwind v4 slate palette inside Paper mode so opacity variants (e.g. bg-slate-50/80) also turn paper */
+    --color-slate-50: #e9e1d2;
+    --color-slate-100: #e6dcc8;
+    --color-slate-200: #d5c9b3;
+    --color-slate-300: #c4b59a;
+    --color-slate-400: #7a6f5e;
+    --color-slate-500: #645a4c;
+    --color-slate-600: #52483b;
+    --color-slate-700: #3d3428;
+    --color-slate-800: #2f281f;
+    --color-slate-900: #262018;
   }
 }
 
@@ -100,15 +112,26 @@ html.paper .font-serif {
   line-height: 1.72;
 }
 
-html.paper .bg-white {
+html.paper .bg-white,
+html.paper .bg-white\/95,
+html.paper .bg-white\/90,
+html.paper .bg-white\/80,
+html.paper .bg-white\/70 {
   background-color: #f4eedf !important;
 }
 
-html.paper .bg-slate-50 {
+html.paper .bg-slate-50,
+html.paper .bg-slate-50\/80,
+html.paper .bg-slate-50\/70,
+html.paper .bg-slate-50\/60,
+html.paper .bg-slate-50\/50 {
   background-color: #e9e1d2 !important;
 }
 
-html.paper .bg-slate-100 {
+html.paper .bg-slate-100,
+html.paper .bg-slate-100\/80,
+html.paper .bg-slate-100\/70,
+html.paper .bg-slate-100\/60 {
   background-color: #e6dcc8 !important;
 }
 
@@ -118,8 +141,10 @@ html.paper .bg-slate-200 {
 
 html.paper .border-slate-100,
 html.paper .border-slate-200,
+html.paper .border-slate-200\/90,
 html.paper .border-slate-200\/80,
-html.paper .border-slate-200\/60 {
+html.paper .border-slate-200\/60,
+html.paper .border-slate-200\/50 {
   border-color: #d5c9b3 !important;
 }
 
@@ -141,19 +166,32 @@ html.paper .shadow-sm {
 }
 
 html.paper .bg-blue-50,
+html.paper .bg-blue-50\/70,
 html.paper .bg-blue-50\/60,
-html.paper .bg-blue-50\/25 {
+html.paper .bg-blue-50\/50,
+html.paper .bg-blue-50\/25,
+html.paper .bg-indigo-50,
+html.paper .bg-indigo-50\/40 {
   background-color: #eadac4 !important;
 }
 
 html.paper .border-blue-200,
-html.paper .border-blue-200\/90 {
+html.paper .border-blue-200\/90,
+html.paper .border-indigo-100 {
   border-color: #c9ab88 !important;
 }
 
 html.paper .text-blue-600,
 html.paper .text-blue-700 {
   color: #7c3f1d !important;
+}
+
+html.paper .focus\:bg-white:focus {
+  background-color: #f9f4e8 !important;
+}
+
+html.paper .to-white {
+  --tw-gradient-to: #f4eedf !important;
 }
 
 /* Custom scrollbars for clean reader layout */

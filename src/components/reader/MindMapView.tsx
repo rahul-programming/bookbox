@@ -1,4 +1,4 @@
-import React, { useState, useRef, useMemo, useEffect } from 'react';
+import React, { useState, useRef, useMemo, useEffect, useLayoutEffect, useCallback } from 'react';
 import { Book, MindMapNode } from '../../types';
 import { 
   ZoomIn, 
@@ -268,39 +268,60 @@ export const MindMapView: React.FC<MindMapViewProps> = ({ book, onStartAudio, fo
     }));
   };
 
-  // Dimensions
-  const ROOT_WIDTH = nodeViewMode === 'detailed' ? 340 : 260;
-  const NODE_WIDTH = nodeViewMode === 'detailed' ? 320 : 220;
-  const H_GAP = nodeViewMode === 'detailed' ? 100 : 90;
-  const V_GAP = nodeViewMode === 'detailed' ? 26 : 22;
+  // Measured DOM heights per node so layout reflows accurately and nodes never overlap
+  const [measuredHeights, setMeasuredHeights] = useState<Record<string, number>>({});
+  const nodeElementsRef = useRef<Record<string, HTMLDivElement | null>>({});
+  const setNodeElRef = useCallback((id: string) => (el: HTMLDivElement | null) => {
+    nodeElementsRef.current[id] = el;
+  }, []);
 
-  // Calculate dynamic height for any node to accommodate its full content in place
+  // Reset measured heights when book, view mode, or font size changes
+  useEffect(() => {
+    setMeasuredHeights({});
+  }, [book.id, nodeViewMode, fontSizeIndex]);
+
+  // Dimensions
+  const ROOT_WIDTH = nodeViewMode === 'detailed' ? 350 : 260;
+  const NODE_WIDTH = nodeViewMode === 'detailed' ? 320 : 220;
+  const H_GAP = nodeViewMode === 'detailed' ? 104 : 90;
+  const V_GAP = nodeViewMode === 'detailed' ? 34 : 24;
+
+  // Conservative font-size-aware height estimate (refined by DOM measurement below)
   const getNodeHeight = (node: MindMapNode, isRoot = false): number => {
+    const measured = measuredHeights[node.id];
+    if (measured && measured > 0) return measured;
+
+    const metrics = [
+      { titleChars: 28, titleLH: 20, descChars: 33, descLH: 17 }, // SM
+      { titleChars: 24, titleLH: 23, descChars: 28, descLH: 20 }, // MD
+      { titleChars: 20, titleLH: 26, descChars: 24, descLH: 23 }, // LG
+      { titleChars: 17, titleLH: 30, descChars: 20, descLH: 27 }, // XL
+    ][fontSizeIndex] || { titleChars: 24, titleLH: 23, descChars: 28, descLH: 20 };
+
     const rawDesc = node.description || '';
     const sentences = rawDesc.split(/(?<=[.!?])(?:\s+|\n+)|(?:\r?\n)+/).map(s => s.trim()).filter(Boolean);
     let descLines = 0;
     for (const s of sentences) {
-      descLines += Math.max(1, Math.ceil(s.length / (isRoot ? 36 : 38)));
+      descLines += Math.max(1, Math.ceil(s.length / (isRoot ? metrics.descChars + 4 : metrics.descChars)));
     }
+
+    const labelLines = Math.max(1, Math.ceil(node.label.length / (isRoot ? metrics.titleChars + 4 : metrics.titleChars)));
 
     if (isRoot) {
-      if (nodeViewMode === 'compact') return 76;
+      if (nodeViewMode === 'compact') return Math.max(76, 48 + metrics.titleLH);
       const sentenceBreaks = Math.max(0, sentences.length - 1);
-      return Math.max(96, 68 + descLines * 20 + sentenceBreaks * 4);
+      return Math.max(108, 60 + labelLines * metrics.titleLH + descLines * metrics.descLH + sentenceBreaks * 6);
     }
 
-    if (nodeViewMode === 'compact') return 58;
+    if (nodeViewMode === 'compact') return Math.max(60, 44 + metrics.titleLH);
 
-    const labelLen = node.label.length;
-    const labelLines = Math.max(1, Math.ceil(labelLen / 28));
-
-    // Padding (py-3 = 24px) + badge/header row (20px) + label text + description spacing and lines
-    let height = 24 + 20 + (labelLines * 19);
+    // Padding (py-3 = 24px) + badge/header row (22px) + label text + description spacing and lines
+    let height = 28 + 22 + (labelLines * metrics.titleLH);
     if (descLines > 0) {
       const sentenceBreaks = Math.max(0, sentences.length - 1);
-      height += 8 + (descLines * 18) + (sentenceBreaks * 4);
+      height += 10 + (descLines * metrics.descLH) + (sentenceBreaks * 6);
     }
-    return Math.max(82, height);
+    return Math.max(92, height);
   };
 
   // Calculate layout coordinates recursively
@@ -563,7 +584,7 @@ export const MindMapView: React.FC<MindMapViewProps> = ({ book, onStartAudio, fo
       connectors: generatedConnectors,
       bounds: { minX: minX - 100, maxX: maxX + 100, minY: minY - 100, maxY: maxY + 100 }
     };
-  }, [book.mindMap, layoutMode, expandedMap, selectedNodeId, nodeViewMode]);
+  }, [book.mindMap, layoutMode, expandedMap, selectedNodeId, nodeViewMode, fontSizeIndex, measuredHeights]);
 
   // Center the view on initial mount or layout switch
   const centerView = () => {
@@ -728,6 +749,26 @@ export const MindMapView: React.FC<MindMapViewProps> = ({ book, onStartAudio, fo
     collect(layoutTree);
     return list;
   }, [layoutTree]);
+
+  // Measure actual rendered heights of every visible node and reflow if any differ by > 2px
+  useLayoutEffect(() => {
+    const nextUpdates: Record<string, number> = {};
+    let hasChanges = false;
+    for (const node of allLayoutNodes) {
+      const el = nodeElementsRef.current[node.id];
+      if (!el) continue;
+      // Measure natural un-transformed height (scrollHeight covers full content without clipping)
+      const actualH = Math.ceil(el.offsetHeight);
+      const prevH = measuredHeights[node.id];
+      if (actualH > 0 && (prevH === undefined || Math.abs(actualH - prevH) > 2)) {
+        nextUpdates[node.id] = actualH;
+        hasChanges = true;
+      }
+    }
+    if (hasChanges) {
+      setMeasuredHeights(prev => ({ ...prev, ...nextUpdates }));
+    }
+  }, [allLayoutNodes, measuredHeights]);
 
   return (
     <div className={`${
@@ -999,18 +1040,18 @@ export const MindMapView: React.FC<MindMapViewProps> = ({ book, onStartAudio, fo
                 return (
                   <div
                     key={node.id}
+                    ref={setNodeElRef(node.id)}
                     onClick={() => {
                       if (touchStateRef.current.hasMoved) return;
                       setSelectedNodeId(node.id);
                     }}
-                    className={`absolute -translate-x-1/2 -translate-y-1/2 rounded-2xl p-4 sm:p-5 bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-700 text-white shadow-xl shadow-blue-600/30 cursor-pointer border-2 transition-all transform hover:scale-[1.02] flex items-start space-x-3.5 ${
+                    className={`absolute -translate-x-1/2 -translate-y-1/2 rounded-2xl p-4 sm:p-5 bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-700 text-white shadow-xl shadow-blue-600/30 cursor-pointer border-2 transition-colors flex items-start space-x-3.5 ${
                       isSelected ? 'ring-4 ring-blue-400/50 border-white' : 'border-blue-400/30'
                     }`}
                     style={{
                       left: 0,
                       top: 0,
-                      width: ROOT_WIDTH,
-                      minHeight: node.height
+                      width: ROOT_WIDTH
                     }}
                   >
                     <div className="w-10 h-10 rounded-xl bg-white/20 backdrop-blur-md flex items-center justify-center shrink-0 mt-0.5">
@@ -1043,13 +1084,14 @@ export const MindMapView: React.FC<MindMapViewProps> = ({ book, onStartAudio, fo
               return (
                 <div
                   key={node.id}
+                  ref={setNodeElRef(node.id)}
                   onClick={() => {
                     if (touchStateRef.current.hasMoved) return;
                     setSelectedNodeId(node.id);
                   }}
-                  className={`absolute rounded-xl px-3.5 py-3 transition-all transform hover:scale-[1.02] cursor-pointer shadow-sm border ${
+                  className={`absolute rounded-xl px-3.5 py-3 transition-colors cursor-pointer shadow-sm border ${
                     isSelected
-                      ? 'ring-3 ring-blue-500/50 shadow-md z-20 scale-[1.02]'
+                      ? 'ring-3 ring-blue-500/50 shadow-md z-20 bg-white dark:bg-slate-800'
                       : matchesSearch
                       ? 'ring-3 ring-amber-400 bg-amber-50 dark:bg-amber-950/60 z-10'
                       : 'bg-white dark:bg-slate-800/95 hover:border-slate-400'
@@ -1058,7 +1100,6 @@ export const MindMapView: React.FC<MindMapViewProps> = ({ book, onStartAudio, fo
                     left: node.x,
                     top: node.y,
                     width: node.width,
-                    minHeight: node.height,
                     borderColor: isSelected ? branchStyle.stroke : undefined,
                     borderLeftWidth: node.level === 1 ? '5px' : '3.5px',
                     borderLeftColor: branchStyle.stroke
